@@ -65,9 +65,10 @@ Mỗi chủ đề là một ghi chú mình tự giải thích lại; nhiều ch�
 
 **Đang học**
 - Bishop · Pattern Recognition and Machine Learning
+- Stanford CS229 · problem set
 
 **Tiếp theo**
-- Stanford CS229
+- Stanford CS336 · Language Modeling from Scratch
 - Học qua project AI engineering
 
 </td>
@@ -121,9 +122,9 @@ Nói cách khác, ngoài Feynman loop trong việc học còn có thêm một v�
 
 Các môn như MIT 18.06, Stat110, Casella, Nocedal và Bishop đối với mình chủ yếu vẫn là tầng nền.
 
-Hướng tiếp theo là Stanford CS229, rồi chuyển sang **học qua project**: tự build các project AI engineering từ đầu đến cuối, để kiến thức nền không chỉ nằm trong ghi chú mà được kiểm chứng bằng sản phẩm chạy thật. StudyBoard vẫn phát triển song song, và là nơi đầu tiên những kiến thức này được đưa vào.
+Hiện mình đang làm problem set của Stanford CS229. Tiếp theo là Stanford CS336 (Language Modeling from Scratch), rồi chuyển sang **học qua project**: tự build các project AI engineering từ đầu đến cuối, để kiến thức nền không chỉ nằm trong ghi chú mà được kiểm chứng bằng sản phẩm chạy thật. StudyBoard vẫn phát triển song song, và là nơi đầu tiên những kiến thức này được đưa vào.
 
-Repository này vì vậy chủ yếu là một **learning log** — dấu vết của quá trình đi từ nền tảng toán, probability, statistics và optimization lên machine learning, đồng thời là một phần của quá trình build StudyBoard..
+Repository này vì vậy chủ yếu là một **learning log** — dấu vết của quá trình đi từ nền tảng toán, probability, statistics và optimization lên machine learning, đồng thời là một phần của quá trình build StudyBoard.
 
 <!-- studyboard-toc:start -->
 <a id="top-nav"></a>
