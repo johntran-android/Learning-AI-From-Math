@@ -1,6 +1,6 @@
 # 2 Classification and logistic regression
 
-📊 **Progress:** `4` Notes | `21` Screenshots | `4` AI Reviews
+📊 **Progress:** `4` Notes | `22` Screenshots | `4` AI Reviews
 
 ---
 
@@ -14,7 +14,7 @@
 |:-:|:--|:--|
 | 1 | [2.1 Logistic regression](#node-ekw4f0r) | [▶ Video 1](https://www.youtube.com/watch?v=sePt1jQv8pE)<br><sub>Tại sao hàm sigmoid xuất hiện tự nhiên trong logistic regression?</sub> |
 | 2 | [Derivative of the Sigmoid Function](#node-w04axua) | [▶ Video 2](https://www.youtube.com/watch?v=2ggYVk3DoDo)<br><sub>Làm sao xây dựng hàm likelihood từ phân phối Bernoulli?</sub> |
-| 3 | [Section 2.3 Newton's Method](#node-5dco4w1) | [▶ Video 3](https://www.youtube.com/watch?v=u9ZkgPTCV8Y)<br><sub>Làm sao dùng phương pháp Newton tối đa hoá hàm log-likelihood?</sub> |
+| 3 | [Section 2.3 Newton's Method](#node-5dco4w1) | [▶ Video 3](https://youtu.be/u9ZkgPTCV8Y)<br><sub>Làm sao dùng phương pháp Newton tối đa hoá hàm log-likelihood?</sub> |
 | 4 | [Newton's Method for Maximization](#node-o2b7ctb) |  |
 
 ---
@@ -642,6 +642,8 @@
 
 <p align="center"><kbd><img src="assets/jtv54zf8ar.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/ftmu63h4df6.png" width="80%"></kbd></p>
+
 > [!NOTE]
 > Mở đầu của phần này, khi nói về thuật toán khác (gradient ascent để maximize l(𝛉)), thầy Andrew nói về Newton's method. Đây là kiến thức đã học trong giải tích đơn biến (MIT 1801), active recall chút xíu:
 >
@@ -692,7 +694,7 @@
 >
 > Kết quả là, nếu điểm khởi đầu x0 không quá xa nghiệm thật của f(x) = 0, thì thuật toán sẽ hội tụ về nghiệm thật.
 
-📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=u9ZkgPTCV8Y)
+📹 [Xem video trên YouTube](https://youtu.be/u9ZkgPTCV8Y)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -708,7 +710,7 @@
 > - Khi điểm khởi đầu đủ gần nghiệm (và f'(nghiệm) khác 0), phương pháp Newton có tốc độ hội tụ bậc 2 (quadratic convergence), giải thích lý do bài giảng dùng từ 'rapidly approach'.
 > - Sau này khi áp dụng Newton's method để tối đa hóa hàm mục tiêu l(θ), ta sẽ tìm nghiệm của đạo hàm bậc nhất, tức giải phương trình l'(θ) = 0, dẫn đến công thức chứa đạo hàm bậc hai (Hessian ở trường hợp nhiều chiều).
 
-**🔗 See also:** [Newton's method — motivation and root finding *(Mit 18.01)*](../a0_mit1801/lec_13_newtons_method.md#node-fy1rxa9)
+**🔗 See also:** [Newton's method — motivation and root finding *(Mit 18.01)*](../a0_mit1801/lec_13_newtons_method.md#node-fy1rxa9) · [Logistic Regression via Newton's Method](./ps1.md#node-q2j3572)
 
 <br>
 
@@ -726,7 +728,7 @@
 
 <p align="center"><kbd><img src="assets/o3kxspr3p0e.png" width="80%"></kbd></p>
 
-<p align="center"><kbd><img src="assets/ftmu63h4df6.png" width="80%"></kbd></p>
+<p align="center"><kbd><img src="assets/drawing-tvch67-bg111827.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/yu9xnxroy6j.png" width="80%"></kbd></p>
 
