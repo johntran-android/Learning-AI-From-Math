@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1798356951759,
+  "publishedAt": 1798378552686,
   "sections": [
     {
       "title": "📋 Overview",
@@ -32,14 +32,8 @@
   "videos": [
     {
       "id": "TxZgQQbUmhA",
-      "title": "Làm sao cài đặt thuật toán Newton cho logistic regression bằng NumPy?",
+      "title": "Newton's method cho logistic regression: từ công thức đến code NumPy (CS229)",
       "uploadedAt": 1798353462877,
-      "at": []
-    },
-    {
-      "id": "-nOr_lIJoUQ",
-      "title": "Làm sao tính ma trận Hessian và bước Newton cho logistic regression?",
-      "uploadedAt": 1798339928290,
       "at": []
     },
     {
