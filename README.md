@@ -15,7 +15,7 @@ Mỗi chủ đề là một ghi chú mình tự giải thích lại; nhiều ch�
 
 <sub>Bản đồ 233 chủ đề: bấm vào ảnh để mở bản đồ tương tác, xem lộ trình học và video của từng chủ đề. · [🌙 Bản nền tối](docs/map-spin-dark.gif)</sub>
 
-**[Bản đồ & lộ trình](https://johntran-android.github.io/ml-map/)** · **[Video](#video-library)** · **[🛠 Sắp quay: công thức → code](CODE_IDEAS.md)** · **[Ghi chú](#top-nav)**<br>
+**[Bản đồ & lộ trình](https://johntran-android.github.io/ml-map/)** · **[Video](#video-library)** · **[🛠 Sắp quay: công thức → code](CODE_IDEAS.md)** · **[🧪 Dự án](#dự-án)** · **[Ghi chú](#top-nav)**<br>
 **[StudyBoard](https://studyboard.app/landing.html)** · **[Về mình](https://johntran-android.github.io)**
 
 <sub>🇬🇧 Re-learning the math behind AI from the ground up, in public: after Andrew Ng's Coursera specializations and Stanford CS231N / CS224N, going back to the foundations: study notes and short “why” videos (in Vietnamese) across MIT 18.01 / 18.02 / 18.S096, MIT 18.06, EE263, Harvard Stat110, Casella & Berger, Boyd, Nocedal & Wright and Bishop's PRML.</sub>
@@ -116,6 +116,14 @@ Nói cách khác, ngoài Feynman loop trong việc học còn có thêm một v�
 |---|---|
 | **[StudyBoard](https://studyboard.app/landing.html)** | Nơi mình học sách khó: ghi chú trên canvas, viết toán, AI kiểm tra cách hiểu, giảng lại thành video và đưa lên GitHub như repo này. |
 | **[FormulaBase](https://formulabase.web.app/about/)** | 797 công thức toán cho AI và học máy. Công thức nào cũng có giải thích và 8 kiểu câu hỏi luyện tập. Android và web. |
+
+## Dự án
+
+Code mình tự cài lại từ những gì học trong repo này, chỉ dùng NumPy.
+
+| | |
+|---|---|
+| **[ml-from-scratch](https://github.com/johntran-android/ml-from-scratch)** | Logistic regression bằng Newton's method ([CS229](cs229_stanford/ps1.md)): hội tụ sau 8 vòng, θ khớp scikit-learn. Sắp tới: GDA, Poisson regression, neural net. |
 
 ## Tiếp theo
 
