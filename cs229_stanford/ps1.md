@@ -1,6 +1,6 @@
 # Ps1
 
-📊 **Progress:** `1` Notes | `4` Screenshots | `1` AI Reviews
+📊 **Progress:** `2` Notes | `7` Screenshots | `2` AI Reviews
 
 ---
 
@@ -8,12 +8,12 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**2 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | 1 | [Linear Classifiers Logistic Regression and GDA](#node-0pvbfce) | [▶ Video 1](https://youtu.be/G3GpchlN0EI)<br><sub>Làm sao chứng minh hàm loss của Logistic Regression là hàm lồi?</sub> |
-| 2 | [Logistic Regression via Newton's Method](#node-q2j3572) |  |
+| 2 | [Logistic Regression via Newton's Method](#node-q2j3572) | [▶ Video 2](https://www.youtube.com/watch?v=-nOr_lIJoUQ)<br><sub>Làm sao tính ma trận Hessian và bước Newton cho logistic regression?</sub> |
 
 ---
 
@@ -25,7 +25,7 @@
 
 ## Linear Classifiers Logistic Regression and GDA
 
-> ▶ **Video 1/1** bắt đầu ở note này (note 1/2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/2** bắt đầu ở note này (note 1/2) · [Video 2 ↓](#node-q2j3572) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/f41ab2xntgg.png" width="80%"></kbd></p>
 
@@ -616,7 +616,248 @@
 
 ### Logistic Regression via Newton's Method
 
+> ▶ **Video 2/2** bắt đầu ở note này (note 2/2) · [↑ Video 1](#node-0pvbfce) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/s4c07jdxrcq.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/3fmixv4vswy.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/afu05q45ws.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/sqxa5qh7wol.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Đề bài (câu b):
+>
+>
+>
+> Cài logistic regression, huấn luyện bằng Newton's method. Bắt đầu từ 𝛉 = 0, chạy tới vòng đầu tiên k mà ‖𝛉k − 𝛉\_k-1‖ &lt; ε = 10⁻⁵. Lưu xác suất dự đoán trên tập validation ra file, vẽ dữ liệu validation cùng đường phân chia (chỗ p(y|𝐱) = 0.5).
+>
+>
+>
+> ---
+>
+>
+>
+> Kết quả:
+>
+>
+>
+> ds1: 8 vòng Newton, 𝛉\* = \[−2.40860, 1.03437, 0.24481\], độ chính xác trên validation 0.83
+>
+>
+>
+> ds2: 6 vòng Newton, 𝛉\* = \[−2.09729, 0.86658, 0.82840\], độ chính xác trên validation 0.86
+>
+>
+>
+> Hình ds1 và ds2: xem phần Ảnh thêm.
+>
+>
+>
+> Ta sẽ kiểm tra bằng 4 cách:
+>
+>
+>
+> \- Loss J giảm đều qua từng vòng rồi đứng yên. 
+>
+>
+>
+> \- Chuẩn gradient tại 𝛉\* về gần 0 (3.9 × 10⁻¹¹ ở ds1), tức 𝛉\* là điểm cực tiểu. 
+>
+>
+>
+> \- Decision boundary trên hình tách hai nhóm hợp lý. 
+>
+>
+>
+> \- 𝛉\* trùng với scikit-learn tới 5 chữ số (`np.allclose` ra `True`).
+>
+>
+>
+> Đây cũng là dịp để thấy tận mắt cái gọi là quadraric convergence trong sách boyd và nocedal đã học: chuẩn gradient ở ds1 mấy vòng cuối là 3.2 × 10⁻² → 1.7 × 10⁻³ → 4.9 × 10⁻⁶ → 3.9 × 10⁻¹¹. Mỗi vòng số chữ số 0 gần như gấp đôi: (1.7 × 10⁻³)² ≈ 3 × 10⁻⁶. Đó là hội tụ bậc hai của Newton.
+>
+>
+>
+> ---
+>
+>
+>
+> Hàm fit, giải thích từng đoạn
+>
+>
+>
+> Bước 1: Khởi tạo
+>
+> `d = x.shape[1]` → d = số đặc trưng, kể cả cột 1 của hệ số chặn (= 3)
+>
+> `n = x.shape[0]` → n = số mẫu (= 800)
+>
+> `self.theta = np.zeros(d)` → đề bắt đầu từ 𝛉 = 0
+>
+>
+>
+> Bước 2: Vòng lặp và điều kiện dừng
+>
+> `while iterations == 0 or np.linalg.norm(self.theta - theta_old, ord=1) > self.eps:`
+>
+> Lúc đầu 𝛉 và 𝛉\_old đều bằng 0, nên ‖𝛉 − 𝛉\_old‖ = 0. Không có `iterations == 0` thì vòng lặp không chạy lần nào. `ord=1` là chuẩn L1, đúng như đề.
+>
+>
+>
+> Bước 3: Hessian, H = (1/n) Σᵢ σ(𝛉ᵀ𝐱ᵢ)\[1 − σ(𝛉ᵀ𝐱ᵢ)\] 𝐱ᵢ𝐱ᵢᵀ
+>
+> `H = np.zeros((d, d))`
+>
+> `for x_i in x:`
+>
+> `s_i = self.sigmoid(np.dot(self.theta, x_i))` → σ(𝛉ᵀ𝐱ᵢ)
+>
+> `H = H + s_i * (1 - s_i) * np.outer(x_i, x_i)` → σ(1−σ) 𝐱ᵢ𝐱ᵢᵀ, một ma trận d×d
+>
+> `H = H / n` 
+>
+>
+>
+> Đại khái là ta lặp qua từng mẫu, đúng theo dấu Σ, để thấy mỗi mẫu đóng góp một ma trận 𝐱ᵢ𝐱ᵢᵀ (tích ngoài, `np.outer`). Vì σ(1−σ) &gt; 0 nên H xác định dương, khả nghịch, và bước Newton luôn đi về phía cực tiểu.
+>
+>
+>
+> Bước 4: Gradient, ∇J(𝛉) = −(1/n) 𝐗ᵀ(𝐲 − σ(𝐗𝛉))
+>
+> `gradient = (-1) * x.T @ (y - self.sigmoid(x @ self.theta)) / n`
+>
+> Chỗ này viết dạng ma trận: `x @ self.theta` tính 𝛉ᵀ𝐱ᵢ cho cả 800 mẫu một lúc. 𝐲 − σ(𝐗𝛉) là sai số của từng mẫu, nhân 𝐗ᵀ là cộng dồn sai số theo từng đặc trưng.
+>
+>
+>
+> Bước 5: Newton, 𝛉 ← 𝛉 − H⁻¹∇J(𝛉)
+>
+> `newton_step = - np.linalg.inv(H) @ gradient`
+>
+> `theta_old = self.theta`
+>
+> `self.theta = self.theta + newton_step`
+>
+>
+>
+> Gradient cho biết hướng, Hessian cho biết độ cong, nên Newton biết bước bao xa. Vì vậy chỉ cần vài vòng, còn gradient descent phải hàng trăm vòng.
+>
+>
+>
+> Bước 6: Loss (chỉ để in ra theo dõi): J(𝛉) = −(1/n)\[𝐲ᵀ log σ(𝐗𝛉) + (𝟏 − 𝐲)ᵀ log(𝟏 − σ(𝐗𝛉))\]
+>
+> `p = np.clip(self.sigmoid(x @ self.theta), 1e-15, 1 - 1e-15)`
+>
+> `J = (-1/n) * (y.T @ np.log(p) + (np.ones(n) - y).T @ np.log(np.ones(n) - p))`
+>
+>
+>
+> ---
+>
+> Chỗ nào mình tự làm, chỗ nào nhờ AI:
+>
+>
+>
+> Tự làm: đọc đề, viết công thức Hessian, gradient, bước Newton, điều kiện dừng; dịch công thức ra code trong `fit`; viết `predict` và `main`.
+>
+>
+>
+> Hỏi AI (Claude), đều là công cụ và cú pháp:
+>
+>
+>
+> Chia file nháp thành ô bằng `# %%` để Shift+Enter chạy từng ô như Jupyter. - In chữ kèm giá trị (f-string), hàm tính rank, tạo ma trận 0 (`np.zeros((d, d))`, hai lớp ngoặc). 
+>
+>
+>
+> Đọc vài lỗi: quên `self`, `save_path=None`, terminal đứng sai thư mục. 
+>
+>
+>
+> Lỗi kích thước (3,) với (800,): AI chỉ ra lỗi nằm ở dòng loss, mình tự nghĩ ra vector số 1 phải dài bao nhiêu. 
+>
+>
+>
+> Vì sao J ra NaN, cách kẹp bằng `np.clip`. 
+>
+>
+>
+> Cách kiểm chứng bằng scikit-learn. 
+>
+>
+>
+> ---
+>
+>
+>
+> Lỗi đã mắc để bạn rút kinh nghiệm:
+>
+>
+>
+> Lỗi 1: `NameError: util is not defined`: chạy ô thứ hai trước ô import. Sửa: chạy ô import trước (Run Above).
+>
+>
+>
+> Lỗi 2: `TypeError: takes 1 positional argument but 2 were given`: method trong class quên `self`. Sửa: `def sigmoid(self, u)`.
+>
+>
+>
+> Lỗi 3: `shapes (3,) (800,)`: viết `np.ones(d)` trong loss, mà vector số 1 phải dài bằng 𝐲. Sửa: `np.ones(n)`.
+>
+>
+>
+> Lỗi 4: J ra NaN mấy vòng cuối: máy làm tròn σ thành đúng 1.0 → log(0) = −∞ → 0 × (−∞) = NaN. Toán đúng, chỉ là máy làm tròn. 
+>
+>
+>
+> Sửa: `np.clip(p, 1e-15, 1 - 1e-15)`.
+>
+>
+>
+> Lỗi 5: `'NoneType' object has no attribute 'write'`: `util.plot` luôn lưu hình, mà mình đưa `save_path=None`. Sửa: đưa tên file `.png`.
+>
+>
+>
+> Lỗi 6: `FileNotFoundError: ds1_train.csv`: terminal đứng ở thư mục khác. Sửa: chạy trong đúng thư mục chứa file.
+>
+>
+>
+> Lỗi 7: Ngoặc trong `while`: `(iterations == 0 or norm) > eps` chạy đúng nhờ may (True = 1, `or` trả về giá trị). Sửa: bỏ ngoặc.
+>
+>
+>
+> Bài học lớn nhất: đọc dòng cuối của lỗi trước, rồi in `.shape` của mọi thứ ra. Một nửa lỗi NumPy là lỗi kích thước.
+>
+>
+>
+> ---
+>
+> Code gọn trên GitHub: https://github.com/johntran-android/ml-from-scratch/tree/main/logistic-regression
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=-nOr_lIJoUQ)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, chi tiết và thể hiện sự hiểu sâu sắc từ khâu toán học, lập trình vectorized/numerical stability cho tới quan sát thực nghiệm về hội tụ bậc hai.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Vì σ(1−σ) > 0 nên H xác định dương, khả nghịch"*
+>
+> Về mặt chặt chẽ toán học, σ(1−σ) > 0 chỉ đảm bảo H là ma trận bán xác định dương (positive semi-definite). Để H thực sự xác định dương và khả nghịch, tập dữ liệu đầu vào X còn cần thoả mãn điều kiện đủ hạng cột (full column rank, rank(X) = d).
+>
+>
+> **✓ Strengths**
+> - Thực hiện trọn vẹn và chính xác tất cả các yêu cầu của bài tập: cài đặt Newton's method, chuẩn dừng L1, vẽ đường ranh giới quyết định chuẩn xác trên hai tập dữ liệu.
+> - Quan sát thực nghiệm rất trực quan và đúng bản chất về tốc độ hội tụ bậc hai (quadratic convergence) của Newton's method thông qua độ giảm của chuẩn gradient.
+> - Ghi chép debug rất thực tế và giá trị về các vấn đề phổ biến như underflow/overflow log (dùng np.clip), vectorization và kiểm tra kích thước ma trận.
+>
+> **💡 Deeper notes**
+> - Hessian có thể được viết gọn dưới dạng ma trận mà không cần vòng lặp for: H = (1/n) * X.T @ S @ X, trong đó S là ma trận đường chéo với các phần tử s_i * (1 - s_i), giúp tăng tốc độ tính toán khi n lớn.
+
+**🔗 See also:** [Section 2.3 Newton's Method](./2_classification_and_logistic_regression.md#node-5dco4w1)
 
 <br>
 
