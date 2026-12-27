@@ -8,12 +8,12 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**2 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | 1 | [Linear Classifiers Logistic Regression and GDA](#node-0pvbfce) | [▶ Video 1](https://youtu.be/G3GpchlN0EI)<br><sub>Làm sao chứng minh hàm loss của Logistic Regression là hàm lồi?</sub> |
-| 2 | [Logistic Regression via Newton's Method](#node-q2j3572) | [▶ Video 2](https://www.youtube.com/watch?v=-nOr_lIJoUQ)<br><sub>Làm sao tính ma trận Hessian và bước Newton cho logistic regression?</sub> |
+| 2 | [Logistic Regression via Newton's Method](#node-q2j3572) | [▶ Video 2](https://www.youtube.com/watch?v=-nOr_lIJoUQ) · [▶ Video 3](https://www.youtube.com/watch?v=TxZgQQbUmhA)<br><sub>Làm sao tính ma trận Hessian và bước Newton cho logistic regression?</sub><br><sub>Làm sao cài đặt thuật toán Newton cho logistic regression bằng NumPy?</sub> |
 
 ---
 
@@ -25,7 +25,7 @@
 
 ## Linear Classifiers Logistic Regression and GDA
 
-> ▶ **Video 1/2** bắt đầu ở note này (note 1/2) · [Video 2 ↓](#node-q2j3572) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/3** bắt đầu ở note này (note 1/2) · [Video 2 ↓](#node-q2j3572) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/f41ab2xntgg.png" width="80%"></kbd></p>
 
@@ -616,7 +616,7 @@
 
 ### Logistic Regression via Newton's Method
 
-> ▶ **Video 2/2** bắt đầu ở note này (note 2/2) · [↑ Video 1](#node-0pvbfce) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2–3/3** bắt đầu ở note này (note 2/2) · [↑ Video 1](#node-0pvbfce) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/s4c07jdxrcq.png" width="80%"></kbd></p>
 
@@ -835,7 +835,9 @@
 >
 > Code gọn trên GitHub: https://github.com/johntran-android/ml-from-scratch/tree/main/logistic-regression
 
-📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=-nOr_lIJoUQ)
+📹 Video 1: [Làm sao tính ma trận Hessian và bước Newton cho logistic regression?](https://www.youtube.com/watch?v=-nOr_lIJoUQ)
+
+📹 Video 2: [Làm sao cài đặt thuật toán Newton cho logistic regression bằng NumPy?](https://www.youtube.com/watch?v=TxZgQQbUmhA)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟡 Minor issues — ✅ **98/100** · ✓ Move on
