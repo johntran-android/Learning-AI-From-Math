@@ -15,7 +15,7 @@
 | | **Introduction to Section 10.4** · Mở đầu mục 10.4 | |
 | 1 | [Section 10.4 intro — motivation for large-sample interval estimation](#node-nojdikt)<br><sub>Mở đầu mục 10.4 — động lực cho ước lượng khoảng mẫu lớn</sub> |  |
 | | **Approximate maximum likelihood intervals** · Khoảng tin cậy hợp lý cực đại xấp xỉ | |
-| 2 | [Approximate MLE intervals — asymptotic distribution of MLE and variance](#node-tsuffya)<br><sub>Khoảng MLE xấp xỉ — phân phối tiệm cận của MLE và phương sai</sub> | [▶ Video 1](https://www.youtube.com/watch?v=beyWo5KCi6c)<br><sub>Approximate Maximum Likelihood Intervals — Statistical Inference - Casella</sub> |
+| 2 | [Approximate MLE intervals — asymptotic distribution of MLE and variance](#node-tsuffya)<br><sub>Khoảng MLE xấp xỉ — phân phối tiệm cận của MLE và phương sai</sub> | [▶ Video 1](https://www.youtube.com/watch?v=beyWo5KCi6c)<br><sub>Tự học Casella (10.4, P1): Tại sao h(θ̂) - h(θ) / √Var^(h(θ̂)) hội tụ về N(0,1)?</sub> |
 | 3 | [Approximate MLE intervals — recall of confidence interval concepts](#node-wgk17b3)<br><sub>Khoảng MLE xấp xỉ — nhắc lại khái niệm khoảng tin cậy</sub> |  |
 | | **Example 10.4.1 — Odds ratio interval** · Ví dụ 10.4.1 — Khoảng cho tỉ số chênh | |
 | 4 | [Example 10.4.1 — approximate confidence interval for the odds ratio](#node-0r0xeb1)<br><sub>Ví dụ 10.4.1 — khoảng tin cậy xấp xỉ cho tỉ số chênh</sub> |  |
@@ -33,7 +33,7 @@
 | 11 | [Example 10.4.4 — derivation using CLT and Slutsky's theorem](#node-jyt3fl4)<br><sub>Ví dụ 10.4.4 — dẫn xuất dùng CLT và định lý Slutsky</sub> |  |
 | 12 | [Example 10.4.4 — coverage probability and finite-sample performance](#node-ou7niep)<br><sub>Ví dụ 10.4.4 — xác suất bao phủ và hiệu năng cỡ mẫu hữu hạn</sub> |  |
 | | **Example 10.4.5 — Approximate Poisson interval** · Ví dụ 10.4.5 — Khoảng xấp xỉ cho phân phối Poisson | |
-| 13 | [Example 10.4.5 — comparing general method with model-specific interval](#node-entp6bp)<br><sub>Ví dụ 10.4.5 — so sánh phương pháp tổng quát với khoảng đặc thù</sub> | [▶ Video 4](https://www.youtube.com/watch?v=qi2c2LvaefU)<br><sub>Example 10.4.5 Approximate Poisson Interval — Statistical Inference - Casella</sub> |
+| 13 | [Example 10.4.5 — comparing general method with model-specific interval](#node-entp6bp)<br><sub>Ví dụ 10.4.5 — so sánh phương pháp tổng quát với khoảng đặc thù</sub> | [▶ Video 4](https://www.youtube.com/watch?v=qi2c2LvaefU)<br><sub>Tự học Casella (10.4, P4): Vì sao dùng √λ tốt hơn S cho khoảng tin cậy Poisson?</sub> |
 | | **Comparison of binomial intervals** · So sánh các khoảng tin cậy nhị thức | |
 | 14 | [Binomial comparison — wald interval versus score interval](#node-67eu3ou)<br><sub>So sánh khoảng nhị thức — khoảng Wald so với khoảng score</sub> |  |
 | 15 | [Binomial comparison — performance comparison of Wald, score, and LRT](#node-kjfkeh5)<br><sub>So sánh khoảng nhị thức — so sánh hiệu năng giữa Wald, score và LRT</sub> |  |
