@@ -15,7 +15,7 @@
 | | **Section 3.4 — Introduction** · Mục 3.4 — Mở đầu | |
 | 1 | [Introduction — motivation and advantages of the Bayesian approach](#node-4d86aho)<br><sub>Mở đầu — động lực và ưu điểm của cách tiếp cận Bayes</sub> |  |
 | | **Bayesian model comparison framework** · Khuôn khổ so sánh mô hình theo Bayes | |
-| 2 | [Framework — definition of models and comparison goals](#node-mg5ehv8)<br><sub>Khuôn khổ — định nghĩa mô hình và mục tiêu so sánh</sub> | [▶ Video 1](https://www.youtube.com/watch?v=tycNSi6cf2E)<br><sub>Bayesian Model Comparison — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 2 | [Framework — definition of models and comparison goals](#node-mg5ehv8)<br><sub>Khuôn khổ — định nghĩa mô hình và mục tiêu so sánh</sub> | [▶ Video 1](https://www.youtube.com/watch?v=tycNSi6cf2E)<br><sub>Tự học Bishop PRML (3.4): Giải thích model là gì và so sánh model theo Bayesian là sao?</sub> |
 | 3 | [Framework — model evidence, priors, and Bayes factor](#node-5ef8t75)<br><sub>Khuôn khổ — bằng chứng mô hình, tiên nghiệm và thừa số Bayes</sub> |  |
 | | **Model averaging and model selection** · Trung bình hóa và lựa chọn mô hình | |
 | 4 | [Averaging and selection — predictive distribution as mixture](#node-n24grkd)<br><sub>Trung bình và lựa chọn — phân phối dự đoán dạng hỗn hợp</sub> |  |
