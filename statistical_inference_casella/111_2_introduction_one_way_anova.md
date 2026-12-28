@@ -39,7 +39,7 @@
 | 16 | [Theorem 11.2.6 — motivation for linear combinations of means](#node-k4sw356)<br><sub>Định lý 11.2.6 — động lực nghiên cứu tổ hợp tuyến tính các trung bình</sub> |  |
 | 17 | [Theorem 11.2.6 — normality of cell means and linear combinations](#node-tp60spi)<br><sub>Định lý 11.2.6 — tính chuẩn của trung bình mẫu từng nhóm và tổ hợp tuyến tính</sub> | [▶ Video 2](https://www.youtube.com/watch?v=LLi-ShGm1AI)<br><sub>Oneway ANOVA Assumptions — Statistical Inference - Casella</sub> |
 | 18 | [Theorem 11.2.6 — pooled variance estimator and Student t distribution](#node-680r0w1)<br><sub>Định lý 11.2.6 — ước lượng phương sai gộp và phân phối Student t</sub> | [▶ Video 3](https://www.youtube.com/watch?v=ecVQI3CJzPc)<br><sub>Tự học Casella (11.1–2, P3): Vì sao thống kê ANOVA với S²_p tuân theo phân phối t bậc N-k?</sub> |
-| 19 | [Theorem 11.2.6 — deriving the t-test via likelihood ratio test](#node-gjyj05b)<br><sub>Định lý 11.2.6 — dẫn xuất kiểm định t bằng phương pháp tỷ số hợp lý</sub> | [▶ Video 4](https://www.youtube.com/watch?v=7zjlggrD-iQ)<br><sub>Làm sao dẫn xuất quy tắc t-test từ Likelihood Ratio Test?</sub> |
+| 19 | [Theorem 11.2.6 — deriving the t-test via likelihood ratio test](#node-gjyj05b)<br><sub>Định lý 11.2.6 — dẫn xuất kiểm định t bằng phương pháp tỷ số hợp lý</sub> | [▶ Video 4](https://www.youtube.com/watch?v=7zjlggrD-iQ)<br><sub>Tự học Casella (11.1–2, P4): Làm sao dẫn xuất quy tắc t-test từ Likelihood Ratio Test?</sub> |
 | 20 | [Theorem 11.2.6 — size alpha test for linear combinations of means](#node-a1xjk4i)<br><sub>Định lý 11.2.6 — kiểm định kích thước alpha cho tổ hợp tuyến tính trung bình</sub> |  |
 | 21 | [Theorem 11.2.6 — confidence intervals for linear combinations of means](#node-b20gnve)<br><sub>Định lý 11.2.6 — khoảng tin cậy cho tổ hợp tuyến tính các trung bình</sub> |  |
 | 22 | [Theorem 11.2.6 — two-sample mean difference as a contrast test](#node-g1b4gie)<br><sub>Định lý 11.2.6 — kiểm định sai khác hai trung bình dưới dạng tương phản</sub> |  |
@@ -1069,9 +1069,9 @@
 
 **🔗 See also:** [Theorem 5.3.1 — statement and properties of sample mean and variance](./53_sampling_from_the_normal_distribution.md#node-aytwme7) · [Theorem 5.3.1 — lemma 5.3.2: properties of chi-squared distribution](./53_sampling_from_the_normal_distribution.md#node-udtt0nq) · [t distribution — motivation: estimating variance of the sample mean](./53_sampling_from_the_normal_distribution.md#node-153vzn2) · [MGFs of sums — sum of independent Gamma variables](./46_multi_variate_distribution.md#node-08ciur5)
 
-🔗 **Video liên quan:** [Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?](https://www.youtube.com/watch?v=MRIIRaMOWAs) · [Đọc ghi chú: "t distribution — derivation of the PDF via bivariate transformation"](./53_sampling_from_the_normal_distribution.md#node-5eltn4g)
+🔗 **Video liên quan:** [Tự học Casella (5.3, P7): Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?](https://www.youtube.com/watch?v=MRIIRaMOWAs) · [Đọc ghi chú: "t distribution — derivation of the PDF via bivariate transformation"](./53_sampling_from_the_normal_distribution.md#node-5eltn4g)
 
-🔗 **Video liên quan:** [Chứng minh S² Chi-square — Statistical Inference - Casella](https://www.youtube.com/watch?v=V4s75gq78PI) · [Đọc ghi chú: "Theorem 5.3.1 — proof (c): distribution of S² by induction"](./53_sampling_from_the_normal_distribution.md#node-nh8m52t)
+🔗 **Video liên quan:** [Tự học Casella (5.3, P2): Tại sao (n-1)S²/σ² lại có phân phối Chi-Square χ²_{n-1}?](https://www.youtube.com/watch?v=V4s75gq78PI) · [Đọc ghi chú: "Theorem 5.3.1 — proof (c): distribution of S² by induction"](./53_sampling_from_the_normal_distribution.md#node-nh8m52t)
 
 <br>
 
