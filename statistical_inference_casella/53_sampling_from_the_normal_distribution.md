@@ -19,9 +19,9 @@
 | 3 | [Theorem 5.3.1 — proof (b): distribution of X̄ using MGF](#node-dg373v9)<br><sub>Định lý 5.3.1 — chứng minh (b): phân phối của X̄ bằng MGF</sub> |  |
 | 4 | [Theorem 5.3.1 — proof (a): independence of X̄ and S²](#node-z2xp2q0)<br><sub>Định lý 5.3.1 — chứng minh (a): tính độc lập của X̄ và S²</sub> |  |
 | 5 | [Theorem 5.3.1 — lemma 5.3.2: properties of chi-squared distribution](#node-udtt0nq)<br><sub>Định lý 5.3.1 — bổ đề 5.3.2: tính chất của phân phối chi-bình phương</sub> |  |
-| 6 | [Theorem 5.3.1 — proof (c): distribution of S² by induction](#node-nh8m52t)<br><sub>Định lý 5.3.1 — chứng minh (c): phân phối của S² bằng quy nạp</sub> | [▶ Video 2](https://www.youtube.com/watch?v=V4s75gq78PI) · [▶ Video 3](https://www.youtube.com/watch?v=4QKRIw9ZxL8) · [▶ Video 4](https://www.youtube.com/watch?v=ZqHWCkV8iG0)<br><sub>Chứng minh S² Chi-square — Statistical Inference - Casella</sub><br><sub>Ôn nhanh location scale family.</sub><br><sub>Chứng minh X,Y ~ normal độc lập thì X+Y cũng là normal</sub> |
+| 6 | [Theorem 5.3.1 — proof (c): distribution of S² by induction](#node-nh8m52t)<br><sub>Định lý 5.3.1 — chứng minh (c): phân phối của S² bằng quy nạp</sub> | [▶ Video 2](https://www.youtube.com/watch?v=V4s75gq78PI) · [▶ Video 3](https://www.youtube.com/watch?v=4QKRIw9ZxL8) · [▶ Video 4](https://www.youtube.com/watch?v=ZqHWCkV8iG0)<br><sub>Tự học Casella (5.3, P2): Tại sao (n-1)S²/σ² lại có phân phối Chi-Square χ²_{n-1}?</sub><br><sub>Tự học Casella (5.3, P3): Ôn nhanh location scale family.</sub><br><sub>Tự học Casella (5.3, P4): Chứng minh X,Y ~ normal độc lập thì X+Y cũng là normal</sub> |
 | | **Lemma 5.3.3 — Independence of linear forms of normal variables** · Bổ đề 5.3.3 — Tính độc lập của tổ hợp tuyến tính biến chuẩn | |
-| 7 | [Lemma 5.3.3 — statement: independence of linear combinations via covariance](#node-qx3kch2)<br><sub>Bổ đề 5.3.3 — phát biểu: tính độc lập của tổ hợp tuyến tính qua hiệp phương sai</sub> | [▶ Video 5](https://www.youtube.com/watch?v=VUCJsx5AnYs)<br><sub>Khi nào Cov(Ui, Vr) = 0 tương đương tính độc lập?</sub> |
+| 7 | [Lemma 5.3.3 — statement: independence of linear combinations via covariance](#node-qx3kch2)<br><sub>Bổ đề 5.3.3 — phát biểu: tính độc lập của tổ hợp tuyến tính qua hiệp phương sai</sub> | [▶ Video 5](https://www.youtube.com/watch?v=VUCJsx5AnYs)<br><sub>Tự học Casella (5.3, P5): Khi nào Cov(Ui, Vr) = 0 tương đương tính độc lập?</sub> |
 | 8 | [Lemma 5.3.3 — proof (1/3): zero covariance condition for independence](#node-91dxhtz)<br><sub>Bổ đề 5.3.3 — chứng minh (1/3): điều kiện hiệp phương sai triệt tiêu để độc lập</sub> |  |
 | 9 | [Lemma 5.3.3 — proof (2/3): bivariate transformation for n = 2](#node-l2y727n)<br><sub>Bổ đề 5.3.3 — chứng minh (2/3): biến đổi hai chiều cho trường hợp n = 2</sub> |  |
 | 10 | [Lemma 5.3.3 — proof (3/3): independence of random vectors via joint PDF](#node-25t5b1y)<br><sub>Bổ đề 5.3.3 — chứng minh (3/3): tính độc lập của vector ngẫu nhiên qua PDF đồng thời</sub> |  |
@@ -31,7 +31,7 @@
 | 13 | [t distribution — motivation: estimating variance of the sample mean](#node-153vzn2)<br><sub>Phân phối t — động lực: ước lượng phương sai của trung bình mẫu</sub> |  |
 | 14 | [t distribution — derivation of the studentised sample mean statistic](#node-iwzyu9l)<br><sub>Phân phối t — biến đổi thống kê trung bình mẫu chuẩn hóa theo S</sub> |  |
 | 15 | [t distribution — definition and PDF of Student's t distribution](#node-isdevob)<br><sub>Phân phối t — định nghĩa và PDF của phân phối t của Student</sub> |  |
-| 16 | [t distribution — derivation of the PDF via bivariate transformation](#node-5eltn4g)<br><sub>Phân phối t — tìm PDF thông qua phép biến đổi hai chiều</sub> | [▶ Video 6](https://www.youtube.com/watch?v=rrOrZFTeyVE) · [▶ Video 7](https://www.youtube.com/watch?v=MRIIRaMOWAs)<br><sub>Derive pdf của phân phối t-Student — Statistical Inference - Casella</sub><br><sub>Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?</sub> |
+| 16 | [t distribution — derivation of the PDF via bivariate transformation](#node-5eltn4g)<br><sub>Phân phối t — tìm PDF thông qua phép biến đổi hai chiều</sub> | [▶ Video 6](https://www.youtube.com/watch?v=rrOrZFTeyVE) · [▶ Video 7](https://www.youtube.com/watch?v=MRIIRaMOWAs)<br><sub>Tự học Casella (5.3, P6): Làm sao tìm hàm mật độ Student's t từ tỷ số U/√(V/p)?</sub><br><sub>Tự học Casella (5.3, P7): Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?</sub> |
 | 17 | [t distribution — moments and non-existence of MGF](#node-ouu5cht)<br><sub>Phân phối t — các mô-men và sự không tồn tại của hàm MGF</sub> |  |
 | | **Snedecor's F distribution** · Phân phối F của Snedecor | |
 | 18 | [F distribution — motivation: comparing population variances via sample variances](#node-dl1mlxm)<br><sub>Phân phối F — động lực: so sánh phương sai tổng thể qua phương sai mẫu</sub> |  |
@@ -1266,11 +1266,11 @@
 >
 > Vậy ta có (n-1) S²/σ² \~ χ²\_n-1, chứng minh xong ý c).
 
-📹 Video 1: [Chứng minh S² Chi-square — Statistical Inference - Casella](https://www.youtube.com/watch?v=V4s75gq78PI)
+📹 Video 1: [Tự học Casella (5.3, P2): Tại sao (n-1)S²/σ² lại có phân phối Chi-Square χ²_{n-1}?](https://www.youtube.com/watch?v=V4s75gq78PI)
 
-📹 Video 2: [Ôn nhanh location scale family.](https://www.youtube.com/watch?v=4QKRIw9ZxL8)
+📹 Video 2: [Tự học Casella (5.3, P3): Ôn nhanh location scale family.](https://www.youtube.com/watch?v=4QKRIw9ZxL8)
 
-📹 Video 3: [Chứng minh X,Y ~ normal độc lập thì X+Y cũng là normal](https://www.youtube.com/watch?v=ZqHWCkV8iG0)
+📹 Video 3: [Tự học Casella (5.3, P4): Chứng minh X,Y ~ normal độc lập thì X+Y cũng là normal](https://www.youtube.com/watch?v=ZqHWCkV8iG0)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -2702,9 +2702,9 @@
 >
 > Đây chính là công thức pdf của Student t p bậc tự do,
 
-📹 Video 1: [Derive pdf của phân phối t-Student — Statistical Inference - Casella](https://www.youtube.com/watch?v=rrOrZFTeyVE)
+📹 Video 1: [Tự học Casella (5.3, P6): Làm sao tìm hàm mật độ Student's t từ tỷ số U/√(V/p)?](https://www.youtube.com/watch?v=rrOrZFTeyVE)
 
-📹 Video 2: [Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?](https://www.youtube.com/watch?v=MRIIRaMOWAs)
+📹 Video 2: [Tự học Casella (5.3, P7): Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?](https://www.youtube.com/watch?v=MRIIRaMOWAs)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
