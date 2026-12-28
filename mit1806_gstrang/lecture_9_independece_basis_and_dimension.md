@@ -22,7 +22,7 @@
 | | **Linear independence of vectors** · Sự độc lập tuyến tính của các vector | |
 | 4 | [Linear independence — definition](#node-efjctea)<br><sub>Độc lập tuyến tính — định nghĩa</sub> | [▶ Video 2](https://www.youtube.com/watch?v=OpXy96ENApE)<br><sub>Vì sao x1 phụ thuộc khi tạo được từ x2 và x3?</sub> |
 | 5 | [Linear independence — example of collinear vectors](#node-29fsud0)<br><sub>Độc lập tuyến tính — ví dụ về hai vector cùng phương</sub> |  |
-| 6 | [Linear independence — example with a zero vector](#node-b24kult)<br><sub>Độc lập tuyến tính — ví dụ với vector không</sub> | [▶ Video 3](https://www.youtube.com/watch?v=GCwrn_86Gos)<br><sub>Sự phụ thuộc tuyến tính — MIT 18.06</sub> |
+| 6 | [Linear independence — example with a zero vector](#node-b24kult)<br><sub>Độc lập tuyến tính — ví dụ với vector không</sub> | [▶ Video 3](https://www.youtube.com/watch?v=GCwrn_86Gos)<br><sub>Tự học MIT 18.06 (Bài 9, P3): Tại sao tập chứa vector không luôn phụ thuộc tuyến tính?</sub> |
 | 7 | [Linear independence — property: zero vector implies dependence](#node-kn8ookr)<br><sub>Độc lập tuyến tính — tính chất: chứa vector không thì phụ thuộc</sub> |  |
 | 8 | [Linear independence — example: two versus three vectors in R²](#node-ylj0igo)<br><sub>Độc lập tuyến tính — ví dụ: hai so với ba vector trong R²</sub> |  |
 | 9 | [Linear independence — summary of definition](#node-xhiu9me)<br><sub>Độc lập tuyến tính — tóm tắt định nghĩa</sub> |  |
