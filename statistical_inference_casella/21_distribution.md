@@ -30,7 +30,7 @@
 | | **Example — Inverted gamma distribution** · Ví dụ — Phân phối gamma nghịch đảo | |
 | 10 | [Inverted gamma — deriving PDF of 1/X](#node-rpp5mf7)<br><sub>Gamma nghịch đảo — tìm PDF của 1/X</sub> |  |
 | | **Transformation Y = X²** · Biến đổi Y = X² | |
-| 11 | [Transformation Y = X² — non-monotone analysis via CDF](#node-6yi0r3h)<br><sub>Biến đổi Y = X² — phân tích hàm không đơn điệu qua CDF</sub> | [▶ Video 1](https://www.youtube.com/watch?v=KRX39ibcBlE)<br><sub>PDF của Y=X² — Statistical Inference - Casella</sub> |
+| 11 | [Transformation Y = X² — non-monotone analysis via CDF](#node-6yi0r3h)<br><sub>Biến đổi Y = X² — phân tích hàm không đơn điệu qua CDF</sub> | [▶ Video 1](https://www.youtube.com/watch?v=KRX39ibcBlE)<br><sub>Tự học Casella (2.1): Làm sao tìm PDF của Y = X² từ hàm CDF?</sub> |
 | | **Theorem 2.1.8 — Partition theorem for transformations** · Định lý 2.1.8 — Định lý phân hoạch cho phép biến đổi | |
 | 12 | [Theorem 2.1.8 — statement and proof outline](#node-hbxp4xf)<br><sub>Định lý 2.1.8 — phát biểu và phác thảo chứng minh</sub> |  |
 | 13 | [Theorem 2.1.8 — application to standard normal squared giving χ²₁](#node-f14tr9i)<br><sub>Định lý 2.1.8 — ứng dụng cho bình phương chuẩn tắc ra χ²₁</sub> |  |
