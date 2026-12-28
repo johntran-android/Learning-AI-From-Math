@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1797917573612,
+  "publishedAt": 1798424736270,
   "sections": [
     {
       "title": "📋 Overview",
@@ -673,7 +673,7 @@
     },
     {
       "id": "JFnEmNLS8qo",
-      "title": "Vì sao trị riêng chính là phương sai theo phương vectơ riêng?",
+      "title": "Tự học Bishop PRML (2.3, P4): Vì sao trị riêng chính là phương sai theo phương vectơ riêng?",
       "uploadedAt": 1797467610326,
       "at": [
         "2.3.0 Gaussian Distribution"
@@ -699,7 +699,7 @@
     },
     {
       "id": "EJiJJy2Vz2k",
-      "title": "Vì sao đường đồng mức Gaussian là hình elip theo eigenvector?",
+      "title": "Tự học Bishop PRML (2.3, P3): Vì sao đường đồng mức Gaussian là hình elip theo eigenvector?",
       "uploadedAt": 1797203210299,
       "at": [
         "2.3.0 Gaussian Distribution"
@@ -715,7 +715,7 @@
     },
     {
       "id": "B_vTvxb-xfg",
-      "title": "Vì sao ma trận hiệp phương sai Gaussian luôn đối xứng?",
+      "title": "Tự học Bishop PRML (2.3, P1): Vì sao ma trận hiệp phương sai Gaussian luôn đối xứng?",
       "uploadedAt": 1797033470352,
       "at": [
         "2.3.0 Gaussian Distribution"
@@ -1507,7 +1507,7 @@
     },
     {
       "id": "_IFymiaGRCQ",
-      "title": "Làm Sao Xấp Xỉ Model Evidence Từ Normalizing Constant Z?",
+      "title": "Tự học Bishop PRML (4.4.1, P1): Làm Sao Xấp Xỉ Model Evidence Từ Normalizing Constant Z?",
       "uploadedAt": 1791236305241,
       "at": [
         "4.4.1 Model comparison and BIC"
@@ -1750,7 +1750,7 @@
     },
     {
       "id": "5kKAasvIeGI",
-      "title": "Vì Sao Basis Function ϕ(x) Biến Dữ Liệu Thành Linearly Separable?",
+      "title": "Tự học Bishop PRML (4.3.1): Vì Sao Basis Function ϕ(x) Biến Dữ Liệu Thành Linearly Separable?",
       "uploadedAt": 1789771898531,
       "at": [
         "Section 4.3.1 — feature space transformation and decision boundaries",
@@ -1822,7 +1822,7 @@
     },
     {
       "id": "PEL_sI4YGSg",
-      "title": "Tại sao không tối ưu Perceptron bằng số ca phân loại sai?",
+      "title": "Tự học Bishop PRML (4.1.7): Tại sao không tối ưu Perceptron bằng số ca phân loại sai?",
       "uploadedAt": 1789160475415,
       "at": [
         "4.1.7 Perceptron"
