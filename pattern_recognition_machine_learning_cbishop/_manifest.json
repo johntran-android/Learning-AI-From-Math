@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1798473396152,
+  "publishedAt": 1798474681235,
   "sections": [
     {
       "title": "📋 Overview",
@@ -879,7 +879,7 @@
     },
     {
       "id": "fGd-ViSTpuo",
-      "title": "Vì sao cần lambda riêng cho từng layer trong L2 regularization?",
+      "title": "Tự học Bishop PRML (5.5.1, P2): Vì sao cần lambda riêng cho từng layer trong L2 regularization?",
       "uploadedAt": 1794455226702,
       "at": [
         "5.5.1 Consistent Gaussian priors"
@@ -912,7 +912,7 @@
     },
     {
       "id": "psQkLoQpYdI",
-      "title": "Làm sao tính Hessian cho trọng số ở hai tầng khác nhau? (phần 2)",
+      "title": "Tự học Bishop PRML (5.4.5, P2): Làm sao tính Hessian cho trọng số ở hai tầng khác nhau?",
       "uploadedAt": 1794013870968,
       "at": [
         "5.4.5 Exact evaluation of the Hessian"
@@ -939,7 +939,7 @@
     },
     {
       "id": "xxcxiTXNEYo",
-      "title": "Vì sao yn - tn có kỳ vọng bằng 0?",
+      "title": "Tự học Bishop PRML (5.4.2, P3): Vì sao yn - tn có kỳ vọng bằng 0?",
       "uploadedAt": 1793927309462,
       "at": [
         "Section 5.4.2 — probabilistic justification for dropping the residual term",
@@ -968,7 +968,7 @@
     },
     {
       "id": "0ZCEjdG0CXs",
-      "title": "Làm sao tính xấp xỉ đường chéo ma trận Hessian bằng backprop?",
+      "title": "Tự học Bishop PRML (5.4): Làm sao tính xấp xỉ đường chéo ma trận Hessian bằng backprop?",
       "uploadedAt": 1793834142716,
       "at": [
         "Section 5.4.1 — multivariable chain rule for diagonal elements",
@@ -1003,7 +1003,7 @@
     },
     {
       "id": "bbf8qVhzBL8",
-      "title": "Tại sao phân phối hậu nghiệm của Bernoulli lại ra Beta?",
+      "title": "Tự học Bishop PRML (2.1, P5): Tại sao phân phối hậu nghiệm của Bernoulli lại ra Beta?",
       "uploadedAt": 1793588787860,
       "at": [
         "2.1 Binary Variables"
@@ -1027,7 +1027,7 @@
     },
     {
       "id": "ynakCCSkgh0",
-      "title": "Cách Tính Đạo Hàm Backprop Trong Mạng 2 Layer Dùng Hàm Tanh?",
+      "title": "Tự học Bishop PRML (5.3.2): Cách Tính Đạo Hàm Backprop Trong Mạng 2 Layer Dùng Hàm Tanh?",
       "uploadedAt": 1793394902361,
       "at": [
         "5.3.2 A simple example"
@@ -1060,7 +1060,7 @@
     },
     {
       "id": "fdCQxx5mvnE",
-      "title": "Vì sao Gradient giúp giảm số bước tính từ O(M³) xuống O(M²)?",
+      "title": "Tự học Bishop PRML (5.2.3): Vì sao Gradient giúp giảm số bước tính từ O(M³) xuống O(M²)?",
       "uploadedAt": 1793246975209,
       "at": [
         "5.2.3 Use of gradient information"
@@ -1068,7 +1068,7 @@
     },
     {
       "id": "Vb8O7m3jSBQ",
-      "title": "Vì sao trị riêng Hessian H quyết định trục elip hàm lỗi E(w)?",
+      "title": "Tự học Bishop PRML (5.2.2, P2): Vì sao trị riêng Hessian H quyết định trục elip hàm lỗi E(w)?",
       "uploadedAt": 1793148735005,
       "at": [
         "Section 5.2.2 — taylor expansion of error function",
@@ -1078,7 +1078,7 @@
     },
     {
       "id": "Rzqf70LRGXU",
-      "title": "Vì sao ma trận chuyển cơ sở lại có dạng U^-1 V?",
+      "title": "Tự học Bishop PRML (5.2.2, P1): Vì sao ma trận chuyển cơ sở lại có dạng U^-1 V?",
       "uploadedAt": 1793140485123,
       "at": [
         "Section 5.2.2 — taylor expansion of error function",
@@ -1088,7 +1088,7 @@
     },
     {
       "id": "hY_5sPoMfWE",
-      "title": "Làm sao suy ra công thức PMF của phân phối nhị thức Binomial(n, p)?",
+      "title": "Tự học Bishop PRML (2.1, P3): Làm sao suy ra công thức PMF của phân phối nhị thức Binomial(n, p)?",
       "uploadedAt": 1792968934316,
       "at": [
         "2.1 Binary Variables"
@@ -1130,7 +1130,7 @@
     },
     {
       "id": "_ny2GNFdhfo",
-      "title": "So sánh logistic regression và neural network",
+      "title": "Tự học Bishop PRML (5.2, P7): So sánh logistic regression và neural network",
       "uploadedAt": 1792874991241,
       "at": [
         "Section 5.2 intro — probabilistic interpretation of network outputs",
@@ -1139,7 +1139,7 @@
     },
     {
       "id": "kbQmbgK_CTY",
-      "title": "Tại sao đạo hàm ∂E/∂a_k lại bằng y_k - t_k?",
+      "title": "Tự học Bishop PRML (5.2, P6): Tại sao đạo hàm ∂E/∂a_k lại bằng y_k - t_k?",
       "uploadedAt": 1792874521839,
       "at": [
         "Section 5.2 intro — probabilistic interpretation of network outputs",
@@ -1148,7 +1148,7 @@
     },
     {
       "id": "SCVs2NRRo7s",
-      "title": "Cách suy ra hàm Cross-Entropy Multi-Label từ phân phối Bernoulli?",
+      "title": "Tự học Bishop PRML (5.2, P5): Cách suy ra hàm Cross-Entropy Multi-Label từ phân phối Bernoulli?",
       "uploadedAt": 1792800866564,
       "at": [
         "Section 5.2 intro — probabilistic interpretation of network outputs",
@@ -1226,7 +1226,7 @@
     },
     {
       "id": "AvNmmtQ7ZiA",
-      "title": "Tại sao hàm lỗi Sum of Squares lại viết bằng Trace?",
+      "title": "Tự học Bishop PRML (4.1.3, P2): Tại sao hàm lỗi Sum of Squares lại viết bằng Trace?",
       "uploadedAt": 1792193504242,
       "at": [
         "4.1.3 Least squares for classification"
@@ -1234,7 +1234,7 @@
     },
     {
       "id": "PN_OLQMByOU",
-      "title": "Tại sao Least Squares ước lượng xác suất P(C|x) ngoài (0, 1)?",
+      "title": "Tự học Bishop PRML (4.1.3, P1): Tại sao Least Squares ước lượng xác suất P(C|x) ngoài (0, 1)?",
       "uploadedAt": 1792191529035,
       "at": [
         "4.1.3 Least squares for classification"
@@ -1308,7 +1308,7 @@
     },
     {
       "id": "Y4YG0TJQ-tA",
-      "title": "Inference khác Decision thế nào trong chẩn đoán ung thư?",
+      "title": "Tự học Bishop PRML (1.5, P2): Inference khác Decision thế nào trong chẩn đoán ung thư?",
       "uploadedAt": 1791930582295,
       "at": [
         "Section 1.5 — medical diagnosis example",
@@ -1337,7 +1337,7 @@
     },
     {
       "id": "qOrOKM71YhI",
-      "title": "Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?",
+      "title": "Tự học Bishop PRML (4.5.2, P6): Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?",
       "uploadedAt": 1791909797690,
       "at": [
         "4.5.2 Predictive distribution"
@@ -1345,7 +1345,7 @@
     },
     {
       "id": "pqzGU1xMTGo",
-      "title": "Tại sao λ² = π/8 khi xấp xỉ Sigmoid bằng Probit?",
+      "title": "Tự học Bishop PRML (4.5.2, P5): Tại sao λ² = π/8 khi xấp xỉ Sigmoid bằng Probit?",
       "uploadedAt": 1791844365267,
       "at": [
         "4.5.2 Predictive distribution"
@@ -1364,7 +1364,7 @@
     },
     {
       "id": "9RZ7m6mqCDc",
-      "title": "Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)",
+      "title": "Tự học Bishop PRML (1.5, P11): Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)",
       "uploadedAt": 1791762526956,
       "at": [
         "Section 1.5.5 — regression context and optimal predictor problem",
@@ -1375,7 +1375,7 @@
     },
     {
       "id": "qpbXwm7Wsy8",
-      "title": "Tại sao lại dùng wᵀx làm prediction trong Linear Regression?",
+      "title": "Tự học Bishop PRML (1.5, P10): Tại sao lại dùng wᵀx làm prediction trong Linear Regression?",
       "uploadedAt": 1791761893964,
       "at": [
         "Section 1.5.5 — regression context and optimal predictor problem",
@@ -1386,7 +1386,7 @@
     },
     {
       "id": "8K6GOCshz9Q",
-      "title": "Vì sao X là normal thì Y = AX cũng vậy?",
+      "title": "Tự học Bishop PRML (4.5.2, P4): Vì sao X là normal thì Y = AX cũng vậy?",
       "uploadedAt": 1791672266066,
       "at": [
         "4.5.2 Predictive distribution"
@@ -1394,7 +1394,7 @@
     },
     {
       "id": "8da1j43ayzk",
-      "title": "Vì sao X là normal thì Y = AX cũng vậy? (Learn with me)",
+      "title": "Tự học Bishop PRML (4.5.2, P3): Vì sao X là normal thì Y = AX cũng vậy? (Learn with me)",
       "uploadedAt": 1791671525136,
       "at": [
         "4.5.2 Predictive distribution"
@@ -1402,7 +1402,7 @@
     },
     {
       "id": "Zo8OaL3lIDI",
-      "title": "Làm sao rút tích phân M chiều σ(wᵀΦ) về một biến a?",
+      "title": "Tự học Bishop PRML (4.5.2, P2): Làm sao rút tích phân M chiều σ(wᵀΦ) về một biến a?",
       "uploadedAt": 1791591461640,
       "at": [
         "4.5.2 Predictive distribution"
@@ -1410,7 +1410,7 @@
     },
     {
       "id": "pYfey6Xqi14",
-      "title": "Vì Sao Tích Phân M Chiều σ(wᵀΦ) Tính Được Qua LOTUS?",
+      "title": "Tự học Bishop PRML (4.5.2, P1): Vì Sao Tích Phân M Chiều σ(wᵀΦ) Tính Được Qua LOTUS?",
       "uploadedAt": 1791589439712,
       "at": [
         "4.5.2 Predictive distribution"
@@ -1440,7 +1440,7 @@
     },
     {
       "id": "BOlKZldjLic",
-      "title": "Làm sao dùng Laplace Approximation xấp xỉ Posterior trong Logistic Regression?",
+      "title": "Tự học Bishop PRML: Làm sao dùng Laplace Approximation xấp xỉ Posterior trong Logistic Regression?",
       "uploadedAt": 1791416448429,
       "at": [
         "Section 4.5.1 — method (1/2): laplace framework and prior specification",
@@ -1459,7 +1459,7 @@
     },
     {
       "id": "jg-WZOiNjuk",
-      "title": "Tại sao dự đoán tối ưu với Squared Loss lại là E[t|x]?",
+      "title": "Tự học Bishop PRML (3.1, P3): Tại sao dự đoán tối ưu với Squared Loss lại là E[t|x]?",
       "uploadedAt": 1791407367226,
       "at": [
         "3.1.0 Linear Regression and Basis Functions"
@@ -1467,7 +1467,7 @@
     },
     {
       "id": "_xIqFZNeKYE",
-      "title": "Tại sao E[t|x] là dự đoán tối ưu cho squared loss?",
+      "title": "Tự học Bishop PRML (3.1, P2): Tại sao E[t|x] là dự đoán tối ưu cho squared loss?",
       "uploadedAt": 1791406705520,
       "at": [
         "3.1.0 Linear Regression and Basis Functions"
@@ -1483,7 +1483,7 @@
     },
     {
       "id": "k8p6u6uWNU8",
-      "title": "Tại sao Occam Factor phạt mô hình bằng -(1/2)M ln N?",
+      "title": "Tự học Bishop PRML (4.4.1, P3): Tại sao Occam Factor phạt mô hình bằng -(1/2)M ln N?",
       "uploadedAt": 1791392261297,
       "at": [
         "4.4.1 Model comparison and BIC"
@@ -1491,7 +1491,7 @@
     },
     {
       "id": "zhoOSzo1jv4",
-      "title": "Vì sao Occam Factor xấp xỉ thành -(1/2)M ln N trong BIC?",
+      "title": "Tự học Bishop PRML (4.4.1, P2): Vì sao Occam Factor xấp xỉ thành -(1/2)M ln N trong BIC?",
       "uploadedAt": 1791383060015,
       "at": [
         "4.4.1 Model comparison and BIC"
