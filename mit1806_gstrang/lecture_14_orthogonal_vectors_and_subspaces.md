@@ -15,7 +15,7 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Introduction — Orthogonality of subspaces** · Mở đầu — Trực giao của các không gian con | |
-| 1 | [Introduction — goal: orthogonal vector spaces](#node-meitfuf)<br><sub>Mở đầu — mục tiêu: các không gian vector trực giao</sub> | [▶ Video 1](https://www.youtube.com/watch?v=GomcsySSQCw)<br><sub>Tại sao row space và null space luôn trực giao với nhau?</sub> |
+| 1 | [Introduction — goal: orthogonal vector spaces](#node-meitfuf)<br><sub>Mở đầu — mục tiêu: các không gian vector trực giao</sub> | [▶ Video 1](https://www.youtube.com/watch?v=GomcsySSQCw)<br><sub>Tự học MIT 18.06 (Bài 14, P1): Tại sao row space và null space luôn trực giao với nhau?</sub> |
 | 2 | [Introduction — overview: orthogonality of the four subspaces](#node-q0ahb9j)<br><sub>Mở đầu — tổng quan: tính trực giao của bốn không gian con</sub> |  |
 | | **Orthogonal vectors and the Pythagorean theorem** · Vector trực giao và định lý Pythagoras | |
 | 3 | [Orthogonal vectors — definition: dot product equals zero](#node-hhd9hzt)<br><sub>Vector trực giao — định nghĩa: tích vô hướng bằng 0</sub> |  |
@@ -37,7 +37,7 @@
 | 17 | [Fundamental subspaces — confirmation: row space ⊥ nullspace](#node-u3tyh6t)<br><sub>Không gian con cơ bản — xác nhận: không gian hàng ⊥ không gian null</sub> |  |
 | 18 | [Fundamental subspaces — proof: column space ⊥ left nullspace](#node-h8zlxjg)<br><sub>Không gian con cơ bản — chứng minh: không gian cột ⊥ không gian null trái</sub> |  |
 | 19 | [Fundamental subspaces — orthogonal pairs decomposition of Rⁿ and Rᵐ](#node-sb1dwsz)<br><sub>Không gian con cơ bản — các cặp trực giao phân chia Rⁿ và Rᵐ</sub> |  |
-| 20 | [Fundamental subspaces — dimensions must add up: r + (n - r) = n](#node-pojvq4a)<br><sub>Không gian con cơ bản — tổng số chiều phải bằng n: r + (n - r) = n</sub> | [▶ Video 2](https://www.youtube.com/watch?v=53VJU032wbM)<br><sub>Row space và null space có thể cùng là đường thẳng không?</sub> |
+| 20 | [Fundamental subspaces — dimensions must add up: r + (n - r) = n](#node-pojvq4a)<br><sub>Không gian con cơ bản — tổng số chiều phải bằng n: r + (n - r) = n</sub> | [▶ Video 2](https://www.youtube.com/watch?v=53VJU032wbM)<br><sub>Tự học MIT 18.06 (Bài 14, P2): Row space và null space có thể cùng là đường thẳng không?</sub> |
 | 21 | [Fundamental subspaces — example: rank-1 matrix with line and plane](#node-wm23y80)<br><sub>Không gian con cơ bản — ví dụ: ma trận hạng 1 gồm đường và mặt phẳng</sub> |  |
 | 22 | [Fundamental subspaces — geometric view: normal vector and nullspace plane](#node-mp2yafb)<br><sub>Không gian con cơ bản — góc nhìn hình học: pháp tuyến và mặt phẳng null</sub> |  |
 | 23 | [Fundamental subspaces — definition: orthogonal complements in Rⁿ](#node-7q5uw9k)<br><sub>Không gian con cơ bản — định nghĩa: phần bù trực giao trong Rⁿ</sub> |  |
