@@ -35,7 +35,7 @@
 | 15 | [Theorem 4.2.10 — statement and proof of product expectation](#node-8f0x6br)<br><sub>Định lý 4.2.10 — phát biểu và chứng minh kỳ vọng của tích</sub> |  |
 | 16 | [Theorem 4.2.10 — example 4.2.11: independent exponential expectations](#node-6pr996h)<br><sub>Định lý 4.2.10 — ví dụ 4.2.11: kỳ vọng các biến mũ độc lập</sub> |  |
 | | **Theorem 4.2.12 — MGF of the sum of independent variables** · Định lý 4.2.12 — MGF của tổng các biến ngẫu nhiên độc lập | |
-| 17 | [Theorem 4.2.12 — statement and proof](#node-hx6s7er)<br><sub>Định lý 4.2.12 — phát biểu và chứng minh</sub> | [▶ Video 1](https://www.youtube.com/watch?v=PWkRReS5oM8)<br><sub>Làm sao dùng LOTUS tính hàm MGF của phân phối chuẩn?</sub> |
+| 17 | [Theorem 4.2.12 — statement and proof](#node-hx6s7er)<br><sub>Định lý 4.2.12 — phát biểu và chứng minh</sub> | [▶ Video 1](https://www.youtube.com/watch?v=PWkRReS5oM8)<br><sub>Tự học Casella (4.2): Làm sao dùng LOTUS tính hàm MGF của phân phối chuẩn?</sub> |
 | 18 | [Theorem 4.2.12 — application to sum of independent normal variables](#node-tk1wnj7)<br><sub>Định lý 4.2.12 — ứng dụng cho tổng các biến chuẩn độc lập</sub> |  |
 
 ---
