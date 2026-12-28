@@ -1,6 +1,6 @@
 {
   "title": "MIT 18.06",
-  "publishedAt": 1798424745598,
+  "publishedAt": 1798473442749,
   "sections": [
     {
       "title": "18.03 Lec 25",
@@ -272,7 +272,7 @@
     },
     {
       "id": "53VJU032wbM",
-      "title": "Row space và null space có thể cùng là đường thẳng không?",
+      "title": "Tự học MIT 18.06 (Bài 14, P2): Row space và null space có thể cùng là đường thẳng không?",
       "uploadedAt": 1795308672653,
       "at": [
         "LECTURE 14: ORTHOGONAL VECTORS AND SUBSPACES"
@@ -280,7 +280,7 @@
     },
     {
       "id": "GomcsySSQCw",
-      "title": "Tại sao row space và null space luôn trực giao với nhau?",
+      "title": "Tự học MIT 18.06 (Bài 14, P1): Tại sao row space và null space luôn trực giao với nhau?",
       "uploadedAt": 1795065232121,
       "at": [
         "LECTURE 14: ORTHOGONAL VECTORS AND SUBSPACES"
@@ -288,7 +288,7 @@
     },
     {
       "id": "x6hV9XYOkH8",
-      "title": "Tại sao ma trận khử E cho biết cơ sở Left Nullspace?",
+      "title": "Tự học MIT 18.06 (Bài 10, P4): Tại sao ma trận khử E cho biết cơ sở Left Nullspace?",
       "uploadedAt": 1793495921144,
       "at": [
         "LECTURE 10: THE FOUR FUNDAMENTAL SUBSPACES"
@@ -296,7 +296,7 @@
     },
     {
       "id": "FGeUpJFwQFM",
-      "title": "Tại sao khử Gauss đổi Column Space nhưng giữ nguyên Row Space?",
+      "title": "Tự học MIT 18.06 (Bài 10, P3): Tại sao khử Gauss đổi Column Space nhưng giữ nguyên Row Space?",
       "uploadedAt": 1793470183626,
       "at": [
         "LECTURE 10: THE FOUR FUNDAMENTAL SUBSPACES"
@@ -336,7 +336,7 @@
     },
     {
       "id": "RlPbmEXWyTM",
-      "title": "Khi nào các vector v1,...,vl span một không gian vector?",
+      "title": "Tự học MIT 18.06 (Bài 9, P6): Khi nào các vector v1,...,vl span một không gian vector?",
       "uploadedAt": 1792024407738,
       "at": [
         "LECTURE 9: INDEPENDECE, BASIS, AND DIMENSION"
@@ -344,7 +344,7 @@
     },
     {
       "id": "NrYt3dlnowY",
-      "title": "Tại Sao Rank = n Thì Không Có Biến Tự Do?",
+      "title": "Tự học MIT 18.06 (Bài 9, P5): Tại Sao Rank = n Thì Không Có Biến Tự Do?",
       "uploadedAt": 1792022319119,
       "at": [
         "LECTURE 9: INDEPENDECE, BASIS, AND DIMENSION"
@@ -368,7 +368,7 @@
     },
     {
       "id": "OpXy96ENApE",
-      "title": "Vì sao x1 phụ thuộc khi tạo được từ x2 và x3?",
+      "title": "Tự học MIT 18.06 (Bài 9, P2): Vì sao x1 phụ thuộc khi tạo được từ x2 và x3?",
       "uploadedAt": 1791949409848,
       "at": [
         "LECTURE 9: INDEPENDECE, BASIS, AND DIMENSION"
@@ -376,7 +376,7 @@
     },
     {
       "id": "OeiSCA8vnoU",
-      "title": "Tại Sao Ax=0 Có Nghiệm Khác 0 Khi Hàng Ít Hơn Cột?",
+      "title": "Tự học MIT 18.06 (Bài 9, P1): Tại Sao Ax=0 Có Nghiệm Khác 0 Khi Hàng Ít Hơn Cột?",
       "uploadedAt": 1791948407540,
       "at": [
         "LECTURE 9: INDEPENDECE, BASIS, AND DIMENSION"
