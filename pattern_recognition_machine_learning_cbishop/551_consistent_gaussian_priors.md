@@ -13,7 +13,7 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Consistent priors under linear transformations** · Tiên nghiệm nhất quán dưới phép biến đổi tuyến tính | |
-| 1 | [Consistent priors — motivation: standard weight decay fails under scaling](#node-v9n8uuf)<br><sub>Tiên nghiệm nhất quán — động lực: weight decay không bất biến co giãn</sub> | [▶ Video 1](https://www.youtube.com/watch?v=W_XXQCusF6Q) · [▶ Video 2](https://www.youtube.com/watch?v=fGd-ViSTpuo)<br><sub>Tự học Bishop PRML (5.5.1, P1): Vì sao weight decay không nhất quán khi co giãn đầu vào?</sub><br><sub>Vì sao cần lambda riêng cho từng layer trong L2 regularization?</sub> |
+| 1 | [Consistent priors — motivation: standard weight decay fails under scaling](#node-v9n8uuf)<br><sub>Tiên nghiệm nhất quán — động lực: weight decay không bất biến co giãn</sub> | [▶ Video 1](https://www.youtube.com/watch?v=W_XXQCusF6Q) · [▶ Video 2](https://www.youtube.com/watch?v=fGd-ViSTpuo)<br><sub>Tự học Bishop PRML (5.5.1, P1): Vì sao weight decay không nhất quán khi co giãn đầu vào?</sub><br><sub>Tự học Bishop PRML (5.5.1, P2): Vì sao cần lambda riêng cho từng layer trong L2 regularization?</sub> |
 | 2 | [Consistent priors — method: separate hyperparameters per layer without bias](#node-coru8dg)<br><sub>Tiên nghiệm nhất quán — phương pháp: dùng siêu tham số riêng, bỏ qua bias</sub> |  |
 | | **Gaussian priors for bias parameters** · Tiên nghiệm Gauss cho tham số chệch | |
 | 3 | [Bias priors — issue: improper priors in Bayesian model comparison](#node-wbjhok5)<br><sub>Tiên nghiệm chệch — vấn đề: tiên nghiệm suy biến khi so sánh mô hình</sub> | [▶ Video 3](https://youtu.be/y3SUVfjJbPc)<br><sub>Tự học Bishop PRML (5.5.1, P3): Vì sao không phạt bias dẫn đến tiên nghiệm không hợp lệ?</sub> |
@@ -235,7 +235,7 @@
 
 📹 Video 1: [Tự học Bishop PRML (5.5.1, P1): Vì sao weight decay không nhất quán khi co giãn đầu vào?](https://www.youtube.com/watch?v=W_XXQCusF6Q)
 
-📹 Video 2: [Vì sao cần lambda riêng cho từng layer trong L2 regularization?](https://www.youtube.com/watch?v=fGd-ViSTpuo)
+📹 Video 2: [Tự học Bishop PRML (5.5.1, P2): Vì sao cần lambda riêng cho từng layer trong L2 regularization?](https://www.youtube.com/watch?v=fGd-ViSTpuo)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
