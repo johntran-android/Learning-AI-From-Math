@@ -20,7 +20,7 @@
 | 3 | [Lemma 16.1 — statement and background](#node-zj5iwy0)<br><sub>Bổ đề 16.1 — phát biểu và ôn tập kiến thức</sub> | [▶ Video 2](https://www.youtube.com/watch?v=TYA0HbfhlHQ)<br><sub>Tự học Nocedal (16.1, P2): Vì sao ma trận KKT khả nghịch khi ZᵀGZ xác định dương?</sub> |
 | 4 | [Lemma 16.1 — proof](#node-pxczrh0)<br><sub>Bổ đề 16.1 — chứng minh</sub> |  |
 | | **Example 16.2 — First-order optimality derivation** · Ví dụ 16.2 — Thiết lập điều kiện tối ưu cấp một | |
-| 5 | [Example 16.2 — first-order conditions and gradient derivation](#node-uskk83z)<br><sub>Ví dụ 16.2 — điều kiện cấp một và tính gradient</sub> | [▶ Video 3](https://www.youtube.com/watch?v=sNjOXBKz0YM) · [▶ Video 4](https://www.youtube.com/watch?v=2u9U3nA1768) · [▶ Video 5](https://www.youtube.com/watch?v=jg7rbTIx6Wk)<br><sub>Mượn bài toán lập hệ ma trận KKT để ôn cách tìm gradient và Hessian hàm bậc hai.</sub><br><sub>Mượn bài toán tối ưu để ôn lại vài kiến thức đại số tuyến tính.</sub><br><sub>Ví dụ 16.2 minh họa một bài toán QP có nghiệm duy nhất.</sub> |
+| 5 | [Example 16.2 — first-order conditions and gradient derivation](#node-uskk83z)<br><sub>Ví dụ 16.2 — điều kiện cấp một và tính gradient</sub> | [▶ Video 3](https://www.youtube.com/watch?v=sNjOXBKz0YM) · [▶ Video 4](https://www.youtube.com/watch?v=2u9U3nA1768) · [▶ Video 5](https://www.youtube.com/watch?v=jg7rbTIx6Wk)<br><sub>Tự học Nocedal: Mượn bài toán lập hệ ma trận KKT để ôn cách tìm gradient và Hessian hàm bậc hai.</sub><br><sub>Tự học Nocedal (16.1, P4): Mượn bài toán tối ưu để ôn lại vài kiến thức đại số tuyến tính.</sub><br><sub>Tự học Nocedal (16.1, P5): Ví dụ 16.2 minh họa một bài toán QP có nghiệm duy nhất.</sub> |
 | | **Theorem 16.2 — Global optimality of KKT solution** · Định lý 16.2 — Tính tối ưu toàn cục của nghiệm KKT | |
 | 6 | [Theorem 16.2 — statement and global optimality](#node-j4b00kx)<br><sub>Định lý 16.2 — phát biểu và tính tối ưu toàn cục</sub> |  |
 
@@ -586,11 +586,11 @@
 >
 > \[G, Aᵀ; A 0\]\[-p, λ\*\] = \[g; h\]
 
-📹 Video 1: [Mượn bài toán  lập hệ ma trận KKT để ôn cách tìm gradient và Hessian hàm bậc hai.](https://www.youtube.com/watch?v=sNjOXBKz0YM)
+📹 Video 1: [Tự học Nocedal: Mượn bài toán  lập hệ ma trận KKT để ôn cách tìm gradient và Hessian hàm bậc hai.](https://www.youtube.com/watch?v=sNjOXBKz0YM)
 
-📹 Video 2: [Mượn bài toán tối ưu để ôn lại vài kiến thức đại số tuyến tính.](https://www.youtube.com/watch?v=2u9U3nA1768)
+📹 Video 2: [Tự học Nocedal (16.1, P4): Mượn bài toán tối ưu để ôn lại vài kiến thức đại số tuyến tính.](https://www.youtube.com/watch?v=2u9U3nA1768)
 
-📹 Video 3: [Ví dụ 16.2 minh họa một bài toán QP có nghiệm duy nhất.](https://www.youtube.com/watch?v=jg7rbTIx6Wk)
+📹 Video 3: [Tự học Nocedal (16.1, P5): Ví dụ 16.2 minh họa một bài toán QP có nghiệm duy nhất.](https://www.youtube.com/watch?v=jg7rbTIx6Wk)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
