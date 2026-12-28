@@ -17,9 +17,9 @@
 | | **Likelihood and the binomial distribution** · Hàm hợp lý và phân phối nhị thức | |
 | 2 | [Likelihood and binomial — likelihood function for binary data](#node-6ibllcz)<br><sub>Hợp lý và nhị thức — hàm hợp lý cho dữ liệu nhị phân</sub> | [▶ Video 2](https://www.youtube.com/watch?v=LyNb3hLs4Rg)<br><sub>Tự học Bishop PRML (2.1, P2): Hàm Log-Likelihood để ước lượng μ Bernoulli?</sub> |
 | 3 | [Likelihood and binomial — log-likelihood and sufficient statistics](#node-75s4i1j)<br><sub>Hợp lý và nhị thức — hàm log-hợp lý và thống kê đủ</sub> |  |
-| 4 | [Likelihood and binomial — derivation of the binomial distribution](#node-g9e6klg)<br><sub>Hợp lý và nhị thức — xây dựng phân phối nhị thức</sub> | [▶ Video 3](https://www.youtube.com/watch?v=hY_5sPoMfWE)<br><sub>Làm sao suy ra công thức PMF của phân phối nhị thức Binomial(n, p)?</sub> |
+| 4 | [Likelihood and binomial — derivation of the binomial distribution](#node-g9e6klg)<br><sub>Hợp lý và nhị thức — xây dựng phân phối nhị thức</sub> | [▶ Video 3](https://www.youtube.com/watch?v=hY_5sPoMfWE)<br><sub>Tự học Bishop PRML (2.1, P3): Làm sao suy ra công thức PMF của phân phối nhị thức Binomial(n, p)?</sub> |
 | | **The beta distribution** · Phân phối Beta | |
-| 5 | [Beta distribution — motivation as conjugate prior](#node-ixw17hk)<br><sub>Phân phối Beta — động lực làm tiên nghiệm liên hợp</sub> | [▶ Video 4](https://www.youtube.com/watch?v=3p7bkNSwRJc) · [▶ Video 5](https://www.youtube.com/watch?v=bbf8qVhzBL8)<br><sub>Tự học Bishop PRML (2.1, P4): Vì sao dùng phân phối Beta liên hợp để ước lượng tham số mu?</sub><br><sub>Tại sao phân phối hậu nghiệm của Bernoulli lại ra Beta?</sub> |
+| 5 | [Beta distribution — motivation as conjugate prior](#node-ixw17hk)<br><sub>Phân phối Beta — động lực làm tiên nghiệm liên hợp</sub> | [▶ Video 4](https://www.youtube.com/watch?v=3p7bkNSwRJc) · [▶ Video 5](https://www.youtube.com/watch?v=bbf8qVhzBL8)<br><sub>Tự học Bishop PRML (2.1, P4): Vì sao dùng phân phối Beta liên hợp để ước lượng tham số mu?</sub><br><sub>Tự học Bishop PRML (2.1, P5): Tại sao phân phối hậu nghiệm của Bernoulli lại ra Beta?</sub> |
 | 6 | [Beta distribution — derivation of moments and expectation](#node-c0yn0on)<br><sub>Phân phối Beta — tính các mô-men và kỳ vọng</sub> |  |
 | 7 | [Beta distribution — shapes for different parameter values](#node-e2awcz9)<br><sub>Phân phối Beta — hình dạng với các giá trị tham số khác nhau</sub> |  |
 | | **Posterior distribution and sequential learning** · Phân phối hậu nghiệm và học tuần tự | |
@@ -1247,7 +1247,7 @@ Deeper notes:
 
 📹 Video 1: [Tự học Bishop PRML (2.1, P4): Vì sao dùng phân phối Beta liên hợp để ước lượng tham số mu?](https://www.youtube.com/watch?v=3p7bkNSwRJc)
 
-📹 Video 2: [Tại sao phân phối hậu nghiệm của Bernoulli lại ra Beta?](https://www.youtube.com/watch?v=bbf8qVhzBL8)
+📹 Video 2: [Tự học Bishop PRML (2.1, P5): Tại sao phân phối hậu nghiệm của Bernoulli lại ra Beta?](https://www.youtube.com/watch?v=bbf8qVhzBL8)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
