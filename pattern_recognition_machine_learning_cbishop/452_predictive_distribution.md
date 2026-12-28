@@ -13,12 +13,12 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Distribution of the activation variable** · Phân phối của biến kích hoạt | |
-| 1 | [Activation distribution — marginalisation and 1D reduction](#node-qcs0gvs)<br><sub>Phân phối kích hoạt — biên duyên hoá và rút gọn về 1 chiều</sub> | [▶ Video 1](https://www.youtube.com/watch?v=pYfey6Xqi14) · [▶ Video 2](https://www.youtube.com/watch?v=Zo8OaL3lIDI)<br><sub>Section 4.5.2 Predictive Distribution — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Làm sao rút tích phân M chiều σ(wᵀΦ) về một biến a?</sub> |
-| 2 | [Activation distribution — linear transformation of Gaussian vector](#node-7if4x5p)<br><sub>Phân phối kích hoạt — biến đổi tuyến tính của vector Gauss</sub> | [▶ Video 3](https://www.youtube.com/watch?v=8da1j43ayzk) · [▶ Video 4](https://www.youtube.com/watch?v=8K6GOCshz9Q)<br><sub>Untitled — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Vì sao X là normal thì Y = AX cũng vậy?</sub> |
+| 1 | [Activation distribution — marginalisation and 1D reduction](#node-qcs0gvs)<br><sub>Phân phối kích hoạt — biên duyên hoá và rút gọn về 1 chiều</sub> | [▶ Video 1](https://www.youtube.com/watch?v=pYfey6Xqi14) · [▶ Video 2](https://www.youtube.com/watch?v=Zo8OaL3lIDI)<br><sub>Tự học Bishop PRML (4.5.2, P1): Vì Sao Tích Phân M Chiều σ(wᵀΦ) Tính Được Qua LOTUS?</sub><br><sub>Tự học Bishop PRML (4.5.2, P2): Làm sao rút tích phân M chiều σ(wᵀΦ) về một biến a?</sub> |
+| 2 | [Activation distribution — linear transformation of Gaussian vector](#node-7if4x5p)<br><sub>Phân phối kích hoạt — biến đổi tuyến tính của vector Gauss</sub> | [▶ Video 3](https://www.youtube.com/watch?v=8da1j43ayzk) · [▶ Video 4](https://www.youtube.com/watch?v=8K6GOCshz9Q)<br><sub>Tự học Bishop PRML (4.5.2, P3): Vì sao X là normal thì Y = AX cũng vậy? (Learn with me)</sub><br><sub>Tự học Bishop PRML (4.5.2, P4): Vì sao X là normal thì Y = AX cũng vậy?</sub> |
 | | **Probit approximation to logistic sigmoid** · Xấp xỉ probit cho logistic sigmoid | |
-| 3 | [Probit approximation — motivation and parameter scaling](#node-t0795j6)<br><sub>Xấp xỉ probit — động lực và tỉ lệ co giãn tham số</sub> | [▶ Video 5](https://www.youtube.com/watch?v=pqzGU1xMTGo)<br><sub>Probit Approximation to Logistic Sigmoid — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 3 | [Probit approximation — motivation and parameter scaling](#node-t0795j6)<br><sub>Xấp xỉ probit — động lực và tỉ lệ co giãn tham số</sub> | [▶ Video 5](https://www.youtube.com/watch?v=pqzGU1xMTGo)<br><sub>Tự học Bishop PRML (4.5.2, P5): Tại sao λ² = π/8 khi xấp xỉ Sigmoid bằng Probit?</sub> |
 | | **Convolution of probit and Gaussian** · Tích chập của probit và phân phối Gauss | |
-| 4 | [Probit convolution — calculation via joint probabilities](#node-dtpl38s)<br><sub>Tích chập probit — tính toán qua xác suất đồng thời</sub> | [▶ Video 6](https://www.youtube.com/watch?v=uX4Oofuqo1Y) · [▶ Video 7](https://www.youtube.com/watch?v=qOrOKM71YhI)<br><sub>Convolution of Probit and Gaussian — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?</sub> |
+| 4 | [Probit convolution — calculation via joint probabilities](#node-dtpl38s)<br><sub>Tích chập probit — tính toán qua xác suất đồng thời</sub> | [▶ Video 6](https://www.youtube.com/watch?v=uX4Oofuqo1Y) · [▶ Video 7](https://www.youtube.com/watch?v=qOrOKM71YhI)<br><sub>Convolution of Probit and Gaussian — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Tự học Bishop PRML (4.5.2, P6): Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?</sub> |
 | | **Approximate predictive distribution** · Phân phối dự báo xấp xỉ | |
 | 5 | [Predictive distribution — final formula and decision boundary](#node-ucwxk6n)<br><sub>Phân phối dự báo — công thức cuối và ranh giới quyết định</sub> | [▶ Video 8](https://www.youtube.com/watch?v=E2W9KwyCmy8)<br><sub>Tự học Bishop PRML (4.5.2): Tại sao Decision Boundary của Predictive Distribution trùng với w_MAP?</sub> |
 
@@ -348,9 +348,9 @@
 >
 > ---
 
-📹 Video 1: [Section 4.5.2 Predictive Distribution — Pattern Recognition Machine Learning_C.Bishop](https://www.youtube.com/watch?v=pYfey6Xqi14)
+📹 Video 1: [Tự học Bishop PRML (4.5.2, P1): Vì Sao Tích Phân M Chiều σ(wᵀΦ) Tính Được Qua LOTUS?](https://www.youtube.com/watch?v=pYfey6Xqi14)
 
-📹 Video 2: [Làm sao rút tích phân M chiều σ(wᵀΦ) về một biến a?](https://www.youtube.com/watch?v=Zo8OaL3lIDI)
+📹 Video 2: [Tự học Bishop PRML (4.5.2, P2): Làm sao rút tích phân M chiều σ(wᵀΦ) về một biến a?](https://www.youtube.com/watch?v=Zo8OaL3lIDI)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
@@ -652,9 +652,9 @@
 >
 > Mà 𝐀𝐗, như MIT 1806 đã học, bất kì một phép biến đổi tuyến tính nào đều có thể được đại diện bởi một phép nhân matrix A với vector. Nên ta đã chứng minh xong, rằng khi linear transform một random variable thuộc phân phối normal thì kết quả cũng vẫn là một normal random variable.
 
-📹 Video 1: [Untitled — Pattern Recognition Machine Learning_C.Bishop](https://www.youtube.com/watch?v=8da1j43ayzk)
+📹 Video 1: [Tự học Bishop PRML (4.5.2, P3): Vì sao X là normal thì Y = AX cũng vậy? (Learn with me)](https://www.youtube.com/watch?v=8da1j43ayzk)
 
-📹 Video 2: [Vì sao X là normal thì Y = AX cũng vậy?](https://www.youtube.com/watch?v=8K6GOCshz9Q)
+📹 Video 2: [Tự học Bishop PRML (4.5.2, P4): Vì sao X là normal thì Y = AX cũng vậy?](https://www.youtube.com/watch?v=8K6GOCshz9Q)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟡 Minor issues — ✅ **95/100** · ✓ Move on
@@ -1036,7 +1036,7 @@
 
 📹 Video 1: [Convolution of Probit and Gaussian — Pattern Recognition Machine Learning_C.Bishop](https://www.youtube.com/watch?v=uX4Oofuqo1Y)
 
-📹 Video 2: [Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?](https://www.youtube.com/watch?v=qOrOKM71YhI)
+📹 Video 2: [Tự học Bishop PRML (4.5.2, P6): Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?](https://www.youtube.com/watch?v=qOrOKM71YhI)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
