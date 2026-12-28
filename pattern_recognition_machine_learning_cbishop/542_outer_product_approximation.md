@@ -14,7 +14,7 @@
 |:-:|:--|:--|
 | | **Section 5.4.2 — Outer product approximation** · Mục 5.4.2 — Xấp xỉ tích ngoài | |
 | 1 | [Section 5.4.2 — derivation of sum-of-squares Hessian](#node-4mv1qsv)<br><sub>Mục 5.4.2 — khai triển ma trận Hessian của sai số bình phương</sub> | [▶ Video 1](https://www.youtube.com/watch?v=uF2pBk9VPxg)<br><sub>Tự học Bishop PRML (5.4.2, P1): Làm sao tính ma trận Hessian của hàm lỗi E theo W?</sub> |
-| 2 | [Section 5.4.2 — probabilistic justification for dropping the residual term](#node-zkz6gsj)<br><sub>Mục 5.4.2 — cơ sở xác suất để bỏ qua số hạng phần dư</sub> | [▶ Video 2](https://youtu.be/GJojz_jbdoc) · [▶ Video 3](https://www.youtube.com/watch?v=xxcxiTXNEYo)<br><sub>Tự học Bishop PRML (5.4.2, P2): Điểm khác nhau giữa linear regression và neural network regression.</sub><br><sub>Vì sao yn - tn có kỳ vọng bằng 0?</sub> |
+| 2 | [Section 5.4.2 — probabilistic justification for dropping the residual term](#node-zkz6gsj)<br><sub>Mục 5.4.2 — cơ sở xác suất để bỏ qua số hạng phần dư</sub> | [▶ Video 2](https://youtu.be/GJojz_jbdoc) · [▶ Video 3](https://www.youtube.com/watch?v=xxcxiTXNEYo)<br><sub>Tự học Bishop PRML (5.4.2, P2): Điểm khác nhau giữa linear regression và neural network regression.</sub><br><sub>Tự học Bishop PRML (5.4.2, P3): Vì sao yn - tn có kỳ vọng bằng 0?</sub> |
 | 3 | [Section 5.4.2 — computational complexity of the approximation](#node-zi7e7rf)<br><sub>Mục 5.4.2 — độ phức tạp tính toán của phép xấp xỉ</sub> |  |
 | | **Exercise 5.19 — Hessian for cross-entropy error** · Bài tập 5.19 — Ma trận Hessian cho sai số cross-entropy | |
 | 4 | [Exercise 5.19 — derivation of Hessian matrix](#node-mjkv6do)<br><sub>Bài tập 5.19 — biến đổi đại số tìm ma trận Hessian</sub> | [▶ Video 4](https://www.youtube.com/watch?v=1qi4xJ1oBss)<br><sub>Tự học Bishop PRML (5.4.2, P4): Làm sao tính xấp xỉ ma trận Hessian cho hàm cross-entropy?</sub> |
@@ -283,7 +283,7 @@
 
 📹 Video 1: [Tự học Bishop PRML (5.4.2, P2): Điểm khác nhau giữa linear regression và neural network regression.](https://youtu.be/GJojz_jbdoc)
 
-📹 Video 2: [Vì sao yn - tn có kỳ vọng bằng 0?](https://www.youtube.com/watch?v=xxcxiTXNEYo)
+📹 Video 2: [Tự học Bishop PRML (5.4.2, P3): Vì sao yn - tn có kỳ vọng bằng 0?](https://www.youtube.com/watch?v=xxcxiTXNEYo)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
