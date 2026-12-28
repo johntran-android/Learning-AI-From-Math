@@ -21,7 +21,7 @@
 | | **Example 11.3.1 — Predicting grape crops** · Ví dụ 11.3.1 — Dự đoán sản lượng nho | |
 | 4 | [Example 11.3.1 — grape harvest prediction data](#node-o9p0cdo)<br><sub>Ví dụ 11.3.1 — dữ liệu dự đoán sản lượng vụ nho</sub> |  |
 | | **Least squares estimation** · Ước lượng bình phương tối thiểu | |
-| 5 | [Least squares — two steps in regression analysis](#node-73smgnz)<br><sub>Bình phương tối thiểu — hai bước trong phân tích hồi quy</sub> | [▶ Video 2](https://www.youtube.com/watch?v=V-6BNavEGgU)<br><sub>Section 11.3 Simple Linear Regression — Statistical Inference - Casella</sub> |
+| 5 | [Least squares — two steps in regression analysis](#node-73smgnz)<br><sub>Bình phương tối thiểu — hai bước trong phân tích hồi quy</sub> | [▶ Video 2](https://www.youtube.com/watch?v=V-6BNavEGgU)<br><sub>Tự học Casella (11.3, P2): Tại sao cực tiểu hóa RSS không cần giả định phân phối?</sub> |
 | 6 | [Least squares — summary statistics and sample sums of squares](#node-7ilb1oo)<br><sub>Bình phương tối thiểu — thống kê tóm tắt và tổng bình phương mẫu</sub> |  |
 | 7 | [Least squares — vertical distance minimization and solutions](#node-g2r7hr9)<br><sub>Bình phương tối thiểu — cực tiểu hóa khoảng cách đứng và nghiệm</sub> |  |
 | 8 | [Least squares — vertical versus horizontal distance lines](#node-2hdz214)<br><sub>Bình phương tối thiểu — đường hồi quy theo khoảng cách đứng và ngang</sub> |  |
@@ -31,7 +31,7 @@
 | 11 | [BLUE — unbiased linear estimator conditions for slope](#node-9e061wl)<br><sub>BLUE — điều kiện ước lượng tuyến tính không chệch cho hệ số góc</sub> |  |
 | 12 | [BLUE — minimum variance criterion for unbiased estimators](#node-xyldl8i)<br><sub>BLUE — tiêu chuẩn phương sai cực tiểu cho ước lượng không chệch</sub> | [▶ Video 3](https://www.youtube.com/watch?v=0QxT5Qi1RfE)<br><sub>Tự học Casella (11.3, P3): Ôn lại tí xíu về Best Unbiased Estimator, có Variance nhỏ nhất</sub> |
 | 13 | [BLUE — variance expression of linear estimators](#node-s1vw0l4)<br><sub>BLUE — biểu thức phương sai của ước lượng tuyến tính</sub> |  |
-| 14 | [Lemma 11.2.7 — contrast maximization and Cauchy-Schwarz inequality](#node-fgu25fe)<br><sub>Bổ đề 11.2.7 — cực đại hóa tương phản và bất đẳng thức Cauchy-Schwarz</sub> | [▶ Video 4](https://www.youtube.com/watch?v=BnLldZjJnlc) · [▶ Video 5](https://www.youtube.com/watch?v=gpURGn0c_74)<br><sub>Lemma 11.2.7 Contrast Maximization — Statistical Inference - Casella</sub><br><sub>Chứng minh bất đẳng thức Cauchy-Schwarz không cần học thuộc lòng.</sub> |
+| 14 | [Lemma 11.2.7 — contrast maximization and Cauchy-Schwarz inequality](#node-fgu25fe)<br><sub>Bổ đề 11.2.7 — cực đại hóa tương phản và bất đẳng thức Cauchy-Schwarz</sub> | [▶ Video 4](https://www.youtube.com/watch?v=BnLldZjJnlc) · [▶ Video 5](https://www.youtube.com/watch?v=gpURGn0c_74)<br><sub>Lemma 11.2.7 Contrast Maximization — Statistical Inference - Casella</sub><br><sub>Tự học Casella (11.3, P4): Chứng minh bất đẳng thức Cauchy-Schwarz không cần học thuộc lòng.</sub> |
 | 15 | [BLUE — derivation of optimal slope weights using Lemma 11.2.7](#node-q19qd3o)<br><sub>BLUE — tìm trọng số tối ưu cho hệ số góc bằng Bổ đề 11.2.7</sub> |  |
 | 16 | [BLUE — geometric interpretation as projection onto hyperplanes](#node-be2name)<br><sub>BLUE — ý nghĩa hình học là hình chiếu lên giao tuyến siêu phẳng</sub> |  |
 | 17 | [BLUE — optimal experimental design for minimizing slope variance](#node-akqu751)<br><sub>BLUE — thiết kế thực nghiệm tối ưu để cực tiểu phương sai hệ số góc</sub> |  |
@@ -43,7 +43,7 @@
 | 22 | [Normal models — bivariate normal data model](#node-efv27w1)<br><sub>Mô hình chuẩn — mô hình dữ liệu phân phối chuẩn hai chiều</sub> |  |
 | 23 | [Normal models — implied linear regression from bivariate normality](#node-3wizpa4)<br><sub>Mô hình chuẩn — hàm hồi quy tuyến tính từ phân phối chuẩn hai chiều</sub> |  |
 | | **Maximum likelihood estimation** · Ước lượng hợp lý cực đại | |
-| 24 | [ML estimation — derivation of likelihood equations for parameters](#node-c6564df)<br><sub>Ước lượng ML — thiết lập phương trình hợp lý cho các tham số</sub> | [▶ Video 6](https://www.youtube.com/watch?v=dQ-blTqxLaM)<br><sub>Cách tìm ước lượng MLE cho α và β từ log-likelihood?</sub> |
+| 24 | [ML estimation — derivation of likelihood equations for parameters](#node-c6564df)<br><sub>Ước lượng ML — thiết lập phương trình hợp lý cho các tham số</sub> | [▶ Video 6](https://www.youtube.com/watch?v=dQ-blTqxLaM)<br><sub>Tự học Casella (11.3, P5): Cách tìm ước lượng MLE cho α và β từ log-likelihood?</sub> |
 | 25 | [Lemma 11.3.2 — covariance of linear combinations](#node-26ktgyo)<br><sub>Bổ đề 11.3.2 — hiệp phương sai của các tổ hợp tuyến tính</sub> |  |
 | 26 | [ML estimation — bias of error variance MLE and unbiased S²](#node-zj557yy)<br><sub>Ước lượng ML — độ chệch của MLE phương sai sai số và S² không chệch</sub> |  |
 | | **Theorem 11.3.3 — Sampling distributions** · Định lý 11.3.3 — Phân phối mẫu | |
@@ -1390,7 +1390,7 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 📹 Video 1: [Lemma 11.2.7 Contrast Maximization — Statistical Inference - Casella](https://www.youtube.com/watch?v=BnLldZjJnlc)
 
-📹 Video 2: [Chứng minh bất đẳng thức Cauchy-Schwarz không cần học thuộc lòng.](https://www.youtube.com/watch?v=gpURGn0c_74)
+📹 Video 2: [Tự học Casella (11.3, P4): Chứng minh bất đẳng thức Cauchy-Schwarz không cần học thuộc lòng.](https://www.youtube.com/watch?v=gpURGn0c_74)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
