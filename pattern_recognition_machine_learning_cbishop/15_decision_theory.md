@@ -17,7 +17,7 @@
 | | **Section 1.5 — Foundations of decision theory** · Mục 1.5 — Cơ sở của lý thuyết quyết định | |
 | 1 | [Section 1.5 — decision theory under uncertainty: motivation](#node-ugcaq47)<br><sub>Mục 1.5 — động lực: lý thuyết quyết định trong điều kiện bất định</sub> |  |
 | 2 | [Section 1.5 — statistical inference vs decision stage](#node-keqwbdj)<br><sub>Mục 1.5 — suy diễn thống kê so với giai đoạn ra quyết định</sub> | [▶ Video 1](https://www.youtube.com/watch?v=DW22LgJKcKM)<br><sub>Tự học Bishop PRML (1.5, P1): Tại Sao Đi Tìm Phân Phối p(x,t) Được Gọi Là Inference?</sub> |
-| 3 | [Section 1.5 — medical diagnosis example](#node-pnlj8xg)<br><sub>Mục 1.5 — ví dụ chẩn đoán y khoa</sub> | [▶ Video 2](https://www.youtube.com/watch?v=Y4YG0TJQ-tA)<br><sub>Lý thuyết quyết định y khoa — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 3 | [Section 1.5 — medical diagnosis example](#node-pnlj8xg)<br><sub>Mục 1.5 — ví dụ chẩn đoán y khoa</sub> | [▶ Video 2](https://www.youtube.com/watch?v=Y4YG0TJQ-tA)<br><sub>Tự học Bishop PRML (1.5, P2): Inference khác Decision thế nào trong chẩn đoán ung thư?</sub> |
 | 4 | [Section 1.5 — prior and posterior probabilities in decisions](#node-mnh7wrs)<br><sub>Mục 1.5 — xác suất tiên nghiệm và hậu nghiệm trong quyết định</sub> | [▶ Video 3](https://www.youtube.com/watch?v=cs2g9gIdUpU)<br><sub>Tự học Bishop PRML (1.5, P3): Tại Sao Phải Chọn Lớp Có Posterior p(Ck\|x) Cao Nhất?</sub> |
 | | **Section 1.5.1 — Minimizing the misclassification rate** · Mục 1.5.1 — Tối thiểu hóa tỷ lệ phân loại nhầm | |
 | 5 | [Section 1.5.1 — decision regions and decision boundaries](#node-xhvr2pu)<br><sub>Mục 1.5.1 — vùng quyết định và ranh giới quyết định</sub> | [▶ Video 4](https://www.youtube.com/watch?v=EdO4zFFBwpI)<br><sub>Tự học Bishop PRML (1.5, P4): Vì sao p(mistake) bằng tích phân f(C, x) trên Decision Regions?</sub> |
@@ -45,7 +45,7 @@
 | 24 | [Section 1.5.4 — combining independent features via conditional independence](#node-lm3a6ad)<br><sub>Mục 1.5.4 — kết hợp đặc trưng qua tính độc lập có điều kiện</sub> |  |
 | | **Section 1.5.5 — Loss functions for regression** · Mục 1.5.5 — Các hàm mất mát cho hồi quy | |
 | 25 | [Section 1.5.5 — expected loss formulation in regression (Eq. 1.86)](#node-pgy5or6)<br><sub>Mục 1.5.5 — thiết lập tổn thất kỳ vọng trong hồi quy (CT. 1.86)</sub> |  |
-| 26 | [Section 1.5.5 — regression context and optimal predictor problem](#node-bv9ovhb)<br><sub>Mục 1.5.5 — bối cảnh hồi quy và bài toán dự đoán tối ưu</sub> | [▶ Video 9](https://www.youtube.com/watch?v=bn50Fk9l3-8) · [▶ Video 10](https://www.youtube.com/watch?v=qpbXwm7Wsy8) · [▶ Video 11](https://www.youtube.com/watch?v=9RZ7m6mqCDc)<br><sub>Tự học Bishop PRML (1.5, P9): Tại sao Linear Regression lại dùng wᵀx làm dự đoán tối ưu (finish)?</sub><br><sub>Tại sao lại dùng wᵀx làm prediction trong Linear Regression?</sub><br><sub>Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)</sub> |
+| 26 | [Section 1.5.5 — regression context and optimal predictor problem](#node-bv9ovhb)<br><sub>Mục 1.5.5 — bối cảnh hồi quy và bài toán dự đoán tối ưu</sub> | [▶ Video 9](https://www.youtube.com/watch?v=bn50Fk9l3-8) · [▶ Video 10](https://www.youtube.com/watch?v=qpbXwm7Wsy8) · [▶ Video 11](https://www.youtube.com/watch?v=9RZ7m6mqCDc)<br><sub>Tự học Bishop PRML (1.5, P9): Tại sao Linear Regression lại dùng wᵀx làm dự đoán tối ưu (finish)?</sub><br><sub>Tự học Bishop PRML (1.5, P10): Tại sao lại dùng wᵀx làm prediction trong Linear Regression?</sub><br><sub>Tự học Bishop PRML (1.5, P11): Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)</sub> |
 | 27 | [Section 1.5.5 — minimizing squared loss: derivative derivation](#node-hh6bwri)<br><sub>Mục 1.5.5 — tối thiểu hóa tổn thất bình phương: đạo hàm tích phân</sub> |  |
 | 28 | [Section 1.5.5 — conditional expectation as the optimal predictor](#node-3ve6hfk)<br><sub>Mục 1.5.5 — kỳ vọng có điều kiện là bộ dự đoán tối ưu</sub> |  |
 | 29 | [Section 1.5.5 — three approaches to regression](#node-nfr9orb)<br><sub>Mục 1.5.5 — ba cách tiếp cận bài toán hồi quy</sub> |  |
@@ -3629,9 +3629,9 @@
 
 📹 Video 1: [Tự học Bishop PRML (1.5, P9): Tại sao Linear Regression lại dùng wᵀx làm dự đoán tối ưu (finish)?](https://www.youtube.com/watch?v=bn50Fk9l3-8)
 
-📹 Video 2: [Tại sao lại dùng wᵀx làm prediction trong Linear Regression?](https://www.youtube.com/watch?v=qpbXwm7Wsy8)
+📹 Video 2: [Tự học Bishop PRML (1.5, P10): Tại sao lại dùng wᵀx làm prediction trong Linear Regression?](https://www.youtube.com/watch?v=qpbXwm7Wsy8)
 
-📹 Video 3: [Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)](https://www.youtube.com/watch?v=9RZ7m6mqCDc)
+📹 Video 3: [Tự học Bishop PRML (1.5, P11): Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)](https://www.youtube.com/watch?v=9RZ7m6mqCDc)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
