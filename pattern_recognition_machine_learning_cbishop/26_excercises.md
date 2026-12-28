@@ -311,7 +311,7 @@
 
 🔗 **Video liên quan:** [Làm sao chứng minh luật Eve Var(X) = EVar(X|Y) + Var(EX|Y)?](https://www.youtube.com/watch?v=3NWxyJ2ZEG8) · [Đọc ghi chú: "Theorem 4.4.7 — statement and proof"](../statistical_inference_casella/44_hierarchical_model_mixture_distribution.md#node-ivmktz5)
 
-🔗 **Video liên quan:** [Làm sao chứng minh luật Adam EX = EEX|Y? (phần 1)](https://youtu.be/OV40HUr1rCE) · [Đọc ghi chú: "Theorem 4.4.7 — statement and proof"](../statistical_inference_casella/44_hierarchical_model_mixture_distribution.md#node-ivmktz5)
+🔗 **Video liên quan:** [Tự học Casella (4.4, P1): Làm sao chứng minh luật Adam EX = EEX|Y?](https://youtu.be/OV40HUr1rCE) · [Đọc ghi chú: "Theorem 4.4.7 — statement and proof"](../statistical_inference_casella/44_hierarchical_model_mixture_distribution.md#node-ivmktz5)
 
 <br>
 
