@@ -14,7 +14,7 @@
 |:-:|:--|:--|
 | 1 | [3.1.0 Linear Regression and Basis Functions](#node-djmqx0o) | [▶ Video 1](https://www.youtube.com/watch?v=N2py3U9LNrY)<br><sub>Tự học Bishop PRML (3.1, P1): Tại sao Basis Function giúp Linear Regression phi tuyến với input?</sub> |
 | | **Introduction — Regression and predictive distribution** · Mở đầu — Hồi quy và phân phối dự đoán | |
-| 2 | [Introduction — problem setup and predictive distribution](#node-btnn2z0)<br><sub>Mở đầu — đặt bài toán và phân phối dự đoán</sub> | [▶ Video 2](https://www.youtube.com/watch?v=_xIqFZNeKYE) · [▶ Video 3](https://www.youtube.com/watch?v=jg-WZOiNjuk)<br><sub>Predicting Values and Linear Models — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Tại sao dự đoán tối ưu với Squared Loss lại là Et\|x?</sub> |
+| 2 | [Introduction — problem setup and predictive distribution](#node-btnn2z0)<br><sub>Mở đầu — đặt bài toán và phân phối dự đoán</sub> | [▶ Video 2](https://www.youtube.com/watch?v=_xIqFZNeKYE) · [▶ Video 3](https://www.youtube.com/watch?v=jg-WZOiNjuk)<br><sub>Tự học Bishop PRML (3.1, P2): Tại sao Et\|x là dự đoán tối ưu cho squared loss?</sub><br><sub>Tự học Bishop PRML (3.1, P3): Tại sao dự đoán tối ưu với Squared Loss lại là Et\|x?</sub> |
 | | **Linear basis function models** · Mô hình hàm cơ sở tuyến tính | |
 | 3 | [Basis models — definition and nonlinear extension](#node-c0z2r6r)<br><sub>Mô hình cơ sở — định nghĩa và mở rộng phi tuyến</sub> |  |
 | 4 | [Basis models — bias parameter and vector formulation](#node-6p1u6u8)<br><sub>Mô hình cơ sở — tham số chệch và dạng vector</sub> |  |
@@ -344,9 +344,9 @@
 >
 > Và để ra quyết định tối ưu, hoàn toàn tương tự, ta cũng giải bài toán minimize expected loss, và kết quả nếu loss là squared error, sẽ là E\[t|𝐱\]
 
-📹 Video 1: [Predicting Values and Linear Models — Pattern Recognition Machine Learning_C.Bishop](https://www.youtube.com/watch?v=_xIqFZNeKYE)
+📹 Video 1: [Tự học Bishop PRML (3.1, P2): Tại sao Et|x là dự đoán tối ưu cho squared loss?](https://www.youtube.com/watch?v=_xIqFZNeKYE)
 
-📹 Video 2: [Tại sao dự đoán tối ưu với Squared Loss lại là Et|x?](https://www.youtube.com/watch?v=jg-WZOiNjuk)
+📹 Video 2: [Tự học Bishop PRML (3.1, P3): Tại sao dự đoán tối ưu với Squared Loss lại là Et|x?](https://www.youtube.com/watch?v=jg-WZOiNjuk)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
