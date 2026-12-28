@@ -1,4 +1,4 @@
-# 1 Linear Regression
+# 1. Linear Regression
 
 📊 **Progress:** `9` Notes | `33` Screenshots | `8` AI Reviews
 
@@ -12,14 +12,14 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [1 Linear Regression](#node-lgqrv79) | [▶ Video 1](https://www.youtube.com/watch?v=9bqQuZJyQdk)<br><sub>Tại sao cực tiểu tổng bình phương sai số tương đương MLE?</sub> |
-| 2 | [1.1 LMS Algorithm](#node-hysxlho) | [▶ Video 2](https://www.youtube.com/watch?v=sqzGZXxg4dU)<br><sub>Làm sao suy ra quy tắc cập nhật LMS từ gradient descent? (phần 2)</sub> |
-| 3 | [Batch Gradient Descent Fitting](#node-y3hhliw) | [▶ Video 3](https://youtu.be/7CkjGmaO5UA)<br><sub>Vì sao Stochastic Gradient Descent nhanh hơn Batch Gradient Descent?</sub> |
+| 1 | [1. Linear Regression](#node-lgqrv79) | [▶ Video 1](https://www.youtube.com/watch?v=9bqQuZJyQdk)<br><sub>Tự học CS229 (1, P1): Tại sao cực tiểu tổng bình phương sai số tương đương MLE?</sub> |
+| 2 | [1.1 LMS Algorithm](#node-hysxlho) | [▶ Video 2](https://www.youtube.com/watch?v=sqzGZXxg4dU)<br><sub>Tự học CS229 (1, P2): Làm sao suy ra quy tắc cập nhật LMS từ gradient descent?</sub> |
+| 3 | [Batch Gradient Descent Fitting](#node-y3hhliw) | [▶ Video 3](https://youtu.be/7CkjGmaO5UA)<br><sub>Tự học CS229 (1, P3): Vì sao Stochastic Gradient Descent nhanh hơn Batch Gradient Descent?</sub> |
 | 4 | [1.2 The normal equations](#node-lit3wmx) |  |
-| 5 | [Matrix Derivatives for Normal Equations](#node-pnl1rq5) | [▶ Video 4](https://www.youtube.com/watch?v=kcJ_nArR8b4)<br><sub>Làm sao dùng vi phân ma trận để tìm nghiệm normal equation?</sub> |
-| 6 | [Least-Squares Cost Function](#node-szwyc05) | [▶ Video 5](https://www.youtube.com/watch?v=joRr5-iQwSc)<br><sub>Tại sao chiếu y lên không gian cột suy ra normal equation?</sub> |
+| 5 | [Matrix Derivatives for Normal Equations](#node-pnl1rq5) | [▶ Video 4](https://www.youtube.com/watch?v=kcJ_nArR8b4)<br><sub>Tự học CS229 (1, P4): Làm sao dùng vi phân ma trận để tìm nghiệm normal equation?</sub> |
+| 6 | [Least-Squares Cost Function](#node-szwyc05) | [▶ Video 5](https://www.youtube.com/watch?v=joRr5-iQwSc)<br><sub>Tự học CS229 (1, P5): Tại sao chiếu y lên không gian cột suy ra normal equation?</sub> |
 | 7 | [1.3 Probabilistic interpretation](#node-zprj43m) |  |
-| 8 | [Section 1.3 Probabilistic Interpretation](#node-egifnud) | [▶ Video 6](https://www.youtube.com/watch?v=gmMGJ9dlX0A)<br><sub>Vì sao hồi quy tuyến tính dùng tổng bình phương sai số?</sub> |
+| 8 | [Section 1.3 Probabilistic Interpretation](#node-egifnud) | [▶ Video 6](https://www.youtube.com/watch?v=gmMGJ9dlX0A)<br><sub>Tự học CS229 (1, P6): Vì sao hồi quy tuyến tính dùng tổng bình phương sai số?</sub> |
 | 9 | [Maximum Likelihood Estimation](#node-7979yen) |  |
 | 10 | [1.4 Locally weighted linear regression (optional](#node-t9nzqos) |  |
 | 11 | [Locally Weighted Linear Regression](#node-v409r5n) |  |
