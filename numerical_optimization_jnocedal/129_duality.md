@@ -19,13 +19,13 @@
 | | **Theorem 12.11 — Weak duality** · Định lý 12.11 — Đối ngẫu yếu | |
 | 3 | [Theorem 12.11 — statement and proof](#node-pm4rolj)<br><sub>Định lý 12.11 — phát biểu và chứng minh</sub> | [▶ Video 2](https://www.youtube.com/watch?v=GtOATZjDGQs)<br><sub>Theorem 12.11 Weak Duality — Numerical Optimization_J.Nocedal</sub> |
 | | **Theorem 12.12 — Strong duality** · Định lý 12.12 — Đối ngẫu mạnh | |
-| 4 | [Theorem 12.12 — proof: convexity of Lagrangian](#node-5koe9af)<br><sub>Định lý 12.12 — chứng minh: tính lồi của Lagrangian</sub> | [▶ Video 3](https://www.youtube.com/watch?v=qSrfcPuiA4k)<br><sub>KKT Conditions and Dual Problem — Numerical Optimization_J.Nocedal</sub> |
+| 4 | [Theorem 12.12 — proof: convexity of Lagrangian](#node-5koe9af)<br><sub>Định lý 12.12 — chứng minh: tính lồi của Lagrangian</sub> | [▶ Video 3](https://www.youtube.com/watch?v=qSrfcPuiA4k)<br><sub>Tự học Nocedal (12.9, P3): Tại sao nghiệm KKT λ̃ làm cực đại hóa hàm đối ngẫu q(λ)?</sub> |
 | | **Theorem 12.13 — Primal solutions and strict convexity** · Định lý 12.13 — Nghiệm gốc và tính lồi ngặt | |
-| 5 | [Theorem 12.13 — statement](#node-3r5tueo)<br><sub>Định lý 12.13 — phát biểu</sub> | [▶ Video 4](https://www.youtube.com/watch?v=PzLtTlIO-kE)<br><sub>Dual Solutions and Strict Convexity — Numerical Optimization_J.Nocedal</sub> |
+| 5 | [Theorem 12.13 — statement](#node-3r5tueo)<br><sub>Định lý 12.13 — phát biểu</sub> | [▶ Video 4](https://www.youtube.com/watch?v=PzLtTlIO-kE)<br><sub>Tự học Nocedal (12.9, P4): Khi nào minimizer của Lagrangian cho ra đúng nghiệm Primal x̄?</sub> |
 | | **Theorem 12.14 — Wolfe duality** · Định lý 12.14 — Đối ngẫu Wolfe | |
-| 6 | [Theorem 12.14 — statement and proof](#node-awruifo)<br><sub>Định lý 12.14 — phát biểu và chứng minh</sub> | [▶ Video 5](https://www.youtube.com/watch?v=HB2-G1ppSjQ)<br><sub>Đối ngẫu Wolfe — Numerical Optimization_J.Nocedal</sub> |
+| 6 | [Theorem 12.14 — statement and proof](#node-awruifo)<br><sub>Định lý 12.14 — phát biểu và chứng minh</sub> | [▶ Video 5](https://www.youtube.com/watch?v=HB2-G1ppSjQ)<br><sub>Tự học Nocedal (12.9, P5): Vì Sao Nghiệm Primal (x̄, ƛ) Cũng Là Nghiệm Của Wolfe Dual?</sub> |
 | | **Example 12.11 — Linear programming dual** · Ví dụ 12.11 — Đối ngẫu trong quy hoạch tuyến tính | |
-| 7 | [Example 12.11 — dual formulation](#node-8y68v2o)<br><sub>Ví dụ 12.11 — thiết lập bài toán đối ngẫu</sub> | [▶ Video 6](https://www.youtube.com/watch?v=j85JoFMH0F0)<br><sub>Example 12.11 Linear Programming Dual — Numerical Optimization_J.Nocedal</sub> |
+| 7 | [Example 12.11 — dual formulation](#node-8y68v2o)<br><sub>Ví dụ 12.11 — thiết lập bài toán đối ngẫu</sub> | [▶ Video 6](https://www.youtube.com/watch?v=j85JoFMH0F0)<br><sub>Tự học Nocedal (12.9, P6): Tại sao bài toán đối ngẫu LP có ràng buộc ngầm A^T λ = c?</sub> |
 
 ---
 
