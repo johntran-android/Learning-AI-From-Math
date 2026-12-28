@@ -18,7 +18,7 @@
 | | **Logistic regression model** · Mô hình hồi quy logistic | |
 | 3 | [Logistic regression — definition via logit link](#node-2jk3h1m)<br><sub>Hồi quy logistic — định nghĩa qua liên kết logit</sub> |  |
 | 4 | [Logistic regression — derivative and monotonicity of π(x)](#node-yvpngir)<br><sub>Hồi quy logistic — đạo hàm và tính đơn điệu của π(x)</sub> |  |
-| 5 | [Logistic regression — interpretation of parameters α and β](#node-yj423vu)<br><sub>Hồi quy logistic — ý nghĩa của tham số α và β</sub> | [▶ Video 2](https://www.youtube.com/watch?v=5y9ZCdAOOfo)<br><sub>Tham số alpha và beta trong logistic regression có ý nghĩa gì?</sub> |
+| 5 | [Logistic regression — interpretation of parameters α and β](#node-yj423vu)<br><sub>Hồi quy logistic — ý nghĩa của tham số α và β</sub> | [▶ Video 2](https://www.youtube.com/watch?v=5y9ZCdAOOfo)<br><sub>Tự học Casella (12.3, P2): Tham số alpha và beta trong logistic regression có ý nghĩa gì?</sub> |
 | | **Alternative link functions** · Các hàm liên kết khác | |
 | 6 | [Alternative links — probit and other CDF links](#node-7hcnyrb)<br><sub>Hàm liên kết khác — probit và các liên kết dạng CDF</sub> |  |
 | | **Maximum likelihood estimation in logistic regression** · Ước lượng hợp lý cực đại trong hồi quy logistic | |
@@ -26,7 +26,7 @@
 | 8 | [Logistic MLE — likelihood for Bernoulli observations](#node-g8x43qt)<br><sub>MLE logistic — hàm hợp lý cho quan sát Bernoulli</sub> | [▶ Video 3](https://www.youtube.com/watch?v=c7g727RW818)<br><sub>Xây dựng likelihood của Logistics Regression như thế nào? (phần 1)</sub> |
 | 9 | [Logistic MLE — uniqueness and non-existence conditions](#node-k5kkz46)<br><sub>MLE logistic — tính duy nhất và điều kiện vô nghiệm</sub> | [▶ Video 4](https://youtu.be/ciIfBvGwo9w)<br><sub>Vì sao MLE của Logistic Regression không tồn tại với extreme data?</sub> |
 | | **Example 12.3.1 — Challenger O-ring data** · Ví dụ 12.3.1 — Dữ liệu vòng đệm Challenger | |
-| 10 | [Example 12.3.1 — log-likelihood and estimation](#node-z2j5ode)<br><sub>Ví dụ 12.3.1 — hàm log-likelihood và ước lượng</sub> | [▶ Video 5](https://www.youtube.com/watch?v=ep2pXPzn1IQ)<br><sub>Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?</sub> |
+| 10 | [Example 12.3.1 — log-likelihood and estimation](#node-z2j5ode)<br><sub>Ví dụ 12.3.1 — hàm log-likelihood và ước lượng</sub> | [▶ Video 5](https://www.youtube.com/watch?v=ep2pXPzn1IQ)<br><sub>Tự học Casella (12.3, P5): Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?</sub> |
 | | **Grouped binomial data** · Dữ liệu nhị thức gộp | |
 | 11 | [Grouped data — binomial likelihood formulation](#node-qjr2c3j)<br><sub>Dữ liệu gộp — thiết lập hàm hợp lý dạng nhị thức</sub> |  |
 | | **Asymptotic inference for logistic regression** · Suy luận tiệm cận cho hồi quy logistic | |
