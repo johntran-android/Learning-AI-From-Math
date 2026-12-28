@@ -14,7 +14,7 @@
 |:-:|:--|:--|
 | | **Geometric interpretation of effective parameters γ** · Ý nghĩa hình học của số tham số hiệu dụng γ | |
 | 1 | [Effective parameters γ — likelihood contours in eigenvector coordinates](#node-2wanjgv)<br><sub>Tham số hiệu dụng γ — đường đồng mức likelihood theo tọa độ vector riêng</sub> | [▶ Video 1](https://www.youtube.com/watch?v=nL-1X9-G1rk) · [▶ Video 2](https://www.youtube.com/watch?v=xjTMaLGPvWY)<br><sub>Tại sao ma trận chuyển cơ sở là A = W^-1 V và Q^T giúp chuyển tọa độ cơ sở e's sang u's</sub><br><sub>Tại sao đường đồng mức Likelihood là elip và trị riêng λ đo độ cong?</sub> |
-| 2 | [Effective parameters γ — shrinkage of w_MAP along eigenvectors](#node-jdgevif)<br><sub>Tham số hiệu dụng γ — độ co của w_MAP dọc theo các vector riêng</sub> | [▶ Video 3](https://www.youtube.com/watch?v=csrfieA6pNk)<br><sub>Tại sao λ và α kéo w_MAP về 0 hay w_ML?</sub> |
+| 2 | [Effective parameters γ — shrinkage of w_MAP along eigenvectors](#node-jdgevif)<br><sub>Tham số hiệu dụng γ — độ co của w_MAP dọc theo các vector riêng</sub> | [▶ Video 3](https://www.youtube.com/watch?v=csrfieA6pNk)<br><sub>Tự học Bishop PRML (3.5.3, P3): Tại sao λ và α kéo w_MAP về 0 hay w_ML?</sub> |
 | | **Degrees of freedom in variance re-estimation** · Bậc tự do trong tái ước lượng phương sai | |
 | 3 | [Degrees of freedom — interpretation of N - γ in variance formula](#node-tdezntx)<br><sub>Bậc tự do — ý nghĩa của N - γ trong công thức phương sai</sub> |  |
 | | **Iterative hyperparameter re-estimation** · Tái ước lượng lặp siêu tham số | |
