@@ -30,7 +30,7 @@
 | | **Example 12.9 — Nonconvex constrained optimization** · Ví dụ 12.9 — Tối ưu có ràng buộc không lồi | |
 | 12 | [Example 12.9 — analysis of stationary points and sufficiency](#node-em6wh1p)<br><sub>Ví dụ 12.9 — phân tích điểm dừng và tính đủ</sub> |  |
 | | **Second-order conditions and projected Hessians** · Điều kiện bậc hai và Hessian chiếu | |
-| 13 | [Projected Hessians — practical verification via null space](#node-fe62xya)<br><sub>Hessian chiếu — kiểm tra thực tế qua không gian không</sub> | [▶ Video 1](https://youtu.be/oS8uhtEOI9w)<br><sub>Second-Order Conditions and Projected Hessians — Numerical Optimization_J.Nocedal</sub> |
+| 13 | [Projected Hessians — practical verification via null space](#node-fe62xya)<br><sub>Hessian chiếu — kiểm tra thực tế qua không gian không</sub> | [▶ Video 1](https://youtu.be/oS8uhtEOI9w)<br><sub>Tự học Nocedal (12.5): Vì sao Projected Hessian Zᵀ∇²LZ giúp kiểm tra cực tiểu dễ hơn?</sub> |
 | 14 | [Projected Hessians — null-space basis via QR factorization](#node-cok7zlx)<br><sub>Hessian chiếu — cơ sở không gian không qua phân rã QR</sub> |  |
 
 ---
