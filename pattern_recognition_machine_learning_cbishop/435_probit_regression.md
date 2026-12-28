@@ -14,11 +14,11 @@
 |:-:|:--|:--|
 | | **Section 4.3.5 — Probit regression model** · Mục 4.3.5 — Mô hình hồi quy probit | |
 | 1 | [Probit model — motivation: from GLMs to threshold models](#node-hyepxp3)<br><sub>Mô hình probit — động lực: từ GLM đến mô hình ngưỡng</sub> | [▶ Video 1](https://www.youtube.com/watch?v=bHTMl05EoAY)<br><sub>4.3.5 Probit Regression (bản sao) — Pattern Recognition Machine Learning_C.Bishop</sub> |
-| 2 | [Probit model — definition and parameter invariance under general Gaussian](#node-cdwakw5)<br><sub>Mô hình probit — định nghĩa và tính bất biến tham số dưới Gauss tổng quát</sub> | [▶ Video 2](https://www.youtube.com/watch?v=no5efrUg8rs)<br><sub>Probit Function and Probit Regression — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 2 | [Probit model — definition and parameter invariance under general Gaussian](#node-cdwakw5)<br><sub>Mô hình probit — định nghĩa và tính bất biến tham số dưới Gauss tổng quát</sub> | [▶ Video 2](https://www.youtube.com/watch?v=no5efrUg8rs)<br><sub>Tự học Bishop PRML (4.3.5, P2): Vì sao Gaussian N(μ, σ²) chỉ làm rescale hệ số w trong Probit?</sub> |
 | | **Outlier sensitivity of probit regression** · Độ nhạy của hồi quy probit với điểm ngoại lai | |
 | 3 | [Outlier sensitivity — comparison between probit and logistic regression](#node-yeynirm)<br><sub>Độ nhạy ngoại lai — so sánh giữa hồi quy probit và logistic</sub> | [▶ Video 3](https://www.youtube.com/watch?v=YrNpRZMgk-4)<br><sub>Probit vs Logistic Regression Outliers — Pattern Recognition Machine Learning_C.Bishop</sub> |
 | | **Label noise mixture model** · Mô hình hỗn hợp nhiễu nhãn | |
-| 4 | [Label noise — formulation with mislabeling probability ε](#node-dths7pd)<br><sub>Nhiễu nhãn — công thức hoá với xác suất gán nhãn sai ε</sub> | [▶ Video 4](https://www.youtube.com/watch?v=V6oCEsXYSxA)<br><sub>Xác suất gán nhãn sai — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 4 | [Label noise — formulation with mislabeling probability ε](#node-dths7pd)<br><sub>Nhiễu nhãn — công thức hoá với xác suất gán nhãn sai ε</sub> | [▶ Video 4](https://www.youtube.com/watch?v=V6oCEsXYSxA)<br><sub>Tự học Bishop PRML (4.3.5, P4): Làm sao đưa xác suất gán nhãn sai ε vào P(T=1\|a)?</sub> |
 
 ---
 
