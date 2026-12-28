@@ -23,7 +23,7 @@
 | 7 | [Gaussian geometry — elliptical contours of constant density](#node-ucnx12w)<br><sub>Hình học Gaussian — đường đồng mức elip của hàm mật độ</sub> |  |
 | 8 | [Gaussian geometry — positivity of eigenvalues and positive definiteness](#node-1mvawof)<br><sub>Hình học Gaussian — tính dương của giá trị riêng và tính xác định dương</sub> | [▶ Video 4](https://www.youtube.com/watch?v=JFnEmNLS8qo)<br><sub>Tự học Bishop PRML (2.3, P4): Vì sao trị riêng chính là phương sai theo phương vectơ riêng?</sub> |
 | | **Section 2.3 — Normalization via coordinate transformation** · Mục 2.3 — Chuẩn hóa qua phép đổi biến tọa độ | |
-| 9 | [Gaussian normalization — jacobian of the orthogonal transformation](#node-1j3i0ue)<br><sub>Chuẩn hóa Gaussian — định thức Jacobian của phép đổi biến trực giao</sub> | [▶ Video 5](https://youtu.be/hyT-_Ix70go)<br><sub>Vì sao đổi biến theo vectơ riêng làm các biến độc lập?</sub> |
+| 9 | [Gaussian normalization — jacobian of the orthogonal transformation](#node-1j3i0ue)<br><sub>Chuẩn hóa Gaussian — định thức Jacobian của phép đổi biến trực giao</sub> | [▶ Video 5](https://youtu.be/hyT-_Ix70go)<br><sub>Tự học Bishop PRML (2.3, P5): Vì sao đổi biến theo vectơ riêng làm các biến độc lập?</sub> |
 | 10 | [Gaussian normalization — factorization into independent 1D Gaussians](#node-1vavixz)<br><sub>Chuẩn hóa Gaussian — phân tích thành tích các Gaussian 1 chiều độc lập</sub> |  |
 | | **Section 2.3 — Moments of the Gaussian distribution** · Mục 2.3 — Các moment của phân phối Gaussian | |
 | 11 | [Gaussian moments — first moment: expectation Ex = μ](#node-tx5105q)<br><sub>Moment Gaussian — moment bậc một: kỳ vọng Ex = μ</sub> |  |
