@@ -18,7 +18,7 @@
 | 2 | [Linear model derivatives — derivation of local error gradient](#node-jh4l6wo)<br><sub>Đạo hàm mô hình tuyến tính — dẫn xuất gradient sai số cục bộ</sub> |  |
 | | **Section 5.3.1 — Error backpropagation in general networks** · Mục 5.3.1 — Lan truyền ngược sai số trong mạng tổng quát | |
 | 3 | [General backpropagation — forward activation formulas](#node-krbtnm2)<br><sub>Lan truyền ngược tổng quát — công thức kích hoạt lan truyền xuôi</sub> |  |
-| 4 | [General backpropagation — derivation of the backpropagation formula](#node-noaxia8)<br><sub>Lan truyền ngược tổng quát — chứng minh công thức lan truyền sai số</sub> | [▶ Video 1](https://www.youtube.com/watch?v=X3c2DARr8EM)<br><sub>Cách Suy Ra Công Thức Backpropagation 5.56 Bằng Vi Phân Toàn Phần?</sub> |
+| 4 | [General backpropagation — derivation of the backpropagation formula](#node-noaxia8)<br><sub>Lan truyền ngược tổng quát — chứng minh công thức lan truyền sai số</sub> | [▶ Video 1](https://www.youtube.com/watch?v=X3c2DARr8EM)<br><sub>Tự học Bishop PRML (5.3.1): Cách Suy Ra Công Thức Backpropagation 5.56 Bằng Vi Phân Toàn Phần?</sub> |
 | | **Section 5.3.1 — Batch evaluation of total error derivative** · Mục 5.3.1 — Đạo hàm sai số toàn phần theo lô | |
 | 5 | [Batch error derivative — summation over training patterns](#node-ick0e05)<br><sub>Đạo hàm sai số theo lô — tính tổng trên các mẫu huấn luyện</sub> |  |
 
