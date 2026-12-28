@@ -20,7 +20,7 @@
 | | **Convolution of probit and Gaussian** · Tích chập của probit và phân phối Gauss | |
 | 4 | [Probit convolution — calculation via joint probabilities](#node-dtpl38s)<br><sub>Tích chập probit — tính toán qua xác suất đồng thời</sub> | [▶ Video 6](https://www.youtube.com/watch?v=uX4Oofuqo1Y) · [▶ Video 7](https://www.youtube.com/watch?v=qOrOKM71YhI)<br><sub>Convolution of Probit and Gaussian — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?</sub> |
 | | **Approximate predictive distribution** · Phân phối dự báo xấp xỉ | |
-| 5 | [Predictive distribution — final formula and decision boundary](#node-ucwxk6n)<br><sub>Phân phối dự báo — công thức cuối và ranh giới quyết định</sub> | [▶ Video 8](https://www.youtube.com/watch?v=E2W9KwyCmy8)<br><sub>Approximate Predictive Distribution — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 5 | [Predictive distribution — final formula and decision boundary](#node-ucwxk6n)<br><sub>Phân phối dự báo — công thức cuối và ranh giới quyết định</sub> | [▶ Video 8](https://www.youtube.com/watch?v=E2W9KwyCmy8)<br><sub>Tự học Bishop PRML (4.5.2): Tại sao Decision Boundary của Predictive Distribution trùng với w_MAP?</sub> |
 
 ---
 
