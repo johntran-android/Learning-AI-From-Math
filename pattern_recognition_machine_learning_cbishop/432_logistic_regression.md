@@ -15,7 +15,7 @@
 | | **Section 4.3.2 — Logistic regression model** · Mục 4.3.2 — Mô hình hồi quy logistic | |
 | 1 | [Logistic regression — definition and motivation](#node-oyj7m7j)<br><sub>Hồi quy logistic — định nghĩa và động lực</sub> | [▶ Video 1](https://www.youtube.com/watch?v=YN8gyl1HEAA)<br><sub>4.3.2 Logistic Regression — Pattern Recognition Machine Learning_C.Bishop</sub> |
 | | **Derivative of the logistic sigmoid** · Đạo hàm của hàm sigmoid logistic | |
-| 2 | [Sigmoid derivative — proof](#node-5dukhnc)<br><sub>Đạo hàm sigmoid — chứng minh</sub> | [▶ Video 2](https://www.youtube.com/watch?v=W4pQ_271eXE)<br><sub>Derivative of Logistic Sigmoid Function — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 2 | [Sigmoid derivative — proof](#node-5dukhnc)<br><sub>Đạo hàm sigmoid — chứng minh</sub> | [▶ Video 2](https://www.youtube.com/watch?v=W4pQ_271eXE)<br><sub>Tự học Bishop PRML (4.3.2, P2): Tại sao đạo hàm hàm Sigmoid lại bằng σ(1 - σ)?</sub> |
 | | **Error function and gradient for logistic regression** · Hàm lỗi và gradient cho hồi quy logistic | |
 | 3 | [Error function gradient — motivation and setup (1/2)](#node-gvw6cdv)<br><sub>Gradient hàm lỗi — động lực và thiết lập (1/2)</sub> | [▶ Video 3](https://www.youtube.com/watch?v=IJMvYy5NB-k)<br><sub>Cross-Entropy Error Function Gradient — Pattern Recognition Machine Learning_C.Bishop</sub> |
 | 4 | [Error function gradient — derivation (2/2)](#node-to86xxj)<br><sub>Gradient hàm lỗi — đạo hàm chi tiết (2/2)</sub> |  |
