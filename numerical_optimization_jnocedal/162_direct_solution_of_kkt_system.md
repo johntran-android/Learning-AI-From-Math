@@ -13,14 +13,14 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Theorem 16.3 — Inertia of the KKT matrix** · Định lý 16.3 — Quán tính của ma trận KKT | |
-| 1 | [Theorem 16.3 — inertia and indefiniteness of the KKT matrix](#node-2efo5ov)<br><sub>Định lý 16.3 — quán tính và tính không xác định của ma trận KKT</sub> | [▶ Video 1](https://www.youtube.com/watch?v=rqNag5i113c)<br><sub>Tại sao Z^T G Z được gọi là Reduced Hessian?</sub> |
+| 1 | [Theorem 16.3 — inertia and indefiniteness of the KKT matrix](#node-2efo5ov)<br><sub>Định lý 16.3 — quán tính và tính không xác định của ma trận KKT</sub> | [▶ Video 1](https://www.youtube.com/watch?v=rqNag5i113c)<br><sub>Tự học Nocedal (16.2, P1): Tại sao Z^T G Z được gọi là Reduced Hessian?</sub> |
 | | **Factoring the full KKT system** · Phân tích toàn bộ hệ KKT | |
 | 2 | [Full KKT factorization — LU factorization and its drawbacks](#node-6f6qfnq)<br><sub>Phân tích hệ KKT đầy đủ — phân tích LU và nhược điểm</sub> |  |
 | 3 | [Full KKT factorization — symmetric indefinite factorization](#node-yspkro0)<br><sub>Phân tích hệ KKT đầy đủ — phân tích ma trận đối xứng không xác định</sub> |  |
 | | **Schur-complement method** · Phương pháp phần bù Schur | |
-| 4 | [Schur-complement method — block elimination and system derivation](#node-h3g4pek)<br><sub>Phương pháp phần bù Schur — phép khử khối và thiết lập hệ phương trình</sub> | [▶ Video 2](https://www.youtube.com/watch?v=4pAJlcx-stw)<br><sub>Schur-Complement Method</sub> |
+| 4 | [Schur-complement method — block elimination and system derivation](#node-h3g4pek)<br><sub>Phương pháp phần bù Schur — phép khử khối và thiết lập hệ phương trình</sub> | [▶ Video 2](https://www.youtube.com/watch?v=4pAJlcx-stw)<br><sub>Tự học Nocedal (16.2, P2): Schur-Complement Method</sub> |
 | | **Null-space method** · Phương pháp không gian không | |
-| 5 | [Null-space method — step decomposition using null-space basis](#node-ph9ro56)<br><sub>Phương pháp không gian không — phân tích bước tìm kiếm bằng cơ sở null-space</sub> | [▶ Video 3](https://youtu.be/otwKnGhj1vE) · [▶ Video 4](https://www.youtube.com/watch?v=pia4HYygkUo)<br><sub>Tự học Nocedal (16.2, P3): Tại sao rank(AB) = rank(A) khi ma trận B khả nghịch?</sub><br><sub>Làm sao dùng phương pháp null-space để giải hệ KKT?</sub> |
+| 5 | [Null-space method — step decomposition using null-space basis](#node-ph9ro56)<br><sub>Phương pháp không gian không — phân tích bước tìm kiếm bằng cơ sở null-space</sub> | [▶ Video 3](https://youtu.be/otwKnGhj1vE) · [▶ Video 4](https://www.youtube.com/watch?v=pia4HYygkUo)<br><sub>Tự học Nocedal (16.2, P3): Tại sao rank(AB) = rank(A) khi ma trận B khả nghịch?</sub><br><sub>Tự học Nocedal (16.2, P4): Làm sao dùng phương pháp null-space để giải hệ KKT?</sub> |
 | 6 | [Null-space method — example 16.3 and comparison of methods](#node-9ex7ukk)<br><sub>Phương pháp không gian không — ví dụ 16.3 và so sánh các phương pháp</sub> |  |
 
 ---
@@ -686,7 +686,7 @@
 
 📹 Video 1: [Tự học Nocedal (16.2, P3): Tại sao rank(AB) = rank(A) khi ma trận B khả nghịch?](https://youtu.be/otwKnGhj1vE)
 
-📹 Video 2: [Làm sao dùng phương pháp null-space để giải hệ KKT?](https://www.youtube.com/watch?v=pia4HYygkUo)
+📹 Video 2: [Tự học Nocedal (16.2, P4): Làm sao dùng phương pháp null-space để giải hệ KKT?](https://www.youtube.com/watch?v=pia4HYygkUo)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
