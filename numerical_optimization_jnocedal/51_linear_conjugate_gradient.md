@@ -16,10 +16,10 @@
 | 1 | [Introduction — overview and advantages of linear conjugate gradient](#node-5lfpgbu)<br><sub>Mở đầu — tổng quan và ưu điểm của phương pháp linear conjugate gradient</sub> |  |
 | 2 | [Introduction — equivalence of linear system to quadratic minimization](#node-hpdy8sw)<br><sub>Mở đầu — tương đương giữa hệ tuyến tính và cực tiểu hóa toàn phương</sub> |  |
 | | **Theorem 5.1 — Conjugate direction method** · Định lý 5.1 — Phương pháp hướng liên hợp | |
-| 3 | [Theorem 5.1 — definition of conjugacy and linear independence](#node-0lu7h6i)<br><sub>Định lý 5.1 — định nghĩa tính liên hợp và độc lập tuyến tính</sub> | [▶ Video 1](https://youtu.be/dWWDrFxObGg) · [▶ Video 2](https://www.youtube.com/watch?v=wgdR-pmFiBM)<br><sub>Tự học Nocedal (5.1, P1): Tại sao các vectơ liên hợp luôn độc lập tuyến tính?</sub><br><sub>Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?</sub> |
+| 3 | [Theorem 5.1 — definition of conjugacy and linear independence](#node-0lu7h6i)<br><sub>Định lý 5.1 — định nghĩa tính liên hợp và độc lập tuyến tính</sub> | [▶ Video 1](https://youtu.be/dWWDrFxObGg) · [▶ Video 2](https://www.youtube.com/watch?v=wgdR-pmFiBM)<br><sub>Tự học Nocedal (5.1, P1): Tại sao các vectơ liên hợp luôn độc lập tuyến tính?</sub><br><sub>Tự học Nocedal (5.1, P2): Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?</sub> |
 | 4 | [Theorem 5.1 — statement and proof of finite termination](#node-g0algzt)<br><sub>Định lý 5.1 — phát biểu và chứng minh kết thúc hữu hạn</sub> | [▶ Video 3](https://youtu.be/V3qSJFNY3HM)<br><sub>Tự học Nocedal (5.1, P3): Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?</sub> |
 | 5 | [Theorem 5.1 — geometric interpretation in two dimensions](#node-aads1j4)<br><sub>Định lý 5.1 — Ý nghĩa hình học trong không gian hai chiều</sub> |  |
-| 6 | [Theorem 5.1 — equivalence to coordinate change and diagonalisation](#node-tikzhc4)<br><sub>Định lý 5.1 — tương đương với đổi biến tọa độ và chéo hóa</sub> | [▶ Video 4](https://youtu.be/zYeJv7A0Hns) · [▶ Video 5](https://www.youtube.com/watch?v=LdqakqsyBRY)<br><sub>Tự học Nocedal (5.1, P4): Vì sao ma trận SᵀAS là ma trận đường chéo?</sub><br><sub>Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?</sub> |
+| 6 | [Theorem 5.1 — equivalence to coordinate change and diagonalisation](#node-tikzhc4)<br><sub>Định lý 5.1 — tương đương với đổi biến tọa độ và chéo hóa</sub> | [▶ Video 4](https://youtu.be/zYeJv7A0Hns) · [▶ Video 5](https://www.youtube.com/watch?v=LdqakqsyBRY)<br><sub>Tự học Nocedal (5.1, P4): Vì sao ma trận SᵀAS là ma trận đường chéo?</sub><br><sub>Tự học Nocedal (5.1, P5): Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?</sub> |
 | | **Theorem 5.2 — Expanding subspace minimization** · Định lý 5.2 — Cực tiểu hóa trên không gian con mở rộng | |
 | 7 | [Theorem 5.2 — motivation via diagonal Hessian coordinate search](#node-b04ox8f)<br><sub>Định lý 5.2 — động lực qua tìm kiếm tọa độ với Hessian đường chéo</sub> |  |
 | 8 | [Theorem 5.2 — statement and context of subspace minimization](#node-6z4orxx)<br><sub>Định lý 5.2 — phát biểu và bối cảnh cực tiểu hóa trên không gian con</sub> |  |
@@ -419,7 +419,7 @@
 
 📹 Video 1: [Tự học Nocedal (5.1, P1): Tại sao các vectơ liên hợp luôn độc lập tuyến tính?](https://youtu.be/dWWDrFxObGg)
 
-📹 Video 2: [Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?](https://www.youtube.com/watch?v=wgdR-pmFiBM)
+📹 Video 2: [Tự học Nocedal (5.1, P2): Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?](https://www.youtube.com/watch?v=wgdR-pmFiBM)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟡 Minor issues — ✅ **95/100** · ✓ Move on
@@ -1225,7 +1225,7 @@
 
 📹 Video 1: [Tự học Nocedal (5.1, P4): Vì sao ma trận SᵀAS là ma trận đường chéo?](https://youtu.be/zYeJv7A0Hns)
 
-📹 Video 2: [Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?](https://www.youtube.com/watch?v=LdqakqsyBRY)
+📹 Video 2: [Tự học Nocedal (5.1, P5): Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?](https://www.youtube.com/watch?v=LdqakqsyBRY)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
