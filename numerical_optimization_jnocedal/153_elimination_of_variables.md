@@ -17,14 +17,14 @@
 | | **Pitfalls of nonlinear elimination** · Cạm bẫy của khử biến phi tuyến | |
 | 2 | [Nonlinear elimination — hidden constraints and unbounded objective](#node-kfed0j9)<br><sub>Khử biến phi tuyến — ràng buộc ẩn và hàm mục tiêu không bị chặn</sub> |  |
 | | **Simple elimination for linear constraints** · Khử biến đơn giản cho ràng buộc tuyến tính | |
-| 3 | [Simple elimination — full row rank assumption and consistency](#node-m09mn4f)<br><sub>Khử biến đơn giản — giả định đủ hạng hàng và tính tương thích</sub> | [▶ Video 1](https://www.youtube.com/watch?v=Gl4aCDchTAs)<br><sub>Simple Elimination Using Linear Constraints — Numerical Optimization_J.Nocedal</sub> |
-| 4 | [Simple elimination — example 15.3: basis partitioning and Gaussian elimination](#node-m4g19pq)<br><sub>Khử biến đơn giản — ví dụ 15.3: phân hoạch cơ sở và phép khử Gauss</sub> | [▶ Video 2](https://www.youtube.com/watch?v=63NedgBej6I)<br><sub>Tại sao chọn cột 3 và 6 để tìm B⁻¹ dễ nhất?</sub> |
-| 5 | [Simple elimination — null space basis and coordinate representation](#node-no855li)<br><sub>Khử biến đơn giản — cơ sở không gian hạt nhân và biểu diễn tọa độ</sub> | [▶ Video 3](https://www.youtube.com/watch?v=-9nfMosuj58)<br><sub>Null Space Basis Representation — Numerical Optimization_J.Nocedal</sub> |
-| 6 | [Simple elimination — geometric interpretation and unconstrained formulation](#node-frgne4v)<br><sub>Khử biến đơn giản — ý nghĩa hình học và bài toán không ràng buộc</sub> | [▶ Video 4](https://www.youtube.com/watch?v=V688_8gu1X4)<br><sub>Vì sao x = Yb + ZxN trượt trên Null Space?</sub> |
+| 3 | [Simple elimination — full row rank assumption and consistency](#node-m09mn4f)<br><sub>Khử biến đơn giản — giả định đủ hạng hàng và tính tương thích</sub> | [▶ Video 1](https://www.youtube.com/watch?v=Gl4aCDchTAs)<br><sub>Tự học Nocedal (15.3, P1): Làm sao khử ràng buộc Ax = b đưa về tối ưu không ràng buộc?</sub> |
+| 4 | [Simple elimination — example 15.3: basis partitioning and Gaussian elimination](#node-m4g19pq)<br><sub>Khử biến đơn giản — ví dụ 15.3: phân hoạch cơ sở và phép khử Gauss</sub> | [▶ Video 2](https://www.youtube.com/watch?v=63NedgBej6I)<br><sub>Tự học Nocedal (15.3, P2): Tại sao chọn cột 3 và 6 để tìm B⁻¹ dễ nhất?</sub> |
+| 5 | [Simple elimination — null space basis and coordinate representation](#node-no855li)<br><sub>Khử biến đơn giản — cơ sở không gian hạt nhân và biểu diễn tọa độ</sub> | [▶ Video 3](https://www.youtube.com/watch?v=-9nfMosuj58)<br><sub>Tự học Nocedal (15.3, P3): Tại sao Z = -B⁻¹N; I là basis của Nullspace?</sub> |
+| 6 | [Simple elimination — geometric interpretation and unconstrained formulation](#node-frgne4v)<br><sub>Khử biến đơn giản — ý nghĩa hình học và bài toán không ràng buộc</sub> | [▶ Video 4](https://www.youtube.com/watch?v=V688_8gu1X4)<br><sub>Tự học Nocedal (15.3, P4): Vì sao x = Yb + ZxN trượt trên Null Space?</sub> |
 | 7 | [Simple elimination — numerical cancellation and basis instability](#node-jp4ulmy)<br><sub>Khử biến đơn giản — triệt tiêu số học và tính mất ổn định của cơ sở</sub> |  |
 | | **General reduction strategy for linear constraints** · Chiến lược rút gọn tổng quát cho ràng buộc tuyến tính | |
-| 8 | [General reduction — null space decomposition of feasible points](#node-oyz2ue4)<br><sub>Rút gọn tổng quát — phân tích không gian hạt nhân của điểm chấp nhận được</sub> | [▶ Video 5](https://www.youtube.com/watch?v=zUdZtRFHlYg)<br><sub>Reduction Strategies for Linear Constraints — Numerical Optimization_J.Nocedal</sub> |
-| 9 | [General reduction — QR factorization for well-conditioned bases](#node-nlqpdrl)<br><sub>Rút gọn tổng quát — phân tích QR để tạo các cơ sở tốt điều kiện</sub> | [▶ Video 6](https://www.youtube.com/watch?v=zjAzLlTsl44) · [▶ Video 7](https://www.youtube.com/watch?v=JyhO5lX_IZQ)<br><sub>Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?</sub><br><sub>Phép chiếu Gram Schmidt và QR factor</sub> |
+| 8 | [General reduction — null space decomposition of feasible points](#node-oyz2ue4)<br><sub>Rút gọn tổng quát — phân tích không gian hạt nhân của điểm chấp nhận được</sub> | [▶ Video 5](https://www.youtube.com/watch?v=zUdZtRFHlYg)<br><sub>Tự học Nocedal (15.3, P5): Vì sao AY khả nghịch khi phân tách nghiệm x = Yx_Y + Zx_Z?</sub> |
+| 9 | [General reduction — QR factorization for well-conditioned bases](#node-nlqpdrl)<br><sub>Rút gọn tổng quát — phân tích QR để tạo các cơ sở tốt điều kiện</sub> | [▶ Video 6](https://www.youtube.com/watch?v=zjAzLlTsl44) · [▶ Video 7](https://www.youtube.com/watch?v=JyhO5lX_IZQ)<br><sub>Tự học Nocedal (15.3, P6): Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?</sub><br><sub>Tự học Nocedal (15.3, P7): Phép chiếu Gram Schmidt và QR factor</sub> |
 
 ---
 
@@ -895,9 +895,9 @@
 >
 > do đó κ(AY) = κ(R) = κ(A): ý nghĩa là trạng thái được bảo toàn.
 
-📹 Video 1: [Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?](https://www.youtube.com/watch?v=zjAzLlTsl44)
+📹 Video 1: [Tự học Nocedal (15.3, P6): Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?](https://www.youtube.com/watch?v=zjAzLlTsl44)
 
-📹 Video 2: [Phép chiếu Gram Schmidt và QR factor](https://www.youtube.com/watch?v=JyhO5lX_IZQ)
+📹 Video 2: [Tự học Nocedal (15.3, P7): Phép chiếu Gram Schmidt và QR factor](https://www.youtube.com/watch?v=JyhO5lX_IZQ)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
