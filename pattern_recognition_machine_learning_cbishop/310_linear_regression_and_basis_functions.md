@@ -12,7 +12,7 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [3.1.0 Linear Regression and Basis Functions](#node-djmqx0o) | [▶ Video 1](https://www.youtube.com/watch?v=N2py3U9LNrY) |
+| 1 | [3.1.0 Linear Regression and Basis Functions](#node-djmqx0o) | [▶ Video 1](https://www.youtube.com/watch?v=N2py3U9LNrY)<br><sub>Tự học Bishop PRML (3.1, P1): Tại sao Basis Function giúp Linear Regression phi tuyến với input?</sub> |
 | | **Introduction — Regression and predictive distribution** · Mở đầu — Hồi quy và phân phối dự đoán | |
 | 2 | [Introduction — problem setup and predictive distribution](#node-btnn2z0)<br><sub>Mở đầu — đặt bài toán và phân phối dự đoán</sub> | [▶ Video 2](https://www.youtube.com/watch?v=_xIqFZNeKYE) · [▶ Video 3](https://www.youtube.com/watch?v=jg-WZOiNjuk)<br><sub>Predicting Values and Linear Models — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Tại sao dự đoán tối ưu với Squared Loss lại là Et\|x?</sub> |
 | | **Linear basis function models** · Mô hình hàm cơ sở tuyến tính | |
