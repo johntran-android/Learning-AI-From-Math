@@ -16,18 +16,18 @@
 |:-:|:--|:--|
 | | **Section 1.5 — Foundations of decision theory** · Mục 1.5 — Cơ sở của lý thuyết quyết định | |
 | 1 | [Section 1.5 — decision theory under uncertainty: motivation](#node-ugcaq47)<br><sub>Mục 1.5 — động lực: lý thuyết quyết định trong điều kiện bất định</sub> |  |
-| 2 | [Section 1.5 — statistical inference vs decision stage](#node-keqwbdj)<br><sub>Mục 1.5 — suy diễn thống kê so với giai đoạn ra quyết định</sub> | [▶ Video 1](https://www.youtube.com/watch?v=DW22LgJKcKM)<br><sub>Suy diễn thống kê — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 2 | [Section 1.5 — statistical inference vs decision stage](#node-keqwbdj)<br><sub>Mục 1.5 — suy diễn thống kê so với giai đoạn ra quyết định</sub> | [▶ Video 1](https://www.youtube.com/watch?v=DW22LgJKcKM)<br><sub>Tự học Bishop PRML (1.5, P1): Tại Sao Đi Tìm Phân Phối p(x,t) Được Gọi Là Inference?</sub> |
 | 3 | [Section 1.5 — medical diagnosis example](#node-pnlj8xg)<br><sub>Mục 1.5 — ví dụ chẩn đoán y khoa</sub> | [▶ Video 2](https://www.youtube.com/watch?v=Y4YG0TJQ-tA)<br><sub>Lý thuyết quyết định y khoa — Pattern Recognition Machine Learning_C.Bishop</sub> |
-| 4 | [Section 1.5 — prior and posterior probabilities in decisions](#node-mnh7wrs)<br><sub>Mục 1.5 — xác suất tiên nghiệm và hậu nghiệm trong quyết định</sub> | [▶ Video 3](https://www.youtube.com/watch?v=cs2g9gIdUpU)<br><sub>Quyết định dựa trên Xác suất — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 4 | [Section 1.5 — prior and posterior probabilities in decisions](#node-mnh7wrs)<br><sub>Mục 1.5 — xác suất tiên nghiệm và hậu nghiệm trong quyết định</sub> | [▶ Video 3](https://www.youtube.com/watch?v=cs2g9gIdUpU)<br><sub>Tự học Bishop PRML (1.5, P3): Tại Sao Phải Chọn Lớp Có Posterior p(Ck\|x) Cao Nhất?</sub> |
 | | **Section 1.5.1 — Minimizing the misclassification rate** · Mục 1.5.1 — Tối thiểu hóa tỷ lệ phân loại nhầm | |
-| 5 | [Section 1.5.1 — decision regions and decision boundaries](#node-xhvr2pu)<br><sub>Mục 1.5.1 — vùng quyết định và ranh giới quyết định</sub> | [▶ Video 4](https://www.youtube.com/watch?v=EdO4zFFBwpI)<br><sub>Giảm thiểu tỉ lệ phân loại nhầm — Pattern Recognition Machine Learning_C.Bishop</sub> |
-| 6 | [Section 1.5.1 — optimal decision rule for two classes](#node-6papqg6)<br><sub>Mục 1.5.1 — quy tắc quyết định tối ưu cho hai lớp</sub> | [▶ Video 5](https://www.youtube.com/watch?v=L_0FU59P6Ts)<br><sub>Tối ưu hóa vùng quyết định — Pattern Recognition Machine Learning_C.Bishop</sub> |
-| 7 | [Section 1.5.1 — geometric illustration of misclassification error](#node-oaenu4z)<br><sub>Mục 1.5.1 — minh họa hình học của lỗi phân loại sai</sub> | [▶ Video 6](https://www.youtube.com/watch?v=w2H10rAb_XM)<br><sub>Giảm thiểu lỗi phân loại — Pattern Recognition Machine Learning_C.Bishop</sub> |
-| 8 | [Section 1.5.1 — extension to K classes: maximizing correct classification](#node-11mro6g)<br><sub>Mục 1.5.1 — mở rộng cho K lớp: tối đa hóa phân loại đúng</sub> | [▶ Video 7](https://www.youtube.com/watch?v=0DIv7EViwmk)<br><sub>Phân loại Bayes K lớp — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 5 | [Section 1.5.1 — decision regions and decision boundaries](#node-xhvr2pu)<br><sub>Mục 1.5.1 — vùng quyết định và ranh giới quyết định</sub> | [▶ Video 4](https://www.youtube.com/watch?v=EdO4zFFBwpI)<br><sub>Tự học Bishop PRML (1.5, P4): Vì sao p(mistake) bằng tích phân f(C, x) trên Decision Regions?</sub> |
+| 6 | [Section 1.5.1 — optimal decision rule for two classes](#node-6papqg6)<br><sub>Mục 1.5.1 — quy tắc quyết định tối ưu cho hai lớp</sub> | [▶ Video 5](https://www.youtube.com/watch?v=L_0FU59P6Ts)<br><sub>Tự học Bishop PRML (1.5, P5): Tại sao f(x,C1) ≥ f(x,C2) giúp tối thiểu hóa p(mistake)?</sub> |
+| 7 | [Section 1.5.1 — geometric illustration of misclassification error](#node-oaenu4z)<br><sub>Mục 1.5.1 — minh họa hình học của lỗi phân loại sai</sub> | [▶ Video 6](https://www.youtube.com/watch?v=w2H10rAb_XM)<br><sub>Tự học Bishop PRML (1.5, P6): Tại sao Decision Boundary tối ưu phải nằm tại giao điểm x0?</sub> |
+| 8 | [Section 1.5.1 — extension to K classes: maximizing correct classification](#node-11mro6g)<br><sub>Mục 1.5.1 — mở rộng cho K lớp: tối đa hóa phân loại đúng</sub> | [▶ Video 7](https://www.youtube.com/watch?v=0DIv7EViwmk)<br><sub>Tự học Bishop PRML (1.5, P7): Vì sao K classes nên maximize P(correct) thay vì minimize P(mistake)?</sub> |
 | | **Section 1.5.2 — Minimizing the expected loss** · Mục 1.5.2 — Tối thiểu hóa tổn thất kỳ vọng | |
 | 9 | [Section 1.5.2 — asymmetric error costs and motivation for loss functions](#node-1uqmzls)<br><sub>Mục 1.5.2 — tổn hại bất đối xứng và động lực cho hàm mất mát</sub> |  |
 | 10 | [Section 1.5.2 — loss matrix definition for K classes](#node-b12udmg)<br><sub>Mục 1.5.2 — định nghĩa ma trận mất mát cho K lớp</sub> |  |
-| 11 | [Section 1.5.2 — expected loss formula (Eq. 1.80)](#node-jfiv67u)<br><sub>Mục 1.5.2 — công thức tổn thất kỳ vọng (CT. 1.80)</sub> | [▶ Video 8](https://www.youtube.com/watch?v=Rdn5CyR1QgI)<br><sub>Cấu trúc hàm mất mát — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 11 | [Section 1.5.2 — expected loss formula (Eq. 1.80)](#node-jfiv67u)<br><sub>Mục 1.5.2 — công thức tổn thất kỳ vọng (CT. 1.80)</sub> | [▶ Video 8](https://www.youtube.com/watch?v=Rdn5CyR1QgI)<br><sub>Tự học Bishop PRML (1.5, P8): Tại sao công thức ELoss 1.80 được suy ra từ LOTUS?</sub> |
 | 12 | [Section 1.5.2 — connection to Bayes risk in decision theory](#node-wfazk8i)<br><sub>Mục 1.5.2 — liên hệ với rủi ro Bayes trong lý thuyết quyết định</sub> |  |
 | 13 | [Section 1.5.2 — optimal decision rule minimizing expected loss](#node-ym5yp89)<br><sub>Mục 1.5.2 — quy tắc quyết định tối ưu tối thiểu hóa tổn thất kỳ vọng</sub> |  |
 | | **Section 1.5.3 — The reject option** · Mục 1.5.3 — Tùy chọn từ chối | |
@@ -45,7 +45,7 @@
 | 24 | [Section 1.5.4 — combining independent features via conditional independence](#node-lm3a6ad)<br><sub>Mục 1.5.4 — kết hợp đặc trưng qua tính độc lập có điều kiện</sub> |  |
 | | **Section 1.5.5 — Loss functions for regression** · Mục 1.5.5 — Các hàm mất mát cho hồi quy | |
 | 25 | [Section 1.5.5 — expected loss formulation in regression (Eq. 1.86)](#node-pgy5or6)<br><sub>Mục 1.5.5 — thiết lập tổn thất kỳ vọng trong hồi quy (CT. 1.86)</sub> |  |
-| 26 | [Section 1.5.5 — regression context and optimal predictor problem](#node-bv9ovhb)<br><sub>Mục 1.5.5 — bối cảnh hồi quy và bài toán dự đoán tối ưu</sub> | [▶ Video 9](https://www.youtube.com/watch?v=bn50Fk9l3-8) · [▶ Video 10](https://www.youtube.com/watch?v=qpbXwm7Wsy8) · [▶ Video 11](https://www.youtube.com/watch?v=9RZ7m6mqCDc)<br><sub>Loss Functions for Regression — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Tại sao lại dùng wᵀx làm prediction trong Linear Regression?</sub><br><sub>Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)</sub> |
+| 26 | [Section 1.5.5 — regression context and optimal predictor problem](#node-bv9ovhb)<br><sub>Mục 1.5.5 — bối cảnh hồi quy và bài toán dự đoán tối ưu</sub> | [▶ Video 9](https://www.youtube.com/watch?v=bn50Fk9l3-8) · [▶ Video 10](https://www.youtube.com/watch?v=qpbXwm7Wsy8) · [▶ Video 11](https://www.youtube.com/watch?v=9RZ7m6mqCDc)<br><sub>Tự học Bishop PRML (1.5, P9): Tại sao Linear Regression lại dùng wᵀx làm dự đoán tối ưu (finish)?</sub><br><sub>Tại sao lại dùng wᵀx làm prediction trong Linear Regression?</sub><br><sub>Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)</sub> |
 | 27 | [Section 1.5.5 — minimizing squared loss: derivative derivation](#node-hh6bwri)<br><sub>Mục 1.5.5 — tối thiểu hóa tổn thất bình phương: đạo hàm tích phân</sub> |  |
 | 28 | [Section 1.5.5 — conditional expectation as the optimal predictor](#node-3ve6hfk)<br><sub>Mục 1.5.5 — kỳ vọng có điều kiện là bộ dự đoán tối ưu</sub> |  |
 | 29 | [Section 1.5.5 — three approaches to regression](#node-nfr9orb)<br><sub>Mục 1.5.5 — ba cách tiếp cận bài toán hồi quy</sub> |  |
@@ -3627,7 +3627,7 @@
 >
 > ⇔ y = E_t\[T|𝐱\] với T\~f(t|𝐱)
 
-📹 Video 1: [Loss Functions for Regression — Pattern Recognition Machine Learning_C.Bishop](https://www.youtube.com/watch?v=bn50Fk9l3-8)
+📹 Video 1: [Tự học Bishop PRML (1.5, P9): Tại sao Linear Regression lại dùng wᵀx làm dự đoán tối ưu (finish)?](https://www.youtube.com/watch?v=bn50Fk9l3-8)
 
 📹 Video 2: [Tại sao lại dùng wᵀx làm prediction trong Linear Regression?](https://www.youtube.com/watch?v=qpbXwm7Wsy8)
 
