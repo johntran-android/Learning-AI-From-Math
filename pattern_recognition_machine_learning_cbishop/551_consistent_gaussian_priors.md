@@ -13,10 +13,10 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Consistent priors under linear transformations** · Tiên nghiệm nhất quán dưới phép biến đổi tuyến tính | |
-| 1 | [Consistent priors — motivation: standard weight decay fails under scaling](#node-v9n8uuf)<br><sub>Tiên nghiệm nhất quán — động lực: weight decay không bất biến co giãn</sub> | [▶ Video 1](https://www.youtube.com/watch?v=W_XXQCusF6Q) · [▶ Video 2](https://www.youtube.com/watch?v=fGd-ViSTpuo)<br><sub>Vì sao weight decay không nhất quán khi co giãn đầu vào?</sub><br><sub>Vì sao cần lambda riêng cho từng layer trong L2 regularization?</sub> |
+| 1 | [Consistent priors — motivation: standard weight decay fails under scaling](#node-v9n8uuf)<br><sub>Tiên nghiệm nhất quán — động lực: weight decay không bất biến co giãn</sub> | [▶ Video 1](https://www.youtube.com/watch?v=W_XXQCusF6Q) · [▶ Video 2](https://www.youtube.com/watch?v=fGd-ViSTpuo)<br><sub>Tự học Bishop PRML (5.5.1, P1): Vì sao weight decay không nhất quán khi co giãn đầu vào?</sub><br><sub>Vì sao cần lambda riêng cho từng layer trong L2 regularization?</sub> |
 | 2 | [Consistent priors — method: separate hyperparameters per layer without bias](#node-coru8dg)<br><sub>Tiên nghiệm nhất quán — phương pháp: dùng siêu tham số riêng, bỏ qua bias</sub> |  |
 | | **Gaussian priors for bias parameters** · Tiên nghiệm Gauss cho tham số chệch | |
-| 3 | [Bias priors — issue: improper priors in Bayesian model comparison](#node-wbjhok5)<br><sub>Tiên nghiệm chệch — vấn đề: tiên nghiệm suy biến khi so sánh mô hình</sub> | [▶ Video 3](https://youtu.be/y3SUVfjJbPc)<br><sub>Vì sao không phạt bias dẫn đến tiên nghiệm không hợp lệ?</sub> |
+| 3 | [Bias priors — issue: improper priors in Bayesian model comparison](#node-wbjhok5)<br><sub>Tiên nghiệm chệch — vấn đề: tiên nghiệm suy biến khi so sánh mô hình</sub> | [▶ Video 3](https://youtu.be/y3SUVfjJbPc)<br><sub>Tự học Bishop PRML (5.5.1, P3): Vì sao không phạt bias dẫn đến tiên nghiệm không hợp lệ?</sub> |
 | 4 | [Bias priors — resolution: proper Gaussian prior with separate bias hyperparameters](#node-wsg2852)<br><sub>Tiên nghiệm chệch — giải pháp: dùng tiên nghiệm Gauss riêng cho bias</sub> | [▶ Video 4](https://www.youtube.com/watch?v=dgb3RYacT4g)<br><sub>Hyperparameter của weight và bias định hình hàm số mạng thế nào?</sub> |
 
 ---
@@ -233,7 +233,7 @@
 >
 > Nhưng nếu có L2 regularizer: (λ/2) Σ w² thì việc điều chỉnh như vậy sẽ khiến L2 regularization loss bị hiện tượng như trong ví dụ cụ thể ở trên đã thấy: đóng góp của một loại nào đó sẽ có thể bị trở nên quá nhỏ so với loại còn lại. Khiến cho hiệu ứng của regularization sẽ thiên vị một loại này hơn loại kia, ví dụ chỉ ưu tiên khống chế weight của layer này mà bỏ mặc layer kia tạo nên cái gọi là "favor solution này hơn solution khác một cách tùy tiện"
 
-📹 Video 1: [Vì sao weight decay không nhất quán khi co giãn đầu vào?](https://www.youtube.com/watch?v=W_XXQCusF6Q)
+📹 Video 1: [Tự học Bishop PRML (5.5.1, P1): Vì sao weight decay không nhất quán khi co giãn đầu vào?](https://www.youtube.com/watch?v=W_XXQCusF6Q)
 
 📹 Video 2: [Vì sao cần lambda riêng cho từng layer trong L2 regularization?](https://www.youtube.com/watch?v=fGd-ViSTpuo)
 
