@@ -17,7 +17,7 @@
 | | **Section 4.1.3 — Closed-form parameter solution** · Mục 4.1.3 — Nghiệm tham số dạng đóng | |
 | 2 | [Closed-form solution — vector and matrix formulation](#node-he440qv)<br><sub>Nghiệm dạng đóng — biểu diễn dạng vector và ma trận</sub> |  |
 | 3 | [Closed-form solution — sum-of-squares error matrix form](#node-qd3bhn2)<br><sub>Nghiệm dạng đóng — dạng ma trận hàm sai số tổng bình phương</sub> | [▶ Video 2](https://www.youtube.com/watch?v=AvNmmtQ7ZiA)<br><sub>Sum-of-Squares Error Matrix Form — Pattern Recognition Machine Learning_C.Bishop</sub> |
-| 4 | [Closed-form solution — minimisation via matrix differentiation](#node-uez5xzu)<br><sub>Nghiệm dạng đóng — cực tiểu hóa qua đạo hàm ma trận</sub> | [▶ Video 3](https://www.youtube.com/watch?v=CsOAZYm9BHE)<br><sub>Cách tính đạo hàm ma trận để tìm nghiệm W̃ = X̃⁺T?</sub> |
+| 4 | [Closed-form solution — minimisation via matrix differentiation](#node-uez5xzu)<br><sub>Nghiệm dạng đóng — cực tiểu hóa qua đạo hàm ma trận</sub> | [▶ Video 3](https://www.youtube.com/watch?v=CsOAZYm9BHE)<br><sub>Tự học Bishop PRML (4.1.3, P3): Cách tính đạo hàm ma trận để tìm nghiệm W̃ = X̃⁺T?</sub> |
 | | **Section 4.1.3 — Probabilistic interpretation issues** · Mục 4.1.3 — Vấn đề diễn giải xác suất | |
 | 5 | [Probabilistic issues — failure to produce valid probabilities](#node-rcpu27f)<br><sub>Vấn đề xác suất — không tạo ra phân phối xác suất hợp lệ</sub> |  |
 | | **Section 4.1.3 — Limitations of least squares** · Mục 4.1.3 — Hạn chế của bình phương tối thiểu | |
