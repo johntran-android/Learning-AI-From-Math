@@ -28,7 +28,7 @@
 | | **Example 4.4.4 — Beta-binomial hierarchy** · Ví dụ 4.4.4 — Mô hình phân tầng Beta-nhị thức | |
 | 9 | [Example 4.4.4 — model setup and mean calculation](#node-5d9xmzc)<br><sub>Ví dụ 4.4.4 — thiết lập mô hình và tính kỳ vọng</sub> |  |
 | | **Theorem 4.4.7 — Law of total variance** · Định lý 4.4.7 — Định lý phương sai toàn phần | |
-| 10 | [Theorem 4.4.7 — statement and proof](#node-ivmktz5)<br><sub>Định lý 4.4.7 — phát biểu và chứng minh</sub> | [▶ Video 1](https://youtu.be/OV40HUr1rCE) · [▶ Video 2](https://www.youtube.com/watch?v=3NWxyJ2ZEG8)<br><sub>Làm sao chứng minh luật Adam EX = EEX\|Y? (phần 1)</sub><br><sub>Làm sao chứng minh luật Eve Var(X) = EVar(X\|Y) + Var(EX\|Y)?</sub> |
+| 10 | [Theorem 4.4.7 — statement and proof](#node-ivmktz5)<br><sub>Định lý 4.4.7 — phát biểu và chứng minh</sub> | [▶ Video 1](https://youtu.be/OV40HUr1rCE) · [▶ Video 2](https://www.youtube.com/watch?v=3NWxyJ2ZEG8)<br><sub>Tự học Casella (4.4, P1): Làm sao chứng minh luật Adam EX = EEX\|Y?</sub><br><sub>Làm sao chứng minh luật Eve Var(X) = EVar(X\|Y) + Var(EX\|Y)?</sub> |
 | | **Example 4.4.8 — Beta-binomial variance** · Ví dụ 4.4.8 — Phương sai của phân phối Beta-nhị thức | |
 | 11 | [Example 4.4.8 — variance calculation via total variance](#node-tvfka2r)<br><sub>Ví dụ 4.4.8 — tính phương sai bằng luật phương sai toàn phần</sub> |  |
 
@@ -993,7 +993,7 @@
 >
 > EX = E\[E(X|Y)\]
 
-📹 Video 1: [Làm sao chứng minh luật Adam EX = EEX|Y? (phần 1)](https://youtu.be/OV40HUr1rCE)
+📹 Video 1: [Tự học Casella (4.4, P1): Làm sao chứng minh luật Adam EX = EEX|Y?](https://youtu.be/OV40HUr1rCE)
 
 📹 Video 2: [Làm sao chứng minh luật Eve Var(X) = EVar(X|Y) + Var(EX|Y)?](https://www.youtube.com/watch?v=3NWxyJ2ZEG8)
 
