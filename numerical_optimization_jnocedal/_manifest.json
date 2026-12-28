@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1798473414435,
+  "publishedAt": 1798474695563,
   "sections": [
     {
       "title": "📋 Overview",
@@ -376,7 +376,7 @@
     },
     {
       "id": "LdqakqsyBRY",
-      "title": "Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?",
+      "title": "Tự học Nocedal (5.1, P5): Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?",
       "uploadedAt": 1794416066575,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -392,7 +392,7 @@
     },
     {
       "id": "wgdR-pmFiBM",
-      "title": "Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?",
+      "title": "Tự học Nocedal (5.1, P2): Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?",
       "uploadedAt": 1794028313340,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -408,7 +408,7 @@
     },
     {
       "id": "pia4HYygkUo",
-      "title": "Làm sao dùng phương pháp null-space để giải hệ KKT?",
+      "title": "Tự học Nocedal (16.2, P4): Làm sao dùng phương pháp null-space để giải hệ KKT?",
       "uploadedAt": 1793858493951,
       "at": [
         "16.2 Direct solution of KKT system"
@@ -424,7 +424,7 @@
     },
     {
       "id": "4pAJlcx-stw",
-      "title": "Schur-Complement Method",
+      "title": "Tự học Nocedal (16.2, P2): Schur-Complement Method",
       "uploadedAt": 1793417776447,
       "at": [
         "16.2 Direct solution of KKT system"
@@ -432,7 +432,7 @@
     },
     {
       "id": "rqNag5i113c",
-      "title": "Tại sao Z^T G Z được gọi là Reduced Hessian?",
+      "title": "Tự học Nocedal (16.2, P1): Tại sao Z^T G Z được gọi là Reduced Hessian?",
       "uploadedAt": 1793293237841,
       "at": [
         "16.2 Direct solution of KKT system"
@@ -440,7 +440,7 @@
     },
     {
       "id": "jg7rbTIx6Wk",
-      "title": "Ví dụ 16.2 minh họa một bài toán QP có nghiệm duy nhất.",
+      "title": "Tự học Nocedal (16.1, P5): Ví dụ 16.2 minh họa một bài toán QP có nghiệm duy nhất.",
       "uploadedAt": 1792863324417,
       "at": [
         "16.1 Equality-constrained Quadratic Programs"
@@ -448,7 +448,7 @@
     },
     {
       "id": "2u9U3nA1768",
-      "title": "Mượn bài toán tối ưu để ôn lại vài kiến thức đại số tuyến tính.",
+      "title": "Tự học Nocedal (16.1, P4): Mượn bài toán tối ưu để ôn lại vài kiến thức đại số tuyến tính.",
       "uploadedAt": 1792860207679,
       "at": [
         "16.1 Equality-constrained Quadratic Programs"
@@ -456,7 +456,7 @@
     },
     {
       "id": "sNjOXBKz0YM",
-      "title": "Mượn bài toán  lập hệ ma trận KKT để ôn cách tìm gradient và Hessian hàm bậc hai.",
+      "title": "Tự học Nocedal: Mượn bài toán  lập hệ ma trận KKT để ôn cách tìm gradient và Hessian hàm bậc hai.",
       "uploadedAt": 1792856418435,
       "at": [
         "16.1 Equality-constrained Quadratic Programs"
@@ -472,7 +472,7 @@
     },
     {
       "id": "JyhO5lX_IZQ",
-      "title": "Phép chiếu Gram Schmidt và QR factor",
+      "title": "Tự học Nocedal (15.3, P7): Phép chiếu Gram Schmidt và QR factor",
       "uploadedAt": 1792686105800,
       "at": [
         "15.3 Elimination of variables"
@@ -480,7 +480,7 @@
     },
     {
       "id": "zjAzLlTsl44",
-      "title": "Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?",
+      "title": "Tự học Nocedal (15.3, P6): Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?",
       "uploadedAt": 1792685292570,
       "at": [
         "15.3 Elimination of variables"
@@ -488,7 +488,7 @@
     },
     {
       "id": "zUdZtRFHlYg",
-      "title": "Vì sao AY khả nghịch khi phân tách nghiệm x = Yx_Y + Zx_Z?",
+      "title": "Tự học Nocedal (15.3, P5): Vì sao AY khả nghịch khi phân tách nghiệm x = Yx_Y + Zx_Z?",
       "uploadedAt": 1792469693852,
       "at": [
         "15.3 Elimination of variables"
@@ -496,7 +496,7 @@
     },
     {
       "id": "V688_8gu1X4",
-      "title": "Vì sao x = Yb + ZxN trượt trên Null Space?",
+      "title": "Tự học Nocedal (15.3, P4): Vì sao x = Yb + ZxN trượt trên Null Space?",
       "uploadedAt": 1792259640410,
       "at": [
         "15.3 Elimination of variables"
@@ -504,7 +504,7 @@
     },
     {
       "id": "-9nfMosuj58",
-      "title": "Tại sao Z = [-B⁻¹N; I] là basis của Nullspace?",
+      "title": "Tự học Nocedal (15.3, P3): Tại sao Z = [-B⁻¹N; I] là basis của Nullspace?",
       "uploadedAt": 1791657693355,
       "at": [
         "15.3 Elimination of variables"
@@ -512,7 +512,7 @@
     },
     {
       "id": "63NedgBej6I",
-      "title": "Tại sao chọn cột 3 và 6 để tìm B⁻¹ dễ nhất?",
+      "title": "Tự học Nocedal (15.3, P2): Tại sao chọn cột 3 và 6 để tìm B⁻¹ dễ nhất?",
       "uploadedAt": 1791647917033,
       "at": [
         "15.3 Elimination of variables"
@@ -520,7 +520,7 @@
     },
     {
       "id": "Gl4aCDchTAs",
-      "title": "Làm sao khử ràng buộc Ax = b đưa về tối ưu không ràng buộc?",
+      "title": "Tự học Nocedal (15.3, P1): Làm sao khử ràng buộc Ax = b đưa về tối ưu không ràng buộc?",
       "uploadedAt": 1791491686650,
       "at": [
         "15.3 Elimination of variables"
