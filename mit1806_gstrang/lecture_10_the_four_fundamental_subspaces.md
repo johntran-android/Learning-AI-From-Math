@@ -14,13 +14,13 @@
 |:-:|:--|:--|
 | | **The four fundamental subspaces** · Bốn không gian con nền tảng | |
 | 1 | [Four fundamental subspaces — introduction](#node-h2tjkme)<br><sub>Bốn không gian con nền tảng — mở đầu</sub> |  |
-| 2 | [Four fundamental subspaces — motivation: row and column dependence](#node-0n3uikz)<br><sub>Bốn không gian con nền tảng — động lực: phụ thuộc tuyến tính hàng và cột</sub> | [▶ Video 1](https://www.youtube.com/watch?v=fdjo2Nbwk2E)<br><sub>Không gian hàng và cột — MIT 18.06</sub> |
+| 2 | [Four fundamental subspaces — motivation: row and column dependence](#node-0n3uikz)<br><sub>Bốn không gian con nền tảng — động lực: phụ thuộc tuyến tính hàng và cột</sub> | [▶ Video 1](https://www.youtube.com/watch?v=fdjo2Nbwk2E)<br><sub>Tự học MIT 18.06 (Bài 10, P1): Tại sao Left Nullspace vuông góc với Column Space?</sub> |
 | 3 | [Four fundamental subspaces — definition of row space C(Aᵀ)](#node-ds72qgh)<br><sub>Bốn không gian con nền tảng — định nghĩa không gian hàng C(Aᵀ)</sub> |  |
 | 4 | [Four fundamental subspaces — overview of the four subspaces in Rᵐ and Rⁿ](#node-cvbcftc)<br><sub>Bốn không gian con nền tảng — tổng quan bốn không gian con trong Rᵐ và Rⁿ</sub> |  |
 | 5 | [Four fundamental subspaces — geometric diagram of domains](#node-ztmow5b)<br><sub>Bốn không gian con nền tảng — sơ đồ hình học của các miền</sub> |  |
 | | **Dimensions of the four subspaces** · Số chiều của bốn không gian con | |
 | 6 | [Dimensions of subspaces — question: finding bases and dimensions](#node-2d3dwhx)<br><sub>Số chiều của các không gian con — bài toán: tìm cơ sở và số chiều</sub> |  |
-| 7 | [Dimensions of subspaces — column space C(A) has dimension r](#node-shgezta)<br><sub>Số chiều của các không gian con — không gian cột C(A) có số chiều r</sub> | [▶ Video 2](https://www.youtube.com/watch?v=duV8R1iN4Ok)<br><sub>Vì sao các cột pivot của U xác định cơ sở cho C(A)?</sub> |
+| 7 | [Dimensions of subspaces — column space C(A) has dimension r](#node-shgezta)<br><sub>Số chiều của các không gian con — không gian cột C(A) có số chiều r</sub> | [▶ Video 2](https://www.youtube.com/watch?v=duV8R1iN4Ok)<br><sub>Tự học MIT 18.06 (Bài 10, P2): Vì sao các cột pivot của U xác định cơ sở cho C(A)?</sub> |
 | 8 | [Dimensions of subspaces — row space C(Aᵀ) has dimension r](#node-z9zvfsz)<br><sub>Số chiều của các không gian con — không gian hàng C(Aᵀ) có số chiều r</sub> | [▶ Video 3](https://www.youtube.com/watch?v=FGeUpJFwQFM)<br><sub>Tự học MIT 18.06 (Bài 10, P3): Tại sao khử Gauss đổi Column Space nhưng giữ nguyên Row Space?</sub> |
 | 9 | [Dimensions of subspaces — example: column rank equals row rank](#node-m0vwas1)<br><sub>Số chiều của các không gian con — ví dụ: hạng cột bằng hạng hàng</sub> |  |
 | 10 | [Dimensions of subspaces — nullspace N(A) has dimension n - r](#node-u74al81)<br><sub>Số chiều của các không gian con — không gian hạt nhân N(A) có số chiều n - r</sub> |  |
