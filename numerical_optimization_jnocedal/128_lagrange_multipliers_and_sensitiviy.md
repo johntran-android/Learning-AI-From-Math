@@ -13,7 +13,7 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Lagrange multipliers and constraint sensitivity** · Nhân tử Lagrange và độ nhạy ràng buộc | |
-| 1 | [Constraint sensitivity — case of inactive constraints](#node-egfqvl0)<br><sub>Độ nhạy ràng buộc — trường hợp ràng buộc không kích hoạt</sub> | [▶ Video 1](https://www.youtube.com/watch?v=wy_PaBOEbnY)<br><sub>Lagrange Multipliers and Sensitivity — Numerical Optimization_J.Nocedal</sub> |
+| 1 | [Constraint sensitivity — case of inactive constraints](#node-egfqvl0)<br><sub>Độ nhạy ràng buộc — trường hợp ràng buộc không kích hoạt</sub> | [▶ Video 1](https://www.youtube.com/watch?v=wy_PaBOEbnY)<br><sub>Tự học Nocedal (12.8, P1): Tại sao nhân tử Lagrange λ* = 0 khi ràng buộc không active?</sub> |
 | 2 | [Constraint sensitivity — active constraint perturbation](#node-a0a3orp)<br><sub>Độ nhạy ràng buộc — nhiễu loạn ràng buộc kích hoạt</sub> | [▶ Video 2](https://youtu.be/6g2qIzX9yO0)<br><sub>Vì sao df/dε = -λ*\|\|∇ci\|\| khi thay đổi ràng buộc ci(x)?</sub> |
 | | **Definition 12.8 — strongly and weakly active constraints** · Định nghĩa 12.8 — ràng buộc kích hoạt mạnh và yếu | |
 | 3 | [Definition 12.8 — definition and scaling effects](#node-yzk9dz0)<br><sub>Định nghĩa 12.8 — định nghĩa và ảnh hưởng của phép co giãn</sub> |  |
