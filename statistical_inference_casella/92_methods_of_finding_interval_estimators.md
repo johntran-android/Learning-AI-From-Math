@@ -17,7 +17,7 @@
 | | **Introduction to interval estimation methods** · Mở đầu về các phương pháp ước lượng khoảng | |
 | 1 | [Introduction — overview of interval estimation methods](#node-a31idqf)<br><sub>Mở đầu — tổng quan các phương pháp ước lượng khoảng</sub> |  |
 | | **Theorem 9.2.2 — Inverting a test statistic** · Định lý 9.2.2 — Đảo ngược thống kê kiểm định | |
-| 2 | [Theorem 9.2.2 — duality between testing and interval estimation](#node-qofmyhz)<br><sub>Định lý 9.2.2 — sự đối ngẫu giữa kiểm định và ước lượng khoảng</sub> | [▶ Video 1](https://www.youtube.com/watch?v=nC7WkJULeTs) · [▶ Video 2](https://www.youtube.com/watch?v=OcJDysX87L0)<br><sub>Đảo ngược test statistic — Statistical Inference - Casella</sub><br><sub>Cách đảo ngược acceptance region thành khoảng tin cậy cho μ?</sub> |
+| 2 | [Theorem 9.2.2 — duality between testing and interval estimation](#node-qofmyhz)<br><sub>Định lý 9.2.2 — sự đối ngẫu giữa kiểm định và ước lượng khoảng</sub> | [▶ Video 1](https://www.youtube.com/watch?v=nC7WkJULeTs) · [▶ Video 2](https://www.youtube.com/watch?v=OcJDysX87L0)<br><sub>Tự học Casella (9.2, P1): Thế nào là point estimation, confidence interval và hypothesis testing</sub><br><sub>Cách đảo ngược acceptance region thành khoảng tin cậy cho μ?</sub> |
 | 3 | [Theorem 9.2.2 — relationship between acceptance region and confidence set](#node-lyfpryv)<br><sub>Định lý 9.2.2 — mối liên hệ giữa miền chấp nhận và tập tin cậy</sub> |  |
 | 4 | [Theorem 9.2.2 — graphical duality between A(θ) and C(x)](#node-zp0egnh)<br><sub>Định lý 9.2.2 — minh họa đồ thị đối ngẫu giữa A(θ) và C(x)</sub> |  |
 | 5 | [Theorem 9.2.2 — geometric mapping between sample and parameter spaces](#node-cebe6p1)<br><sub>Định lý 9.2.2 — ánh xạ hình học giữa không gian mẫu và tham số</sub> |  |
@@ -243,7 +243,7 @@
 >
 > Vậy ta đã có một **1 - α confidence interval** (hay 1 - α interval estimator) được xây dựng đơn giản chỉ bằng cách đảo ngược một hypothesis test
 
-📹 Video 1: [Đảo ngược test statistic — Statistical Inference - Casella](https://www.youtube.com/watch?v=nC7WkJULeTs)
+📹 Video 1: [Tự học Casella (9.2, P1): Thế nào là point estimation, confidence interval và hypothesis testing](https://www.youtube.com/watch?v=nC7WkJULeTs)
 
 📹 Video 2: [Cách đảo ngược acceptance region thành khoảng tin cậy cho μ?](https://www.youtube.com/watch?v=OcJDysX87L0)
 
