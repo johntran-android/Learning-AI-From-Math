@@ -13,7 +13,7 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Section 4.3.1 — Fixed basis functions** · Mục 4.3.1 — Hàm cơ sở cố định | |
-| 1 | [Section 4.3.1 — feature space transformation and decision boundaries](#node-khkob2k)<br><sub>Mục 4.3.1 — biến đổi không gian đặc trưng và ranh giới quyết định</sub> | [▶ Video 1](https://www.youtube.com/watch?v=5kKAasvIeGI)<br><sub>4.3.1 Fixed Basis Functions — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 1 | [Section 4.3.1 — feature space transformation and decision boundaries](#node-khkob2k)<br><sub>Mục 4.3.1 — biến đổi không gian đặc trưng và ranh giới quyết định</sub> | [▶ Video 1](https://www.youtube.com/watch?v=5kKAasvIeGI)<br><sub>Tự học Bishop PRML (4.3.1): Vì Sao Basis Function ϕ(x) Biến Dữ Liệu Thành Linearly Separable?</sub> |
 | | **Limitations of fixed basis functions** · Hạn chế của hàm cơ sở cố định | |
 | 2 | [Limitations — overlapping class-conditional densities and Bayes error](#node-z7yltj9)<br><sub>Hạn chế — mật độ có điều kiện chồng lấn và sai số Bayes</sub> |  |
 
