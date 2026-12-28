@@ -39,7 +39,7 @@
 | 16 | [Binomial tests — two-sided test and standard error choices](#node-c96epf4)<br><sub>Kiểm định nhị thức — kiểm định hai phía và lựa chọn sai số chuẩn</sub> |  |
 | 17 | [Binomial tests — role of continuity correction](#node-ebeglx6)<br><sub>Kiểm định nhị thức — vai trò của hiệu chỉnh liên tục</sub> |  |
 | | **The score test** · Kiểm định điểm (Score test) | |
-| 18 | [Score test — definition and zero mean of score statistic](#node-wzyceag)<br><sub>Kiểm định Score — định nghĩa và kỳ vọng bằng không của hàm điểm</sub> | [▶ Video 2](https://www.youtube.com/watch?v=RBcsZYaHM-Q)<br><sub>Kỳ vọng của Score Statistic — Statistical Inference - Casella</sub> |
+| 18 | [Score test — definition and zero mean of score statistic](#node-wzyceag)<br><sub>Kiểm định Score — định nghĩa và kỳ vọng bằng không của hàm điểm</sub> | [▶ Video 2](https://www.youtube.com/watch?v=RBcsZYaHM-Q)<br><sub>Tự học Casella (10.3, P2): Vì Sao Kỳ Vọng Của Score Statistic E_θS(θ) Bằng 0?</sub> |
 | 19 | [Score test — variance and asymptotic normality of score statistic](#node-xudioev)<br><sub>Kiểm định Score — phương sai và tính chuẩn tiệm cận của hàm điểm</sub> |  |
 | 20 | [Score test — application to binomial proportion](#node-3qjyz3i)<br><sub>Kiểm định Score — áp dụng kiểm định điểm cho tham số nhị thức</sub> |  |
 | | **Robust tests with M-estimators** · Kiểm định vững dựa trên M-ước lượng | |
