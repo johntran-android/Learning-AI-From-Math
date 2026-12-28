@@ -13,7 +13,7 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Section 5.5.2 — Early stopping** · Mục 5.5.2 — Dừng sớm | |
-| 1 | [Early stopping — motivation and validation error curve](#node-i6v0di3)<br><sub>Dừng sớm — động lực và đường cong sai số kiểm định</sub> | [▶ Video 1](https://www.youtube.com/watch?v=3O0cMGRgNJk)<br><sub>Tại sao early stopping lại tương đương với L2 regularization?</sub> |
+| 1 | [Early stopping — motivation and validation error curve](#node-i6v0di3)<br><sub>Dừng sớm — động lực và đường cong sai số kiểm định</sub> | [▶ Video 1](https://www.youtube.com/watch?v=3O0cMGRgNJk)<br><sub>Tự học Bishop PRML (5.5.2): Tại sao early stopping lại tương đương với L2 regularization?</sub> |
 | | **Section 5.5.2 — Equivalence with weight decay** · Mục 5.5.2 — Sự tương đương với suy giảm trọng số | |
 | 2 | [Weight decay connection — geometric view via quadratic error](#node-wipwskt)<br><sub>Liên hệ suy giảm trọng số — góc nhìn hình học qua sai số bậc hai</sub> |  |
 
