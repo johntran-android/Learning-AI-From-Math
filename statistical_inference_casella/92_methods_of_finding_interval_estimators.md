@@ -21,7 +21,7 @@
 | 3 | [Theorem 9.2.2 — relationship between acceptance region and confidence set](#node-lyfpryv)<br><sub>Định lý 9.2.2 — mối liên hệ giữa miền chấp nhận và tập tin cậy</sub> |  |
 | 4 | [Theorem 9.2.2 — graphical duality between A(θ) and C(x)](#node-zp0egnh)<br><sub>Định lý 9.2.2 — minh họa đồ thị đối ngẫu giữa A(θ) và C(x)</sub> |  |
 | 5 | [Theorem 9.2.2 — geometric mapping between sample and parameter spaces](#node-cebe6p1)<br><sub>Định lý 9.2.2 — ánh xạ hình học giữa không gian mẫu và tham số</sub> |  |
-| 6 | [Theorem 9.2.2 — statement: inverting level α acceptance regions](#node-v7ov102)<br><sub>Định lý 9.2.2 — phát biểu: đảo ngược miền chấp nhận mức α</sub> | [▶ Video 3](https://www.youtube.com/watch?v=DwlKo2-RcYc)<br><sub>Làm sao biến acceptance region A(θ0) thành confidence set C(X)?</sub> |
+| 6 | [Theorem 9.2.2 — statement: inverting level α acceptance regions](#node-v7ov102)<br><sub>Định lý 9.2.2 — phát biểu: đảo ngược miền chấp nhận mức α</sub> | [▶ Video 3](https://www.youtube.com/watch?v=DwlKo2-RcYc)<br><sub>Tự học Casella (9.2, P3): Làm sao biến acceptance region A(θ0) thành confidence set C(X)?</sub> |
 | 7 | [Theorem 9.2.2 — proof of confidence coefficient 1 - α](#node-4x9sjxz)<br><sub>Định lý 9.2.2 — chứng minh hệ số tin cậy 1 - α</sub> |  |
 | 8 | [Theorem 9.2.2 — utility of test inversion for interval construction](#node-56k0gw3)<br><sub>Định lý 9.2.2 — tính hữu dụng của phép đảo kiểm định để dựng khoảng</sub> |  |
 | 9 | [Theorem 9.2.2 — alternative hypotheses and shape of confidence sets](#node-y9cjzgq)<br><sub>Định lý 9.2.2 — giả thuyết đối và hình dạng của tập tin cậy</sub> |  |
