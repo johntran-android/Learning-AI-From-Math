@@ -13,10 +13,10 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Jacobian matrix and total differential** · Ma trận Jacobian và vi phân toàn phần | |
-| 1 | [Jacobian matrix — motivation: total differential and chain rule](#node-9inziif)<br><sub>Ma trận Jacobian — động lực: vi phân toàn phần và quy tắc chuỗi</sub> | [▶ Video 1](https://www.youtube.com/watch?v=shn4HGB4mrQ)<br><sub>Tại sao công thức 5.71 chỉ là vi phân toàn phần?</sub> |
-| 2 | [Jacobian matrix — derivation: chain rule w.r.t. network inputs](#node-lf81kas)<br><sub>Ma trận Jacobian — biến đổi: quy tắc chuỗi theo các đầu vào mạng</sub> | [▶ Video 2](https://youtu.be/oc3MeNvCth0)<br><sub>Làm Sao Dùng Vi Phân Toàn Phần Tính Ma Trận Jacobian?</sub> |
+| 1 | [Jacobian matrix — motivation: total differential and chain rule](#node-9inziif)<br><sub>Ma trận Jacobian — động lực: vi phân toàn phần và quy tắc chuỗi</sub> | [▶ Video 1](https://www.youtube.com/watch?v=shn4HGB4mrQ)<br><sub>Tự học Bishop PRML (5.3.4, P1): Tại sao công thức 5.71 chỉ là vi phân toàn phần?</sub> |
+| 2 | [Jacobian matrix — derivation: chain rule w.r.t. network inputs](#node-lf81kas)<br><sub>Ma trận Jacobian — biến đổi: quy tắc chuỗi theo các đầu vào mạng</sub> | [▶ Video 2](https://youtu.be/oc3MeNvCth0)<br><sub>Tự học Bishop PRML (5.3.4, P2): Làm Sao Dùng Vi Phân Toàn Phần Tính Ma Trận Jacobian?</sub> |
 | | **Evaluation of the Jacobian matrix** · Tính ma trận Jacobian | |
-| 3 | [Jacobian evaluation — procedure via backpropagation and forward mode](#node-ab9nwmf)<br><sub>Tính ma trận Jacobian — quy trình qua lan truyền ngược và chế độ xuôi</sub> | [▶ Video 3](https://youtu.be/SamIRKfN5no)<br><sub>Làm sao tính từng hàng ma trận Jacobian của y theo x?</sub> |
+| 3 | [Jacobian evaluation — procedure via backpropagation and forward mode](#node-ab9nwmf)<br><sub>Tính ma trận Jacobian — quy trình qua lan truyền ngược và chế độ xuôi</sub> | [▶ Video 3](https://youtu.be/SamIRKfN5no)<br><sub>Tự học Bishop PRML (5.3.4, P3): Làm sao tính từng hàng ma trận Jacobian của y theo x?</sub> |
 
 ---
 
