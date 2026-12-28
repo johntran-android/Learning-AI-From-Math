@@ -16,10 +16,10 @@
 | 1 | [Introduction — overview and advantages of linear conjugate gradient](#node-5lfpgbu)<br><sub>Mở đầu — tổng quan và ưu điểm của phương pháp linear conjugate gradient</sub> |  |
 | 2 | [Introduction — equivalence of linear system to quadratic minimization](#node-hpdy8sw)<br><sub>Mở đầu — tương đương giữa hệ tuyến tính và cực tiểu hóa toàn phương</sub> |  |
 | | **Theorem 5.1 — Conjugate direction method** · Định lý 5.1 — Phương pháp hướng liên hợp | |
-| 3 | [Theorem 5.1 — definition of conjugacy and linear independence](#node-0lu7h6i)<br><sub>Định lý 5.1 — định nghĩa tính liên hợp và độc lập tuyến tính</sub> | [▶ Video 1](https://youtu.be/dWWDrFxObGg) · [▶ Video 2](https://www.youtube.com/watch?v=wgdR-pmFiBM)<br><sub>Tại sao các vectơ liên hợp luôn độc lập tuyến tính?</sub><br><sub>Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?</sub> |
-| 4 | [Theorem 5.1 — statement and proof of finite termination](#node-g0algzt)<br><sub>Định lý 5.1 — phát biểu và chứng minh kết thúc hữu hạn</sub> | [▶ Video 3](https://youtu.be/V3qSJFNY3HM)<br><sub>Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?</sub> |
+| 3 | [Theorem 5.1 — definition of conjugacy and linear independence](#node-0lu7h6i)<br><sub>Định lý 5.1 — định nghĩa tính liên hợp và độc lập tuyến tính</sub> | [▶ Video 1](https://youtu.be/dWWDrFxObGg) · [▶ Video 2](https://www.youtube.com/watch?v=wgdR-pmFiBM)<br><sub>Tự học Nocedal (5.1, P1): Tại sao các vectơ liên hợp luôn độc lập tuyến tính?</sub><br><sub>Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?</sub> |
+| 4 | [Theorem 5.1 — statement and proof of finite termination](#node-g0algzt)<br><sub>Định lý 5.1 — phát biểu và chứng minh kết thúc hữu hạn</sub> | [▶ Video 3](https://youtu.be/V3qSJFNY3HM)<br><sub>Tự học Nocedal (5.1, P3): Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?</sub> |
 | 5 | [Theorem 5.1 — geometric interpretation in two dimensions](#node-aads1j4)<br><sub>Định lý 5.1 — Ý nghĩa hình học trong không gian hai chiều</sub> |  |
-| 6 | [Theorem 5.1 — equivalence to coordinate change and diagonalisation](#node-tikzhc4)<br><sub>Định lý 5.1 — tương đương với đổi biến tọa độ và chéo hóa</sub> | [▶ Video 4](https://youtu.be/zYeJv7A0Hns) · [▶ Video 5](https://www.youtube.com/watch?v=LdqakqsyBRY)<br><sub>Vì sao ma trận SᵀAS là ma trận đường chéo?</sub><br><sub>Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?</sub> |
+| 6 | [Theorem 5.1 — equivalence to coordinate change and diagonalisation](#node-tikzhc4)<br><sub>Định lý 5.1 — tương đương với đổi biến tọa độ và chéo hóa</sub> | [▶ Video 4](https://youtu.be/zYeJv7A0Hns) · [▶ Video 5](https://www.youtube.com/watch?v=LdqakqsyBRY)<br><sub>Tự học Nocedal (5.1, P4): Vì sao ma trận SᵀAS là ma trận đường chéo?</sub><br><sub>Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?</sub> |
 | | **Theorem 5.2 — Expanding subspace minimization** · Định lý 5.2 — Cực tiểu hóa trên không gian con mở rộng | |
 | 7 | [Theorem 5.2 — motivation via diagonal Hessian coordinate search](#node-b04ox8f)<br><sub>Định lý 5.2 — động lực qua tìm kiếm tọa độ với Hessian đường chéo</sub> |  |
 | 8 | [Theorem 5.2 — statement and context of subspace minimization](#node-6z4orxx)<br><sub>Định lý 5.2 — phát biểu và bối cảnh cực tiểu hóa trên không gian con</sub> |  |
@@ -27,10 +27,10 @@
 | 10 | [Theorem 5.2 — proof of optimality condition on subspace](#node-v8xtih8)<br><sub>Định lý 5.2 — chứng minh điều kiện tối ưu trên không gian con</sub> | [▶ Video 6](https://www.youtube.com/watch?v=QpNTm5otibM)<br><sub>Tại sao cực tiểu hóa phi tương đương r_x vuông góc p_i?</sub> |
 | | **Conjugate gradient method and Theorem 5.3** · Phương pháp conjugate gradient và Định lý 5.3 | |
 | 11 | [Theorem 5.3 — motivation: generating conjugate directions efficiently](#node-q9vjuhz)<br><sub>Định lý 5.3 — động lực: sinh tập hướng liên hợp hiệu quả</sub> |  |
-| 12 | [Theorem 5.3 — direction update via negative residual vector](#node-p6jzgvh)<br><sub>Định lý 5.3 — cập nhật hướng đi từ vector đối phần dư</sub> | [▶ Video 7](https://www.youtube.com/watch?v=rdfTaWa_d8w)<br><sub>Thuật toán CG sơ bộ.</sub> |
+| 12 | [Theorem 5.3 — direction update via negative residual vector](#node-p6jzgvh)<br><sub>Định lý 5.3 — cập nhật hướng đi từ vector đối phần dư</sub> | [▶ Video 7](https://www.youtube.com/watch?v=rdfTaWa_d8w)<br><sub>Tự học Nocedal (5.1, P7): Thuật toán CG sơ bộ.</sub> |
 | 13 | [Theorem 5.3 — induction proof of Krylov subspace properties](#node-e7cob1z)<br><sub>Định lý 5.3 — chứng minh quy nạp tính chất không gian con Krylov</sub> | [▶ Video 8](https://www.youtube.com/watch?v=LqnLjjuFg2k)<br><sub>Chứng minh theorem 5.3 (Conjugate Gradient)</sub> |
 | 14 | [Theorem 5.3 — meaning: orthogonal residuals and conjugate directions](#node-h5xdpvv)<br><sub>Định lý 5.3 — Ý nghĩa: gradient trực giao và hướng liên hợp</sub> |  |
-| 15 | [Theorem 5.3 — practical implementation algorithm of conjugate gradient](#node-jdgssae)<br><sub>Định lý 5.3 — thuật toán thực tế của phương pháp conjugate gradient</sub> | [▶ Video 9](https://www.youtube.com/watch?v=fuxN3Abpx2M)<br><sub>Thuật toán 5.2 Practical Conjugate Gradient</sub> |
+| 15 | [Theorem 5.3 — practical implementation algorithm of conjugate gradient](#node-jdgssae)<br><sub>Định lý 5.3 — thuật toán thực tế của phương pháp conjugate gradient</sub> | [▶ Video 9](https://www.youtube.com/watch?v=fuxN3Abpx2M)<br><sub>Tự học Nocedal (5.1, P9): Thuật toán 5.2 Practical Conjugate Gradient</sub> |
 | | **Rate of convergence of linear CG** · Tốc độ hội tụ của linear CG | |
 | 16 | [Rate of convergence — polynomial representation of the iterate error](#node-3zg5huu)<br><sub>Tốc độ hội tụ — biểu diễn sai số lặp qua đa thức</sub> | [▶ Video 10](https://www.youtube.com/watch?v=c6gBFtYkgSk)<br><sub>Làm sao biểu diễn sai số conjugate gradient qua các trị riêng?</sub> |
 | 17 | [Rate of convergence — theorem 5.4: termination with r distinct eigenvalues](#node-ji36w8z)<br><sub>Tốc độ hội tụ — định lý 5.4: dừng sau r trị riêng phân biệt</sub> | [▶ Video 11](https://www.youtube.com/watch?v=0ANvAfw43UE)<br><sub>Vì sao conjugate gradient chỉ mất r bước với r trị riêng?</sub> |
@@ -417,7 +417,7 @@
 >
 > ⇔ α = -rkᵀpk/pkᵀApk. Đây chính là 5.7
 
-📹 Video 1: [Tại sao các vectơ liên hợp luôn độc lập tuyến tính?](https://youtu.be/dWWDrFxObGg)
+📹 Video 1: [Tự học Nocedal (5.1, P1): Tại sao các vectơ liên hợp luôn độc lập tuyến tính?](https://youtu.be/dWWDrFxObGg)
 
 📹 Video 2: [Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?](https://www.youtube.com/watch?v=wgdR-pmFiBM)
 
@@ -1223,7 +1223,7 @@
 >
 > ---
 
-📹 Video 1: [Vì sao ma trận SᵀAS là ma trận đường chéo?](https://youtu.be/zYeJv7A0Hns)
+📹 Video 1: [Tự học Nocedal (5.1, P4): Vì sao ma trận SᵀAS là ma trận đường chéo?](https://youtu.be/zYeJv7A0Hns)
 
 📹 Video 2: [Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?](https://www.youtube.com/watch?v=LdqakqsyBRY)
 
