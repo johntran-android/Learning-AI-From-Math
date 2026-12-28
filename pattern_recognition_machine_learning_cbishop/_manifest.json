@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1798463155391,
+  "publishedAt": 1798472128107,
   "sections": [
     {
       "title": "📋 Overview",
@@ -1874,7 +1874,7 @@
     },
     {
       "id": "D1LgZ77Hxgs",
-      "title": "Dự đoán \"Quá đúng\" lại bị SSE phạt nặng, hạn chế của mô hình phân loại tuyến tính theo least square ",
+      "title": "Tự học Bishop PRML (4.1.3, P4): Vì sao least squares phạt nặng dự đoán \"quá đúng\"?",
       "uploadedAt": 1788488738804,
       "at": [
         "4.1.3 Least squares for classification"
