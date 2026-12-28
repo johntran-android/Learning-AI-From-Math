@@ -17,10 +17,10 @@
 | | **Introduction to independence, basis, and dimension** · Mở đầu về độc lập tuyến tính, cơ sở và số chiều | |
 | 1 | [Introduction — lecture overview](#node-98noeys)<br><sub>Mở đầu — tổng quan bài giảng</sub> |  |
 | | **Homogeneous systems with more columns than rows** · Hệ thuần nhất có nhiều cột hơn hàng | |
-| 2 | [Ax = 0 with m n — nonzero solutions when m n](#node-x5sbp5v)<br><sub>Ax = 0 với m n — nghiệm khác không khi m n</sub> | [▶ Video 1](https://www.youtube.com/watch?v=OeiSCA8vnoU)<br><sub>Tại Sao Ax=0 Có Nghiệm Khác 0 Khi Hàng Ít Hơn Cột?</sub> |
+| 2 | [Ax = 0 with m n — nonzero solutions when m n](#node-x5sbp5v)<br><sub>Ax = 0 với m n — nghiệm khác không khi m n</sub> | [▶ Video 1](https://www.youtube.com/watch?v=OeiSCA8vnoU)<br><sub>Tự học MIT 18.06 (Bài 9, P1): Tại Sao Ax=0 Có Nghiệm Khác 0 Khi Hàng Ít Hơn Cột?</sub> |
 | 3 | [Ax = 0 with m n — proof via elimination and free variables](#node-che36ei)<br><sub>Ax = 0 với m n — chứng minh qua phép khử và biến tự do</sub> |  |
 | | **Linear independence of vectors** · Sự độc lập tuyến tính của các vector | |
-| 4 | [Linear independence — definition](#node-efjctea)<br><sub>Độc lập tuyến tính — định nghĩa</sub> | [▶ Video 2](https://www.youtube.com/watch?v=OpXy96ENApE)<br><sub>Vì sao x1 phụ thuộc khi tạo được từ x2 và x3?</sub> |
+| 4 | [Linear independence — definition](#node-efjctea)<br><sub>Độc lập tuyến tính — định nghĩa</sub> | [▶ Video 2](https://www.youtube.com/watch?v=OpXy96ENApE)<br><sub>Tự học MIT 18.06 (Bài 9, P2): Vì sao x1 phụ thuộc khi tạo được từ x2 và x3?</sub> |
 | 5 | [Linear independence — example of collinear vectors](#node-29fsud0)<br><sub>Độc lập tuyến tính — ví dụ về hai vector cùng phương</sub> |  |
 | 6 | [Linear independence — example with a zero vector](#node-b24kult)<br><sub>Độc lập tuyến tính — ví dụ với vector không</sub> | [▶ Video 3](https://www.youtube.com/watch?v=GCwrn_86Gos)<br><sub>Tự học MIT 18.06 (Bài 9, P3): Tại sao tập chứa vector không luôn phụ thuộc tuyến tính?</sub> |
 | 7 | [Linear independence — property: zero vector implies dependence](#node-kn8ookr)<br><sub>Độc lập tuyến tính — tính chất: chứa vector không thì phụ thuộc</sub> |  |
@@ -28,10 +28,10 @@
 | 9 | [Linear independence — summary of definition](#node-xhiu9me)<br><sub>Độc lập tuyến tính — tóm tắt định nghĩa</sub> |  |
 | 10 | [Linear independence — relation to Ax = 0 with m n](#node-4ojezmc)<br><sub>Độc lập tuyến tính — liên hệ với hệ Ax = 0 khi m n</sub> | [▶ Video 4](https://www.youtube.com/watch?v=ogUUI-lxqk0)<br><sub>Untitled — MIT 18.06</sub> |
 | 11 | [Linear independence — characterisation via nullspace N(A) = {0}](#node-tyxbmb2)<br><sub>Độc lập tuyến tính — đặc trưng hóa qua không gian không N(A) = {0}</sub> |  |
-| 12 | [Linear independence — relation to matrix rank and free columns](#node-suvoza3)<br><sub>Độc lập tuyến tính — liên hệ với hạng ma trận và cột tự do</sub> | [▶ Video 5](https://www.youtube.com/watch?v=NrYt3dlnowY)<br><sub>Matrix Rank and Free Variables — MIT 18.06</sub> |
+| 12 | [Linear independence — relation to matrix rank and free columns](#node-suvoza3)<br><sub>Độc lập tuyến tính — liên hệ với hạng ma trận và cột tự do</sub> | [▶ Video 5](https://www.youtube.com/watch?v=NrYt3dlnowY)<br><sub>Tự học MIT 18.06 (Bài 9, P5): Tại Sao Rank = n Thì Không Có Biến Tự Do?</sub> |
 | | **Spanning a vector space** · Không gian sinh bởi các vector | |
 | 13 | [Span — motivation: columns span the column space](#node-7nqnb3m)<br><sub>Không gian sinh — động lực: các cột sinh ra không gian cột</sub> |  |
-| 14 | [Span — definition](#node-bkulg9l)<br><sub>Không gian sinh — định nghĩa</sub> | [▶ Video 6](https://www.youtube.com/watch?v=RlPbmEXWyTM)<br><sub>Định nghĩa span vector — MIT 18.06</sub> |
+| 14 | [Span — definition](#node-bkulg9l)<br><sub>Không gian sinh — định nghĩa</sub> | [▶ Video 6](https://www.youtube.com/watch?v=RlPbmEXWyTM)<br><sub>Tự học MIT 18.06 (Bài 9, P6): Khi nào các vector v1,...,vl span một không gian vector?</sub> |
 | | **Basis of a vector space** · Cơ sở của không gian vector | |
 | 15 | [Basis — motivation: neither too few nor too many vectors](#node-innyabk)<br><sub>Cơ sở — động lực: không dư và không thiếu vector</sub> | [▶ Video 7](https://www.youtube.com/watch?v=WdqD4oyv45k)<br><sub>Khái niệm cơ sở Basis — MIT 18.06</sub> |
 | 16 | [Basis — definition](#node-jmadjea)<br><sub>Cơ sở — định nghĩa</sub> |  |
