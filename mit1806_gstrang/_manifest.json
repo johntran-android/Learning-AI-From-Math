@@ -1,6 +1,6 @@
 {
   "title": "MIT 18.06",
-  "publishedAt": 1798473442749,
+  "publishedAt": 1798474704904,
   "sections": [
     {
       "title": "18.03 Lec 25",
@@ -304,7 +304,7 @@
     },
     {
       "id": "duV8R1iN4Ok",
-      "title": "Vì sao các cột pivot của U xác định cơ sở cho C(A)?",
+      "title": "Tự học MIT 18.06 (Bài 10, P2): Vì sao các cột pivot của U xác định cơ sở cho C(A)?",
       "uploadedAt": 1793465978161,
       "at": [
         "LECTURE 10: THE FOUR FUNDAMENTAL SUBSPACES"
@@ -312,7 +312,7 @@
     },
     {
       "id": "fdjo2Nbwk2E",
-      "title": "Tại sao Left Nullspace vuông góc với Column Space?",
+      "title": "Tự học MIT 18.06 (Bài 10, P1): Tại sao Left Nullspace vuông góc với Column Space?",
       "uploadedAt": 1792252122658,
       "at": [
         "LECTURE 10: THE FOUR FUNDAMENTAL SUBSPACES"
@@ -320,7 +320,7 @@
     },
     {
       "id": "m3w2ZyvA8X8",
-      "title": "Hai vector còn lại có là cơ sở của không gian nào?",
+      "title": "Tự học MIT 18.06 (Bài 9, P8): Hai vector còn lại có là cơ sở của không gian nào?",
       "uploadedAt": 1792040142582,
       "at": [
         "LECTURE 9: INDEPENDECE, BASIS, AND DIMENSION"
@@ -328,7 +328,7 @@
     },
     {
       "id": "WdqD4oyv45k",
-      "title": "Tại sao Basis là tập vector \"không dư, không thiếu\"?",
+      "title": "Tự học MIT 18.06 (Bài 9, P7): Tại sao Basis là tập vector \"không dư, không thiếu\"?",
       "uploadedAt": 1792039609711,
       "at": [
         "LECTURE 9: INDEPENDECE, BASIS, AND DIMENSION"
@@ -352,7 +352,7 @@
     },
     {
       "id": "ogUUI-lxqk0",
-      "title": "Vì sao 3 vector trong R² luôn phụ thuộc tuyến tính?",
+      "title": "Tự học MIT 18.06 (Bài 9, P4): Vì sao 3 vector trong R² luôn phụ thuộc tuyến tính?",
       "uploadedAt": 1791951066643,
       "at": [
         "LECTURE 9: INDEPENDECE, BASIS, AND DIMENSION"
