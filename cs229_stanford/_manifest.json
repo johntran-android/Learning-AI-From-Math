@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1798486712716,
+  "publishedAt": 1798487907032,
   "sections": [
     {
       "title": "📋 Overview",
@@ -21,16 +21,16 @@
       "imageCount": 22
     },
     {
-      "title": "Ps1",
-      "path": "cs229_stanford/ps1.md",
-      "noteCount": 2,
-      "imageCount": 7
-    },
-    {
       "title": "3. Generalized Linear Regression",
       "path": "cs229_stanford/3_generalized_linear_regression.md",
       "noteCount": 1,
       "imageCount": 5
+    },
+    {
+      "title": "Ps1",
+      "path": "cs229_stanford/ps1.md",
+      "noteCount": 2,
+      "imageCount": 7
     }
   ],
   "totalNotes": 17,
@@ -38,7 +38,7 @@
   "videos": [
     {
       "id": "Ix1nGyr6gm4",
-      "title": "Chapter 3 Generalized Linear Models",
+      "title": "Làm sao đưa phân phối chuẩn và Bernoulli về họ hàm mũ?",
       "uploadedAt": 1798486450604,
       "at": [
         "Chapter 3 Generalized Linear Models",
