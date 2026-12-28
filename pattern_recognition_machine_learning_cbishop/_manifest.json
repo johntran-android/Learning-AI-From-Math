@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1798472128107,
+  "publishedAt": 1798473396152,
   "sections": [
     {
       "title": "📋 Overview",
@@ -665,7 +665,7 @@
     },
     {
       "id": "hyT-_Ix70go",
-      "title": "Vì sao đổi biến theo vectơ riêng làm các biến độc lập?",
+      "title": "Tự học Bishop PRML (2.3, P5): Vì sao đổi biến theo vectơ riêng làm các biến độc lập?",
       "uploadedAt": 1797479575303,
       "at": [
         "2.3.0 Gaussian Distribution"
@@ -690,7 +690,7 @@
     },
     {
       "id": "FXZJdWvYTa4",
-      "title": "Tại sao tính model evidence phải tích phân qua trọng số w?",
+      "title": "Tự học Bishop PRML (5.7.2, P1): Tại sao tính model evidence phải tích phân qua trọng số w?",
       "uploadedAt": 1797311981454,
       "at": [
         "Section 5.7.2 Hyperparameter Optimization",
@@ -723,7 +723,7 @@
     },
     {
       "id": "0VPYiAh9Nic",
-      "title": "Vì sao tuyến tính hoá mạng quanh w_MAP, và phân phối dự đoán 𝒩(y, β⁻¹ + gᵀA⁻¹g) từ đâu ra?",
+      "title": "Tự học Bishop PRML (5.7.1, P3): Vì sao tuyến tính hoá mạng quanh w_MAP để có phân phối dự đoán?",
       "uploadedAt": 1796955575664,
       "at": [
         "5.7 Bayesian Neural Networks",
@@ -733,7 +733,7 @@
     },
     {
       "id": "mHawPnU2Jlo",
-      "title": "Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace?",
+      "title": "Tự học Bishop PRML (5.7.1, P2): Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace?",
       "uploadedAt": 1796865505783,
       "at": [
         "Section 5.7 Bayesian Neural Networks",
@@ -759,7 +759,7 @@
     },
     {
       "id": "kpRtOrq1TBo",
-      "title": "Làm sao tính phương sai có điều kiện s²(x) trong MDN?",
+      "title": "Tự học Bishop PRML (5.6, P4): Làm sao tính phương sai có điều kiện s²(x) trong MDN?",
       "uploadedAt": 1796501019973,
       "at": [
         "5.6. Mixture Density Networks"
@@ -767,7 +767,7 @@
     },
     {
       "id": "r-wInH289Eg",
-      "title": "How Do MDN Mixing Coefficients and Means Fit Multimodal Data?",
+      "title": "Tự học Bishop PRML (5.6, P3): How Do MDN Mixing Coefficients and Means Fit Multimodal Data?",
       "uploadedAt": 1796425385872,
       "at": [
         "5.6. Mixture Density Networks"
@@ -775,7 +775,7 @@
     },
     {
       "id": "XF-PenyJ0TA",
-      "title": "Làm sao tính đạo hàm hàm lỗi trong MDN? (part 1)",
+      "title": "Tự học Bishop PRML (5.6, P2): Làm sao tính đạo hàm hàm lỗi trong MDN?",
       "uploadedAt": 1796325593548,
       "at": [
         "5.6. Mixture Density Networks"
@@ -783,7 +783,7 @@
     },
     {
       "id": "aq29nFWtdRM",
-      "title": "Tại sao giả định Gaussian thất bại trong bài toán ngược?",
+      "title": "Tự học Bishop PRML (5.6, P1): Tại sao giả định Gaussian thất bại trong bài toán ngược?",
       "uploadedAt": 1796307943057,
       "at": [
         "5.6. Mixture Density Networks"
@@ -831,7 +831,7 @@
     },
     {
       "id": "3O0cMGRgNJk",
-      "title": "Tại sao early stopping lại tương đương với L2 regularization?",
+      "title": "Tự học Bishop PRML (5.5.2): Tại sao early stopping lại tương đương với L2 regularization?",
       "uploadedAt": 1794964311832,
       "at": [
         "5.5.2 Early stopping"
@@ -839,7 +839,7 @@
     },
     {
       "id": "csrfieA6pNk",
-      "title": "Tại sao λ và α kéo w_MAP về 0 hay w_ML?",
+      "title": "Tự học Bishop PRML (3.5.3, P3): Tại sao λ và α kéo w_MAP về 0 hay w_ML?",
       "uploadedAt": 1794938099276,
       "at": [
         "3.5.3 Effective number of parameters"
@@ -871,7 +871,7 @@
     },
     {
       "id": "y3SUVfjJbPc",
-      "title": "Vì sao không phạt bias dẫn đến tiên nghiệm không hợp lệ?",
+      "title": "Tự học Bishop PRML (5.5.1, P3): Vì sao không phạt bias dẫn đến tiên nghiệm không hợp lệ?",
       "uploadedAt": 1794458242495,
       "at": [
         "5.5.1 Consistent Gaussian priors"
@@ -887,7 +887,7 @@
     },
     {
       "id": "W_XXQCusF6Q",
-      "title": "Vì sao weight decay không nhất quán khi co giãn đầu vào?",
+      "title": "Tự học Bishop PRML (5.5.1, P1): Vì sao weight decay không nhất quán khi co giãn đầu vào?",
       "uploadedAt": 1794361224439,
       "at": [
         "5.5.1 Consistent Gaussian priors"
@@ -895,7 +895,7 @@
     },
     {
       "id": "cpsMJoxEAms",
-      "title": "Vì sao regularization bậc hai tương đương với tiên nghiệm Gaussian?",
+      "title": "Tự học Bishop PRML (5.5, P2): Vì sao regularization bậc hai tương đương với tiên nghiệm Gaussian?",
       "uploadedAt": 1794348512222,
       "at": [
         "Section 5.5.1 — L2 regularization and Bayesian MAP interpretation",
@@ -904,7 +904,7 @@
     },
     {
       "id": "vsLY94KCVew",
-      "title": "Vì sao số node ẩn M chưa đủ quyết định test error?",
+      "title": "Tự học Bishop PRML (5.5, P1): Vì sao số node ẩn M chưa đủ quyết định test error?",
       "uploadedAt": 1794346555521,
       "at": [
         "5.5. Regularization in Neural Networks"
@@ -920,7 +920,7 @@
     },
     {
       "id": "-wqvroqdiWs",
-      "title": "Làm sao tính chính xác ma trận Hessian theo các trọng số? (phần 1)",
+      "title": "Tự học Bishop PRML (5.4.5, P1): Làm sao tính chính xác ma trận Hessian theo các trọng số?",
       "uploadedAt": 1794012465151,
       "at": [
         "5.4.5 Exact evaluation of the Hessian"
@@ -928,7 +928,7 @@
     },
     {
       "id": "1qi4xJ1oBss",
-      "title": "Làm sao tính xấp xỉ ma trận Hessian cho hàm cross-entropy?",
+      "title": "Tự học Bishop PRML (5.4.2, P4): Làm sao tính xấp xỉ ma trận Hessian cho hàm cross-entropy?",
       "uploadedAt": 1793934320732,
       "at": [
         "Section 5.4.2 — computational complexity of the approximation",
@@ -949,7 +949,7 @@
     },
     {
       "id": "GJojz_jbdoc",
-      "title": "Điểm khác nhau giữa linear regression và neural network regression.",
+      "title": "Tự học Bishop PRML (5.4.2, P2): Điểm khác nhau giữa linear regression và neural network regression.",
       "uploadedAt": 1793918944595,
       "at": [
         "Section 5.4.2 — probabilistic justification for dropping the residual term",
@@ -959,7 +959,7 @@
     },
     {
       "id": "uF2pBk9VPxg",
-      "title": "Làm sao tính ma trận Hessian của hàm lỗi E theo W?",
+      "title": "Tự học Bishop PRML (5.4.2, P1): Làm sao tính ma trận Hessian của hàm lỗi E theo W?",
       "uploadedAt": 1793839297544,
       "at": [
         "Section 5.4.2 — derivation of sum-of-squares Hessian",
@@ -979,7 +979,7 @@
     },
     {
       "id": "SamIRKfN5no",
-      "title": "Làm sao tính từng hàng ma trận Jacobian của y theo x?",
+      "title": "Tự học Bishop PRML (5.3.4, P3): Làm sao tính từng hàng ma trận Jacobian của y theo x?",
       "uploadedAt": 1793743590404,
       "at": [
         "5.3.4 The Jacobian matrix"
@@ -987,7 +987,7 @@
     },
     {
       "id": "oc3MeNvCth0",
-      "title": "Làm Sao Dùng Vi Phân Toàn Phần Tính Ma Trận Jacobian?",
+      "title": "Tự học Bishop PRML (5.3.4, P2): Làm Sao Dùng Vi Phân Toàn Phần Tính Ma Trận Jacobian?",
       "uploadedAt": 1793741444468,
       "at": [
         "5.3.4 The Jacobian matrix"
@@ -995,7 +995,7 @@
     },
     {
       "id": "shn4HGB4mrQ",
-      "title": "Tại sao công thức 5.71 chỉ là vi phân toàn phần?",
+      "title": "Tự học Bishop PRML (5.3.4, P1): Tại sao công thức 5.71 chỉ là vi phân toàn phần?",
       "uploadedAt": 1793657931726,
       "at": [
         "5.3.4 The Jacobian matrix"
@@ -1011,7 +1011,7 @@
     },
     {
       "id": "3p7bkNSwRJc",
-      "title": "Vì sao dùng phân phối Beta liên hợp để ước lượng tham số mu?",
+      "title": "Tự học Bishop PRML (2.1, P4): Vì sao dùng phân phối Beta liên hợp để ước lượng tham số mu?",
       "uploadedAt": 1793569456216,
       "at": [
         "2.1 Binary Variables"
@@ -1019,7 +1019,7 @@
     },
     {
       "id": "vnhEb1jYjho",
-      "title": "Tại sao Backpropagation chỉ tốn O(W) còn Finite Difference tốn O(W^2)?",
+      "title": "Tự học Bishop PRML (5.3.3): Tại sao Backpropagation chỉ tốn O(W) còn Finite Difference tốn O(W^2)?",
       "uploadedAt": 1793401546500,
       "at": [
         "5.3.3 Efficiency of backpropagation"
@@ -1035,7 +1035,7 @@
     },
     {
       "id": "X3c2DARr8EM",
-      "title": "Cách Suy Ra Công Thức Backpropagation 5.56 Bằng Vi Phân Toàn Phần?",
+      "title": "Tự học Bishop PRML (5.3.1): Cách Suy Ra Công Thức Backpropagation 5.56 Bằng Vi Phân Toàn Phần?",
       "uploadedAt": 1793327180119,
       "at": [
         "Section 5.3 overview — definition and role in optimization",
@@ -1044,7 +1044,7 @@
     },
     {
       "id": "NP2YnuUjMIU",
-      "title": "Làm sao SGD thoát khỏi local minima và điểm yên ngựa?",
+      "title": "Tự học Bishop PRML (5.2.4, P2): Làm sao SGD thoát khỏi local minima và điểm yên ngựa?",
       "uploadedAt": 1793311708161,
       "at": [
         "5.2.4 Gradient descent optimization"
@@ -1052,7 +1052,7 @@
     },
     {
       "id": "s0CUmjNqJO8",
-      "title": "Vì sao hướng dốc nhất khiến Gradient Descent đi zíc zắc?",
+      "title": "Tự học Bishop PRML (5.2.4, P1): Vì sao hướng dốc nhất khiến Gradient Descent đi zíc zắc?",
       "uploadedAt": 1793310390804,
       "at": [
         "5.2.4 Gradient descent optimization"
@@ -1096,7 +1096,7 @@
     },
     {
       "id": "LyNb3hLs4Rg",
-      "title": "Hàm Log-Likelihood để ước lượng μ Bernoulli?",
+      "title": "Tự học Bishop PRML (2.1, P2): Hàm Log-Likelihood để ước lượng μ Bernoulli?",
       "uploadedAt": 1792964040343,
       "at": [
         "2.1 Binary Variables"
@@ -1104,7 +1104,7 @@
     },
     {
       "id": "92V18SjUb00",
-      "title": "Cách tính Var(X) = μ(1-μ) của phân phối Bernoulli bằng LOTUS?",
+      "title": "Tự học Bishop PRML (2.1, P1): Cách tính Var(X) = μ(1-μ) của phân phối Bernoulli bằng LOTUS?",
       "uploadedAt": 1792963585008,
       "at": [
         "2.1 Binary Variables"
@@ -1112,7 +1112,7 @@
     },
     {
       "id": "x2nqrx_1N-g",
-      "title": "Tại sao đạo hàm Softmax Cross-Entropy theo ak bằng yk - tk?",
+      "title": "Tự học Bishop PRML (5.2, P9): Tại sao đạo hàm Softmax Cross-Entropy theo ak bằng yk - tk?",
       "uploadedAt": 1792948096043,
       "at": [
         "Section 5.2 intro — probabilistic interpretation of network outputs",
@@ -1121,7 +1121,7 @@
     },
     {
       "id": "56_O8qpinzE",
-      "title": "Tại sao hàm lỗi Multi-class có dạng -Σ tk ln yk?",
+      "title": "Tự học Bishop PRML (5.2, P8): Tại sao hàm lỗi Multi-class có dạng -Σ tk ln yk?",
       "uploadedAt": 1792881156227,
       "at": [
         "Section 5.2 intro — probabilistic interpretation of network outputs",
@@ -1157,7 +1157,7 @@
     },
     {
       "id": "qBtQHf2RkQ4",
-      "title": "Hàm Lỗi E(w) Ra Sao Khi Xác Suất Nhãn Sai Là ε?",
+      "title": "Tự học Bishop PRML (5.2, P4): Hàm Lỗi E(w) Ra Sao Khi Xác Suất Nhãn Sai Là ε?",
       "uploadedAt": 1792794813122,
       "at": [
         "Section 5.2 intro — probabilistic interpretation of network outputs",
@@ -1166,7 +1166,7 @@
     },
     {
       "id": "KaRfsb0rGJA",
-      "title": "Tại sao Binary Cross Entropy thực chất là Negative Log-Likelihood?",
+      "title": "Tự học Bishop PRML (5.2, P3): Tại sao Binary Cross Entropy thực chất là Negative Log-Likelihood?",
       "uploadedAt": 1792709083694,
       "at": [
         "Section 5.2 intro — probabilistic interpretation of network outputs",
@@ -1175,7 +1175,7 @@
     },
     {
       "id": "COfLYidpH6w",
-      "title": "Cách suy ra công thức MLE của 1/β và ma trận Σ?",
+      "title": "Tự học Bishop PRML (5.2, P2): Cách suy ra công thức MLE của 1/β và ma trận Σ?",
       "uploadedAt": 1792623317326,
       "at": [
         "Section 5.2 intro — probabilistic interpretation of network outputs",
@@ -1184,7 +1184,7 @@
     },
     {
       "id": "LfNYAOHXklE",
-      "title": "Vì sao MLE trong Neural Network tương đương hàm Loss bình phương?",
+      "title": "Tự học Bishop PRML (5.2, P1): Vì sao MLE trong Neural Network tương đương hàm Loss bình phương?",
       "uploadedAt": 1792551316135,
       "at": [
         "Section 5.2 intro — probabilistic interpretation of network outputs",
@@ -1193,7 +1193,7 @@
     },
     {
       "id": "ue09Y3gKJVI",
-      "title": "Vì sao mạng nơ-ron nhiều tầng tuyến tính chỉ là linear model?",
+      "title": "Tự học Bishop PRML (5.1, P2): Vì sao mạng nơ-ron nhiều tầng tuyến tính chỉ là linear model?",
       "uploadedAt": 1792534125884,
       "at": [
         "5.1 Feed-forward Network Functions"
@@ -1201,7 +1201,7 @@
     },
     {
       "id": "OjExYWYwgbQ",
-      "title": "Vì sao M! × 2^M bộ trọng số lại cho cùng một mapping?",
+      "title": "Tự học Bishop PRML (5.1, P3): Vì sao M! × 2^M bộ trọng số lại cho cùng một mapping?",
       "uploadedAt": 1792533895231,
       "at": [
         "Section 5.1.1 — equivalent weight configurations",
@@ -1210,7 +1210,7 @@
     },
     {
       "id": "t2-pF0WzwD0",
-      "title": "Vì Sao Hidden Unit Trong Neural Network Chính Là Basis Function?",
+      "title": "Tự học Bishop PRML (5.1, P1): Vì Sao Hidden Unit Trong Neural Network Chính Là Basis Function?",
       "uploadedAt": 1792448480633,
       "at": [
         "5.1 Feed-forward Network Functions"
@@ -1218,7 +1218,7 @@
     },
     {
       "id": "CsOAZYm9BHE",
-      "title": "Cách tính đạo hàm ma trận để tìm nghiệm W̃ = X̃⁺T?",
+      "title": "Tự học Bishop PRML (4.1.3, P3): Cách tính đạo hàm ma trận để tìm nghiệm W̃ = X̃⁺T?",
       "uploadedAt": 1792194022415,
       "at": [
         "4.1.3 Least squares for classification"
@@ -1242,7 +1242,7 @@
     },
     {
       "id": "Rdn5CyR1QgI",
-      "title": "Tại sao công thức E[Loss] 1.80 được suy ra từ LOTUS?",
+      "title": "Tự học Bishop PRML (1.5, P8): Tại sao công thức E[Loss] 1.80 được suy ra từ LOTUS?",
       "uploadedAt": 1792107488465,
       "at": [
         "Section 1.5.2 — expected loss formula (Eq. 1.80)",
@@ -1253,7 +1253,7 @@
     },
     {
       "id": "0DIv7EViwmk",
-      "title": "Vì sao K classes nên maximize P(correct) thay vì minimize P(mistake)?",
+      "title": "Tự học Bishop PRML (1.5, P7): Vì sao K classes nên maximize P(correct) thay vì minimize P(mistake)?",
       "uploadedAt": 1792098849270,
       "at": [
         "Section 1.5.1 — extension to K classes: maximizing correct classification",
@@ -1264,7 +1264,7 @@
     },
     {
       "id": "w2H10rAb_XM",
-      "title": "Tại sao Decision Boundary tối ưu phải nằm tại giao điểm x0?",
+      "title": "Tự học Bishop PRML (1.5, P6): Tại sao Decision Boundary tối ưu phải nằm tại giao điểm x0?",
       "uploadedAt": 1792020643905,
       "at": [
         "Section 1.5.1 — geometric illustration of misclassification error",
@@ -1275,7 +1275,7 @@
     },
     {
       "id": "L_0FU59P6Ts",
-      "title": "Tại sao f(x,C1) ≥ f(x,C2) giúp tối thiểu hóa p(mistake)?",
+      "title": "Tự học Bishop PRML (1.5, P5): Tại sao f(x,C1) ≥ f(x,C2) giúp tối thiểu hóa p(mistake)?",
       "uploadedAt": 1792017925990,
       "at": [
         "Section 1.5.1 — optimal decision rule for two classes",
@@ -1286,7 +1286,7 @@
     },
     {
       "id": "EdO4zFFBwpI",
-      "title": "Vì sao p(mistake) bằng tích phân f(C, x) trên Decision Regions?",
+      "title": "Tự học Bishop PRML (1.5, P4): Vì sao p(mistake) bằng tích phân f(C, x) trên Decision Regions?",
       "uploadedAt": 1792012621924,
       "at": [
         "Section 1.5.1 — decision regions and decision boundaries",
@@ -1297,7 +1297,7 @@
     },
     {
       "id": "cs2g9gIdUpU",
-      "title": "Tại Sao Phải Chọn Lớp Có Posterior p(Ck|x) Cao Nhất?",
+      "title": "Tự học Bishop PRML (1.5, P3): Tại Sao Phải Chọn Lớp Có Posterior p(Ck|x) Cao Nhất?",
       "uploadedAt": 1792011971090,
       "at": [
         "Section 1.5 — prior and posterior probabilities in decisions",
@@ -1319,7 +1319,7 @@
     },
     {
       "id": "DW22LgJKcKM",
-      "title": "Tại Sao Đi Tìm Phân Phối p(x,t) Được Gọi Là Inference?",
+      "title": "Tự học Bishop PRML (1.5, P1): Tại Sao Đi Tìm Phân Phối p(x,t) Được Gọi Là Inference?",
       "uploadedAt": 1791929036430,
       "at": [
         "Section 1.5 — statistical inference vs decision stage",
@@ -1329,7 +1329,7 @@
     },
     {
       "id": "E2W9KwyCmy8",
-      "title": "Tại sao Decision Boundary của Predictive Distribution trùng với w_MAP?",
+      "title": "Tự học Bishop PRML (4.5.2): Tại sao Decision Boundary của Predictive Distribution trùng với w_MAP?",
       "uploadedAt": 1791926175951,
       "at": [
         "4.5.2 Predictive distribution"
@@ -1353,7 +1353,7 @@
     },
     {
       "id": "bn50Fk9l3-8",
-      "title": "Tại sao Linear Regression lại dùng wᵀx làm dự đoán tối ưu (finish)?",
+      "title": "Tự học Bishop PRML (1.5, P9): Tại sao Linear Regression lại dùng wᵀx làm dự đoán tối ưu (finish)?",
       "uploadedAt": 1791839085485,
       "at": [
         "Section 1.5.5 — regression context and optimal predictor problem",
@@ -1450,7 +1450,7 @@
     },
     {
       "id": "qsnFuqhhQhI",
-      "title": "Tại sao hàm Sigmoid khiến Bayesian Logistic Regression bị intractable?",
+      "title": "Tự học Bishop PRML (4.5, P1): Tại sao hàm Sigmoid khiến Bayesian Logistic Regression bị intractable?",
       "uploadedAt": 1791413887315,
       "at": [
         "Section 4.5 — motivation: intractability of exact inference",
@@ -1475,7 +1475,7 @@
     },
     {
       "id": "N2py3U9LNrY",
-      "title": "Tại sao Basis Function giúp Linear Regression phi tuyến với input?",
+      "title": "Tự học Bishop PRML (3.1, P1): Tại sao Basis Function giúp Linear Regression phi tuyến với input?",
       "uploadedAt": 1791401397631,
       "at": [
         "3.1.0 Linear Regression and Basis Functions"
@@ -1499,7 +1499,7 @@
     },
     {
       "id": "tycNSi6cf2E",
-      "title": "Giải thích model là gì và so sánh model theo Bayesian là sao?",
+      "title": "Tự học Bishop PRML (3.4): Giải thích model là gì và so sánh model theo Bayesian là sao?",
       "uploadedAt": 1791321405097,
       "at": [
         "3.4 Bayesian Model Comparison"
@@ -1515,7 +1515,7 @@
     },
     {
       "id": "7rFrudmIrBk",
-      "title": "Tại sao ma trận hiệp phương sai của xấp xỉ Laplace là A⁻¹?",
+      "title": "Tự học Bishop PRML (4.4, P4): Tại sao ma trận hiệp phương sai của xấp xỉ Laplace là A⁻¹?",
       "uploadedAt": 1791216881325,
       "at": [
         "4.4 Laplace Approximation"
@@ -1574,7 +1574,7 @@
     },
     {
       "id": "V6oCEsXYSxA",
-      "title": "Làm sao đưa xác suất gán nhãn sai ε vào P(T=1|a)?",
+      "title": "Tự học Bishop PRML (4.3.5, P4): Làm sao đưa xác suất gán nhãn sai ε vào P(T=1|a)?",
       "uploadedAt": 1790896523980,
       "at": [
         "4.3.5 Probit Regression"
@@ -1590,7 +1590,7 @@
     },
     {
       "id": "no5efrUg8rs",
-      "title": "Vì sao Gaussian N(μ, σ²) chỉ làm rescale hệ số w trong Probit?",
+      "title": "Tự học Bishop PRML (4.3.5, P2): Vì sao Gaussian N(μ, σ²) chỉ làm rescale hệ số w trong Probit?",
       "uploadedAt": 1790809152043,
       "at": [
         "4.3.5 Probit Regression"
@@ -1622,7 +1622,7 @@
     },
     {
       "id": "SNbte9J7NL8",
-      "title": "Tại sao đạo hàm Cross-Entropy theo w_j bằng (y_nj - t_nj)Φ_n?",
+      "title": "Tự học Bishop PRML (4.3.4, P4): Tại sao đạo hàm Cross-Entropy theo w_j bằng (y_nj - t_nj)Φ_n?",
       "uploadedAt": 1790716426862,
       "at": [
         "4.3.4 Multiclass logistic regression"
@@ -1646,7 +1646,7 @@
     },
     {
       "id": "-9YldVmpmPU",
-      "title": "Tại sao Class Posterior lại là Softmax tuyến tính của feature Φ?",
+      "title": "Tự học Bishop PRML (4.3.4, P1): Tại sao Class Posterior lại là Softmax tuyến tính của feature Φ?",
       "uploadedAt": 1790378986165,
       "at": [
         "4.3.4 Multiclass logistic regression"
@@ -1654,7 +1654,7 @@
     },
     {
       "id": "qAxY0gbf8rM",
-      "title": "Vì sao xấp xỉ tuyến tính Sigmoid biến Logistic Regression thành Least Squares?",
+      "title": "Tự học Bishop PRML: Vì sao xấp xỉ tuyến tính Sigmoid biến Logistic Regression thành Least Squares?",
       "uploadedAt": 1790377296587,
       "at": [
         "4.3.3 Iterative reweighted least squares"
@@ -1662,7 +1662,7 @@
     },
     {
       "id": "uW9swHIgaPw",
-      "title": "Vì sao nghiệm IRLS lại có dạng Weighted Least Squares?",
+      "title": "Tự học Bishop PRML (4.3.3, P6): Vì sao nghiệm IRLS lại có dạng Weighted Least Squares?",
       "uploadedAt": 1790291738339,
       "at": [
         "4.3.3 Iterative reweighted least squares"
@@ -1670,7 +1670,7 @@
     },
     {
       "id": "OefUwDAl93Q",
-      "title": "Tại sao Newton-Raphson trong Logistic Regression lại ra Weighted Least Squares?",
+      "title": "Tự học Bishop PRML: Tại sao Newton-Raphson trong Logistic Regression lại ra Weighted Least Squares?",
       "uploadedAt": 1790282941701,
       "at": [
         "4.3.3 Iterative reweighted least squares"
@@ -1694,7 +1694,7 @@
     },
     {
       "id": "kI2yukn25aQ",
-      "title": "Cách tự derive gradient và Hessian của hàm quadratic",
+      "title": "Tự học Bishop PRML (4.3.3, P2): Cách tự derive gradient và Hessian của hàm quadratic",
       "uploadedAt": 1790195064225,
       "at": [
         "4.3.3 Iterative reweighted least squares"
@@ -1702,7 +1702,7 @@
     },
     {
       "id": "yOm1k_DQ3K0",
-      "title": "Tại sao bước lặp Newton dùng xấp xỉ bậc hai cục bộ?",
+      "title": "Tự học Bishop PRML (4.3.3, P1): Tại sao bước lặp Newton dùng xấp xỉ bậc hai cục bộ?",
       "uploadedAt": 1790121880818,
       "at": [
         "4.3.3 Iterative reweighted least squares"
@@ -1726,7 +1726,7 @@
     },
     {
       "id": "IJMvYy5NB-k",
-      "title": "Tại sao Cross-Entropy Loss thực chất là Negative Log-Likelihood?",
+      "title": "Tự học Bishop PRML (4.3.2, P3): Tại sao Cross-Entropy Loss thực chất là Negative Log-Likelihood?",
       "uploadedAt": 1790031455474,
       "at": [
         "4.3.2 Logistic regression"
@@ -1768,7 +1768,7 @@
     },
     {
       "id": "Ovmp-M7j5II",
-      "title": "Vì sao họ Exponential với scale chung cho Log-odds tuyến tính?",
+      "title": "Tự học Bishop PRML (4.2.4, P1): Vì sao họ Exponential với scale chung cho Log-odds tuyến tính?",
       "uploadedAt": 1789683381098,
       "at": [
         "Section 4.2.4 Exponential Family",
@@ -1777,7 +1777,7 @@
     },
     {
       "id": "E55dfUAdwjE",
-      "title": "Vì sao giáo sư Bishop gọi S1, S2 là covariance matrix",
+      "title": "Tự học Bishop PRML (4.2.2, P4): Vì sao Bishop gọi S1, S2 là covariance matrix?",
       "uploadedAt": 1789680661454,
       "at": [
         "Section 4.2.2 — motivation: likelihood function and parameters",
@@ -1804,7 +1804,7 @@
     },
     {
       "id": "STiYw1o_W1E",
-      "title": "Tại sao ma trận hiệp phương sai MLE chung lại bằng S?",
+      "title": "Tự học Bishop PRML (4.2.2, P2): Tại sao ma trận hiệp phương sai MLE chung lại bằng S?",
       "uploadedAt": 1789597319502,
       "at": [
         "Section 4.2.2 — motivation: likelihood function and parameters",
@@ -1813,7 +1813,7 @@
     },
     {
       "id": "ZI3dek5QaCc",
-      "title": "Tại sao nghiệm MLE của 𝜍1 lại chính là trung bình mẫu?",
+      "title": "Tự học Bishop PRML (4.2.2, P1): Tại sao nghiệm MLE của 𝜍1 lại chính là trung bình mẫu?",
       "uploadedAt": 1789592527015,
       "at": [
         "Section 4.2.2 — motivation: likelihood function and parameters",
@@ -1848,7 +1848,7 @@
     },
     {
       "id": "XWXHBKtAWK0",
-      "title": "Vì sao hướng tối ưu w của Fisher là Sw⁻¹(m2 - m1)?",
+      "title": "Tự học Bishop PRML (4.1.4, P2): Vì sao hướng tối ưu w của Fisher là Sw⁻¹(m2 - m1)?",
       "uploadedAt": 1788839850967,
       "at": [
         "Section 4.1.4 — motivation: classification as dimensionality reduction",
