@@ -21,7 +21,7 @@
 | | **Dimensions of the four subspaces** · Số chiều của bốn không gian con | |
 | 6 | [Dimensions of subspaces — question: finding bases and dimensions](#node-2d3dwhx)<br><sub>Số chiều của các không gian con — bài toán: tìm cơ sở và số chiều</sub> |  |
 | 7 | [Dimensions of subspaces — column space C(A) has dimension r](#node-shgezta)<br><sub>Số chiều của các không gian con — không gian cột C(A) có số chiều r</sub> | [▶ Video 2](https://www.youtube.com/watch?v=duV8R1iN4Ok)<br><sub>Vì sao các cột pivot của U xác định cơ sở cho C(A)?</sub> |
-| 8 | [Dimensions of subspaces — row space C(Aᵀ) has dimension r](#node-z9zvfsz)<br><sub>Số chiều của các không gian con — không gian hàng C(Aᵀ) có số chiều r</sub> | [▶ Video 3](https://www.youtube.com/watch?v=FGeUpJFwQFM)<br><sub>Tại sao khử Gauss đổi Column Space nhưng giữ nguyên Row Space?</sub> |
+| 8 | [Dimensions of subspaces — row space C(Aᵀ) has dimension r](#node-z9zvfsz)<br><sub>Số chiều của các không gian con — không gian hàng C(Aᵀ) có số chiều r</sub> | [▶ Video 3](https://www.youtube.com/watch?v=FGeUpJFwQFM)<br><sub>Tự học MIT 18.06 (Bài 10, P3): Tại sao khử Gauss đổi Column Space nhưng giữ nguyên Row Space?</sub> |
 | 9 | [Dimensions of subspaces — example: column rank equals row rank](#node-m0vwas1)<br><sub>Số chiều của các không gian con — ví dụ: hạng cột bằng hạng hàng</sub> |  |
 | 10 | [Dimensions of subspaces — nullspace N(A) has dimension n - r](#node-u74al81)<br><sub>Số chiều của các không gian con — không gian hạt nhân N(A) có số chiều n - r</sub> |  |
 | 11 | [Dimensions of subspaces — dimension formula dim C(Aᵀ) + dim N(A) = n](#node-bsozk2k)<br><sub>Số chiều của các không gian con — công thức số chiều dim C(Aᵀ) + dim N(A) = n</sub> |  |
@@ -30,7 +30,7 @@
 | 13 | [Basis for row space — finding a basis using RREF](#node-p2z62ax)<br><sub>Cơ sở không gian hàng — tìm cơ sở bằng ma trận RREF</sub> |  |
 | 14 | [Basis for row space — structure of the reduced matrix R](#node-l74e1x1)<br><sub>Cơ sở không gian hàng — cấu trúc của ma trận rút gọn R</sub> |  |
 | 15 | [Basis for row space — comparison: C(R) ≠ C(A) but C(Rᵀ) = C(Aᵀ)](#node-2b7s698)<br><sub>Cơ sở không gian hàng — so sánh: C(R) ≠ C(A) nhưng C(Rᵀ) = C(Aᵀ)</sub> |  |
-| 16 | [Basis for row space — proof (1/2): row operations preserve row space](#node-q5nsehq)<br><sub>Cơ sở không gian hàng — chứng minh (1/2): phép biến đổi hàng bảo toàn không gian hàng</sub> | [▶ Video 4](https://youtu.be/x6hV9XYOkH8)<br><sub>Tại sao ma trận khử E cho biết cơ sở Left Nullspace?</sub> |
+| 16 | [Basis for row space — proof (1/2): row operations preserve row space](#node-q5nsehq)<br><sub>Cơ sở không gian hàng — chứng minh (1/2): phép biến đổi hàng bảo toàn không gian hàng</sub> | [▶ Video 4](https://youtu.be/x6hV9XYOkH8)<br><sub>Tự học MIT 18.06 (Bài 10, P4): Tại sao ma trận khử E cho biết cơ sở Left Nullspace?</sub> |
 | 17 | [Basis for row space — pivot rows of R as the best basis](#node-mwlhyhi)<br><sub>Cơ sở không gian hàng — các hàng pivot của R là cơ sở tối ưu</sub> |  |
 | 18 | [Basis for row space — proof (2/2): invertibility guarantees identical span](#node-gx5dqz0)<br><sub>Cơ sở không gian hàng — chứng minh (2/2): tính khả nghịch đảm bảo cùng span</sub> |  |
 | | **Left nullspace and Gauss-Jordan elimination** · Không gian hạt nhân trái và phép khử Gauss-Jordan | |
