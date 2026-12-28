@@ -15,10 +15,10 @@
 | | **Section 4.2.2 — Maximum likelihood setup** · Mục 4.2.2 — Thiết lập ước lượng hợp lý cực đại | |
 | 1 | [Section 4.2.2 — motivation: likelihood function and parameters](#node-18gm3s7)<br><sub>Mục 4.2.2 — động lực: hàm hợp lý và các tham số</sub> |  |
 | | **MLE for class means μ1, μ2** · MLE cho vector trung bình các lớp μ1, μ2 | |
-| 2 | [Class means — derivation: maximizing likelihood for μ1](#node-71dks0j)<br><sub>Vector trung bình — biến đổi: tối đa hóa hàm hợp lý theo μ1</sub> | [▶ Video 1](https://www.youtube.com/watch?v=ZI3dek5QaCc)<br><sub>MLE for Class Mean Vectors — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 2 | [Class means — derivation: maximizing likelihood for μ1](#node-71dks0j)<br><sub>Vector trung bình — biến đổi: tối đa hóa hàm hợp lý theo μ1</sub> | [▶ Video 1](https://www.youtube.com/watch?v=ZI3dek5QaCc)<br><sub>Tự học Bishop PRML (4.2.2, P1): Tại sao nghiệm MLE của 𝜍1 lại chính là trung bình mẫu?</sub> |
 | | **MLE for shared covariance matrix Σ** · MLE cho ma trận hiệp phương sai chung Σ | |
-| 3 | [Covariance Σ — derivation (1/2): log likelihood terms for Σ](#node-ruxkjon)<br><sub>Hiệp phương sai Σ — biến đổi (1/2): các số hạng hợp lý chứa Σ</sub> | [▶ Video 2](https://www.youtube.com/watch?v=STiYw1o_W1E) · [▶ Video 3](https://www.youtube.com/watch?v=2Dy41xan6xg)<br><sub>MLE for Shared Covariance Matrix — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Vì sao ma trận hiệp phương sai chung Σ bằng S?</sub> |
-| 4 | [Covariance Σ — meaning (2/2): weighted sum of sample covariances](#node-3kjbcbk)<br><sub>Hiệp phương sai Σ — ý nghĩa (2/2): trung bình trọng số hiệp phương sai mẫu</sub> | [▶ Video 4](https://www.youtube.com/watch?v=E55dfUAdwjE)<br><sub>Vì sao giáo sư Bishop gọi S1, S2 là covariance matrix — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 3 | [Covariance Σ — derivation (1/2): log likelihood terms for Σ](#node-ruxkjon)<br><sub>Hiệp phương sai Σ — biến đổi (1/2): các số hạng hợp lý chứa Σ</sub> | [▶ Video 2](https://www.youtube.com/watch?v=STiYw1o_W1E) · [▶ Video 3](https://www.youtube.com/watch?v=2Dy41xan6xg)<br><sub>Tự học Bishop PRML (4.2.2, P2): Tại sao ma trận hiệp phương sai MLE chung lại bằng S?</sub><br><sub>Vì sao ma trận hiệp phương sai chung Σ bằng S?</sub> |
+| 4 | [Covariance Σ — meaning (2/2): weighted sum of sample covariances](#node-3kjbcbk)<br><sub>Hiệp phương sai Σ — ý nghĩa (2/2): trung bình trọng số hiệp phương sai mẫu</sub> | [▶ Video 4](https://www.youtube.com/watch?v=E55dfUAdwjE)<br><sub>Tự học Bishop PRML (4.2.2, P4): Vì sao Bishop gọi S1, S2 là covariance matrix?</sub> |
 
 ---
 
@@ -986,7 +986,7 @@
 >
 > Và ML estimator không có tính robust.
 
-📹 Video 1: [MLE for Shared Covariance Matrix — Pattern Recognition Machine Learning_C.Bishop](https://www.youtube.com/watch?v=STiYw1o_W1E)
+📹 Video 1: [Tự học Bishop PRML (4.2.2, P2): Tại sao ma trận hiệp phương sai MLE chung lại bằng S?](https://www.youtube.com/watch?v=STiYw1o_W1E)
 
 📹 Video 2: [Vì sao ma trận hiệp phương sai chung Σ bằng S?](https://www.youtube.com/watch?v=2Dy41xan6xg)
 
