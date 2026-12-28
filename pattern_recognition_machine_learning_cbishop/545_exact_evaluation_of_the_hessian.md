@@ -428,7 +428,7 @@
 
 📹 Video 1: [Tự học Bishop PRML (5.4.5, P1): Làm sao tính chính xác ma trận Hessian theo các trọng số?](https://youtu.be/-wqvroqdiWs)
 
-📹 Video 2: [Làm sao tính Hessian cho trọng số ở hai tầng khác nhau? (phần 2)](https://www.youtube.com/watch?v=psQkLoQpYdI)
+📹 Video 2: [Tự học Bishop PRML (5.4.5, P2): Làm sao tính Hessian cho trọng số ở hai tầng khác nhau?](https://www.youtube.com/watch?v=psQkLoQpYdI)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
