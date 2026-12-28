@@ -36,7 +36,7 @@
 | | **Example 4.5.9 — Nonlinear relationship with zero correlation** · Ví dụ 4.5.9 — Quan hệ phi tuyến có tương quan bằng không | |
 | 14 | [Example 4.5.9 — strongly dependent variables with zero correlation](#node-xug8deu)<br><sub>Ví dụ 4.5.9 — các biến phụ thuộc mạnh nhưng có tương quan bằng không</sub> |  |
 | | **Exercise 4.46 — Construction of bivariate normal** · Bài tập 4.46 — Xây dựng phân phối chuẩn hai biến | |
-| 15 | [Exercise 4.46 — means, variances, and covariance of linear transformations](#node-ljt1bsi)<br><sub>Bài tập 4.46 — kỳ vọng, phương sai và hiệp phương sai của tổ hợp</sub> | [▶ Video 1](https://www.youtube.com/watch?v=6upP75ujeSM)<br><sub>Phân phối chuẩn hai biến — Statistical Inference - Casella</sub> |
+| 15 | [Exercise 4.46 — means, variances, and covariance of linear transformations](#node-ljt1bsi)<br><sub>Bài tập 4.46 — kỳ vọng, phương sai và hiệp phương sai của tổ hợp</sub> | [▶ Video 1](https://www.youtube.com/watch?v=6upP75ujeSM)<br><sub>Tự học Casella (4.5): Tại sao Var(X) bằng ax² + bx² từ hai biến Normal độc lập?</sub> |
 | | **Definition 4.5.10 — Bivariate normal distribution** · Định nghĩa 4.5.10 — Phân phối chuẩn hai biến | |
 | 16 | [Definition 4.5.10 — joint pdf and key properties](#node-e9v9gbu)<br><sub>Định nghĩa 4.5.10 — hàm mật độ liên hợp và các tính chất chính</sub> |  |
 | 17 | [Definition 4.5.10 — standardising transformation for correlation proof (1/2)](#node-s2u2sl9)<br><sub>Định nghĩa 4.5.10 — biến đổi chuẩn hóa để chứng minh hệ số tương quan (1/2)</sub> |  |
