@@ -12,8 +12,8 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Linear Classifiers Logistic Regression and GDA](#node-0pvbfce) | [▶ Video 1](https://youtu.be/G3GpchlN0EI)<br><sub>Làm sao chứng minh hàm loss của Logistic Regression là hàm lồi?</sub> |
-| 2 | [Logistic Regression via Newton's Method](#node-q2j3572) | [▶ Video 2](https://www.youtube.com/watch?v=TxZgQQbUmhA)<br><sub>Newton's method cho logistic regression: từ công thức đến code NumPy (CS229)</sub> |
+| 1 | [Linear Classifiers Logistic Regression and GDA](#node-0pvbfce) | [▶ Video 1](https://youtu.be/G3GpchlN0EI)<br><sub>Tự học CS229 (PS1, P1): Làm sao chứng minh hàm loss của Logistic Regression là hàm lồi?</sub> |
+| 2 | [Logistic Regression via Newton's Method](#node-q2j3572) | [▶ Video 2](https://www.youtube.com/watch?v=TxZgQQbUmhA)<br><sub>Tự học CS229 (PS1, P2): Newton's method cho logistic regression: từ công thức đến code NumPy</sub> |
 
 ---
 
