@@ -13,14 +13,14 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Newton-Raphson for linear regression** · Phương pháp Newton-Raphson cho hồi quy tuyến tính | |
-| 1 | [Newton-Raphson for linear regression — motivation: quadratic log-likelihood](#node-q3zyd3g)<br><sub>Newton-Raphson cho hồi quy tuyến tính — động lực: hàm log-likelihood bậc hai</sub> | [▶ Video 1](https://www.youtube.com/watch?v=yOm1k_DQ3K0)<br><sub>Iterative Reweighted Least Squares — Pattern Recognition Machine Learning_C.Bishop</sub> |
-| 2 | [Newton-Raphson for linear regression — derivation: gradient, Hessian, and exact solution](#node-m7p2qhb)<br><sub>Newton-Raphson cho hồi quy tuyến tính — biến đổi: gradient, Hessian và nghiệm chính xác</sub> | [▶ Video 2](https://www.youtube.com/watch?v=kI2yukn25aQ) · [▶ Video 3](https://www.youtube.com/watch?v=KQozp2d2dy8)<br><sub>Newton-Raphson for Linear Regression — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?</sub> |
+| 1 | [Newton-Raphson for linear regression — motivation: quadratic log-likelihood](#node-q3zyd3g)<br><sub>Newton-Raphson cho hồi quy tuyến tính — động lực: hàm log-likelihood bậc hai</sub> | [▶ Video 1](https://www.youtube.com/watch?v=yOm1k_DQ3K0)<br><sub>Tự học Bishop PRML (4.3.3, P1): Tại sao bước lặp Newton dùng xấp xỉ bậc hai cục bộ?</sub> |
+| 2 | [Newton-Raphson for linear regression — derivation: gradient, Hessian, and exact solution](#node-m7p2qhb)<br><sub>Newton-Raphson cho hồi quy tuyến tính — biến đổi: gradient, Hessian và nghiệm chính xác</sub> | [▶ Video 2](https://www.youtube.com/watch?v=kI2yukn25aQ) · [▶ Video 3](https://www.youtube.com/watch?v=KQozp2d2dy8)<br><sub>Tự học Bishop PRML (4.3.3, P2): Cách tự derive gradient và Hessian của hàm quadratic</sub><br><sub>Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?</sub> |
 | | **IRLS for logistic regression** · Phương pháp IRLS cho hồi quy logistic | |
 | 3 | [IRLS for logistic regression — derivation (1/2): gradient and Hessian](#node-7nipjyu)<br><sub>IRLS cho hồi quy logistic — biến đổi (1/2): gradient và ma trận Hessian</sub> | [▶ Video 4](https://www.youtube.com/watch?v=FZ8WIyEcWwk)<br><sub>Hessian for Logistic Regression — Pattern Recognition Machine Learning_C.Bishop</sub> |
-| 4 | [IRLS for logistic regression — derivation (2/2): update formula and weighted least squares](#node-4xxpqnw)<br><sub>IRLS cho hồi quy logistic — biến đổi (2/2): công thức cập nhật và bình phương tối thiểu có trọng số</sub> | [▶ Video 5](https://www.youtube.com/watch?v=OefUwDAl93Q)<br><sub>Newton-Raphson for Logistic Regression — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 4 | [IRLS for logistic regression — derivation (2/2): update formula and weighted least squares](#node-4xxpqnw)<br><sub>IRLS cho hồi quy logistic — biến đổi (2/2): công thức cập nhật và bình phương tối thiểu có trọng số</sub> | [▶ Video 5](https://www.youtube.com/watch?v=OefUwDAl93Q)<br><sub>Tự học Bishop PRML: Tại sao Newton-Raphson trong Logistic Regression lại ra Weighted Least Squares?</sub> |
 | | **Interpretation of IRLS** · Bản chất và ý nghĩa của IRLS | |
-| 5 | [Interpretation of IRLS — meaning: connection to weighted least squares with unequal variances](#node-2ut4slh)<br><sub>Ý nghĩa của IRLS — ý nghĩa: mối liên hệ với bình phương tối thiểu có phương sai khác nhau</sub> | [▶ Video 6](https://www.youtube.com/watch?v=uW9swHIgaPw)<br><sub>Iterative Reweighted Least Squares — Pattern Recognition Machine Learning_C.Bishop</sub> |
-| 6 | [Interpretation of IRLS — meaning: effective target variable and local linear approximation](#node-1255gjk)<br><sub>Ý nghĩa của IRLS — ý nghĩa: biến mục tiêu hiệu dụng và xấp xỉ tuyến tính cục bộ</sub> | [▶ Video 7](https://www.youtube.com/watch?v=qAxY0gbf8rM)<br><sub>Iterative Reweighted Least Squares (IRLS) — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 5 | [Interpretation of IRLS — meaning: connection to weighted least squares with unequal variances](#node-2ut4slh)<br><sub>Ý nghĩa của IRLS — ý nghĩa: mối liên hệ với bình phương tối thiểu có phương sai khác nhau</sub> | [▶ Video 6](https://www.youtube.com/watch?v=uW9swHIgaPw)<br><sub>Tự học Bishop PRML (4.3.3, P6): Vì sao nghiệm IRLS lại có dạng Weighted Least Squares?</sub> |
+| 6 | [Interpretation of IRLS — meaning: effective target variable and local linear approximation](#node-1255gjk)<br><sub>Ý nghĩa của IRLS — ý nghĩa: biến mục tiêu hiệu dụng và xấp xỉ tuyến tính cục bộ</sub> | [▶ Video 7](https://www.youtube.com/watch?v=qAxY0gbf8rM)<br><sub>Tự học Bishop PRML: Vì sao xấp xỉ tuyến tính Sigmoid biến Logistic Regression thành Least Squares?</sub> |
 
 ---
 
@@ -425,7 +425,7 @@
 >
 > À như vậy, với bài toán least square, thuật toán Newton Raphson sẽ chạy đúng một vòng duy nhất, để giải ra nghiệm luôn. Và lí do là vì: Với bài toán này, hàm objective nó bản chất đã là hàm bậc 2 của 𝐰, nên dù đúng ở 𝐰(0) (initial value của 𝐰 là bao nhiêu), và theo bản chất của thuật toán Newton method là ta sẽ thay bài toán tối ưu hàm mục tiêu gốc bởi bài toán tối ưu hàm xấp xỉ bậc hai tại điểm đang đứng, thì vì hàm gốc đã là hàm bậc hai rồi, nên dĩ nhiên hàm xấp xỉ bậc hai **cũng chính xác là nó**, thành ra Newton step sẽ chính là bước nhảy đưa ta về ngay cái cái đáy của hàm objective.
 
-📹 Video 1: [Newton-Raphson for Linear Regression — Pattern Recognition Machine Learning_C.Bishop](https://www.youtube.com/watch?v=kI2yukn25aQ)
+📹 Video 1: [Tự học Bishop PRML (4.3.3, P2): Cách tự derive gradient và Hessian của hàm quadratic](https://www.youtube.com/watch?v=kI2yukn25aQ)
 
 📹 Video 2: [Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?](https://www.youtube.com/watch?v=KQozp2d2dy8)
 
