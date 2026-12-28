@@ -322,7 +322,7 @@
 >
 > b(y) = 1, T(y) = y, η = log \[p/(1-p)\], a(η) = log(1 + exp(η))
 
-📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=Ix1nGyr6gm4)
+📹 [Xem video trên YouTube](https://youtu.be/Ix1nGyr6gm4)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -340,4 +340,6 @@
 **🔗 See also:** [Normal family — derivation into exponential family form *(Statistical Inference - Casella)*](../statistical_inference_casella/34_exponential_families.md#node-7eyobyz)
 
 <br>
+
+<a id="node-sx55yiu"></a>
 
