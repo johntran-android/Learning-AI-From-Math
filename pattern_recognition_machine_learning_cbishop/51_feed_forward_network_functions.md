@@ -13,19 +13,19 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Introduction to feed-forward networks** · Mở đầu về mạng truyền thẳng | |
-| 1 | [Introduction — motivation from linear models](#node-ks8plop)<br><sub>Mở đầu — động lực từ các mô hình tuyến tính</sub> | [▶ Video 1](https://www.youtube.com/watch?v=t2-pF0WzwD0)<br><sub>Feed-forward Network Functions — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 1 | [Introduction — motivation from linear models](#node-ks8plop)<br><sub>Mở đầu — động lực từ các mô hình tuyến tính</sub> | [▶ Video 1](https://www.youtube.com/watch?v=t2-pF0WzwD0)<br><sub>Tự học Bishop PRML (5.1, P1): Vì Sao Hidden Unit Trong Neural Network Chính Là Basis Function?</sub> |
 | | **Two-layer network formulation** · Dạng hàm của mạng hai lớp | |
 | 2 | [Two-layer network — network diagram representation](#node-fum466c)<br><sub>Mạng hai lớp — biểu diễn sơ đồ mạng</sub> |  |
 | 3 | [Two-layer network — mathematical formulation](#node-ulxmich)<br><sub>Mạng hai lớp — công thức toán học</sub> |  |
 | | **Networks of linear hidden units** · Mạng với đơn vị ẩn tuyến tính | |
-| 4 | [Linear hidden units — collapse to linear models](#node-uzyru4g)<br><sub>Đơn vị ẩn tuyến tính — suy biến thành mô hình tuyến tính</sub> | [▶ Video 2](https://www.youtube.com/watch?v=ue09Y3gKJVI)<br><sub>Vì sao mạng nơ-ron nhiều tầng tuyến tính chỉ là linear model?</sub> |
+| 4 | [Linear hidden units — collapse to linear models](#node-uzyru4g)<br><sub>Đơn vị ẩn tuyến tính — suy biến thành mô hình tuyến tính</sub> | [▶ Video 2](https://www.youtube.com/watch?v=ue09Y3gKJVI)<br><sub>Tự học Bishop PRML (5.1, P2): Vì sao mạng nơ-ron nhiều tầng tuyến tính chỉ là linear model?</sub> |
 | | **General feed-forward architectures** · Kiến trúc mạng truyền thẳng tổng quát | |
 | 5 | [Network architectures — skip-layer connections](#node-wo5a8sb)<br><sub>Kiến trúc mạng — kết nối bỏ qua tầng</sub> |  |
 | 6 | [Network architectures — directed acyclic graph property](#node-j2qvqft)<br><sub>Kiến trúc mạng — tính chất đồ thị có hướng không chu trình</sub> |  |
 | | **Universal approximation theorem** · Định lý xấp xỉ phổ quát | |
 | 7 | [Universal approximation — function approximation capability](#node-flxqmj6)<br><sub>Xấp xỉ phổ quát — khả năng xấp xỉ hàm</sub> |  |
 | | **Section 5.1.1 — Weight-space symmetries** · Mục 5.1.1 — Tính đối xứng không gian trọng số | |
-| 8 | [Section 5.1.1 — equivalent weight configurations](#node-vz6c0nx)<br><sub>Mục 5.1.1 — các cấu hình trọng số tương đương</sub> | [▶ Video 3](https://www.youtube.com/watch?v=OjExYWYwgbQ)<br><sub>5.1.1 Weight-Space Symmetries — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 8 | [Section 5.1.1 — equivalent weight configurations](#node-vz6c0nx)<br><sub>Mục 5.1.1 — các cấu hình trọng số tương đương</sub> | [▶ Video 3](https://www.youtube.com/watch?v=OjExYWYwgbQ)<br><sub>Tự học Bishop PRML (5.1, P3): Vì sao M! × 2^M bộ trọng số lại cho cùng một mapping?</sub> |
 
 ---
 
