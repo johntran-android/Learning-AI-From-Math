@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1798473342202,
+  "publishedAt": 1798474654497,
   "sections": [
     {
       "title": "📋 Overview",
@@ -468,7 +468,7 @@
     },
     {
       "id": "iy-3owjYDYI",
-      "title": "Tại sao hàm likelihood là hàm của theta chứ không phải x?",
+      "title": "Tự học Casella (7.2): Tại sao hàm likelihood là hàm của theta chứ không phải x?",
       "uploadedAt": 1794088336169,
       "at": [
         "7.2 METHOD OF FINDING ESTIMATORS"
@@ -476,7 +476,7 @@
     },
     {
       "id": "PWkRReS5oM8",
-      "title": "Làm sao dùng LOTUS tính hàm MGF của phân phối chuẩn?",
+      "title": "Tự học Casella (4.2): Làm sao dùng LOTUS tính hàm MGF của phân phối chuẩn?",
       "uploadedAt": 1793987046914,
       "at": [
         "4.2 CONDITIONAL DISTRIBUTIONS & INDEPENDENT"
@@ -484,7 +484,7 @@
     },
     {
       "id": "VUCJsx5AnYs",
-      "title": "Khi nào Cov(Ui, Vr) = 0 tương đương tính độc lập?",
+      "title": "Tự học Casella (5.3, P5): Khi nào Cov(Ui, Vr) = 0 tương đương tính độc lập?",
       "uploadedAt": 1793727767485,
       "at": [
         "5.3 SAMPLING FROM THE NORMAL DISTRIBUTION"
@@ -492,7 +492,7 @@
     },
     {
       "id": "Aq3dsND50OA",
-      "title": "Tại sao tổ hợp tuyến tính biến Normal độc lập là Normal?",
+      "title": "Tự học Casella (4.6): Tại sao tổ hợp tuyến tính biến Normal độc lập là Normal?",
       "uploadedAt": 1793381492457,
       "at": [
         "4.6 MULTI-VARIATE DISTRIBUTION"
@@ -500,7 +500,7 @@
     },
     {
       "id": "dQ-blTqxLaM",
-      "title": "Cách tìm ước lượng MLE cho α và β từ log-likelihood?",
+      "title": "Tự học Casella (11.3, P5): Cách tìm ước lượng MLE cho α và β từ log-likelihood?",
       "uploadedAt": 1793209949125,
       "at": [
         "11.3 SIMPLE LINEAR REGRESSION"
@@ -508,7 +508,7 @@
     },
     {
       "id": "gpURGn0c_74",
-      "title": "Chứng minh bất đẳng thức Cauchy-Schwarz không cần học thuộc lòng.",
+      "title": "Tự học Casella (11.3, P4): Chứng minh bất đẳng thức Cauchy-Schwarz không cần học thuộc lòng.",
       "uploadedAt": 1792779273260,
       "at": [
         "11.3 SIMPLE LINEAR REGRESSION"
@@ -524,7 +524,7 @@
     },
     {
       "id": "V-6BNavEGgU",
-      "title": "Tại sao cực tiểu hóa RSS không cần giả định phân phối?",
+      "title": "Tự học Casella (11.3, P2): Tại sao cực tiểu hóa RSS không cần giả định phân phối?",
       "uploadedAt": 1792605338901,
       "at": [
         "11.3 SIMPLE LINEAR REGRESSION"
@@ -532,7 +532,7 @@
     },
     {
       "id": "6upP75ujeSM",
-      "title": "Tại sao Var(X) bằng ax² + bx² từ hai biến Normal độc lập?",
+      "title": "Tự học Casella (4.5): Tại sao Var(X) bằng ax² + bx² từ hai biến Normal độc lập?",
       "uploadedAt": 1792431519702,
       "at": [
         "4.5 COVARIANCE & CORRELATION"
@@ -548,7 +548,7 @@
     },
     {
       "id": "DwlKo2-RcYc",
-      "title": "Làm sao biến acceptance region A(θ0) thành confidence set C(X)?",
+      "title": "Tự học Casella (9.2, P3): Làm sao biến acceptance region A(θ0) thành confidence set C(X)?",
       "uploadedAt": 1792185692481,
       "at": [
         "9.2 METHODS OF FINDING INTERVAL ESTIMATORS"
@@ -556,7 +556,7 @@
     },
     {
       "id": "7zjlggrD-iQ",
-      "title": "Làm sao dẫn xuất quy tắc t-test từ Likelihood Ratio Test?",
+      "title": "Tự học Casella (11.1–2, P4): Làm sao dẫn xuất quy tắc t-test từ Likelihood Ratio Test?",
       "uploadedAt": 1792095967503,
       "at": [
         "Section 11.1 — overview of simple linear regression",
@@ -576,7 +576,7 @@
     },
     {
       "id": "MRIIRaMOWAs",
-      "title": "Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?",
+      "title": "Tự học Casella (5.3, P7): Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?",
       "uploadedAt": 1791826248000,
       "at": [
         "5.3 SAMPLING FROM THE NORMAL DISTRIBUTION"
@@ -584,7 +584,7 @@
     },
     {
       "id": "rrOrZFTeyVE",
-      "title": "Làm sao tìm hàm mật độ Student's t từ tỷ số U/√(V/p)?",
+      "title": "Tự học Casella (5.3, P6): Làm sao tìm hàm mật độ Student's t từ tỷ số U/√(V/p)?",
       "uploadedAt": 1791825199094,
       "at": [
         "5.3 SAMPLING FROM THE NORMAL DISTRIBUTION"
@@ -592,7 +592,7 @@
     },
     {
       "id": "ZqHWCkV8iG0",
-      "title": "Chứng minh X,Y ~ normal độc lập thì X+Y cũng là normal",
+      "title": "Tự học Casella (5.3, P4): Chứng minh X,Y ~ normal độc lập thì X+Y cũng là normal",
       "uploadedAt": 1791740286594,
       "at": [
         "5.3 SAMPLING FROM THE NORMAL DISTRIBUTION"
@@ -600,7 +600,7 @@
     },
     {
       "id": "4QKRIw9ZxL8",
-      "title": "Ôn nhanh location scale family.",
+      "title": "Tự học Casella (5.3, P3): Ôn nhanh location scale family.",
       "uploadedAt": 1791740269729,
       "at": [
         "5.3 SAMPLING FROM THE NORMAL DISTRIBUTION"
@@ -608,7 +608,7 @@
     },
     {
       "id": "V4s75gq78PI",
-      "title": "Tại sao (n-1)S²/σ² lại có phân phối Chi-Square χ²_{n-1}?",
+      "title": "Tự học Casella (5.3, P2): Tại sao (n-1)S²/σ² lại có phân phối Chi-Square χ²_{n-1}?",
       "uploadedAt": 1791740253782,
       "at": [
         "5.3 SAMPLING FROM THE NORMAL DISTRIBUTION"
