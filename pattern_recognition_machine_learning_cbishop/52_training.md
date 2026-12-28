@@ -22,8 +22,8 @@
 | 5 | [Binary classification — logistic sigmoid activation and cross-entropy](#node-esrera4)<br><sub>Phân loại nhị phân — hàm kích hoạt sigmoid và entropy chéo</sub> | [▶ Video 3](https://www.youtube.com/watch?v=KaRfsb0rGJA)<br><sub>Tự học Bishop PRML (5.2, P3): Tại sao Binary Cross Entropy thực chất là Negative Log-Likelihood?</sub> |
 | 6 | [Binary classification — exercise 5.4: error function with mislabelling probability](#node-dqy3yyv)<br><sub>Phân loại nhị phân — bài tập 5.4: hàm lỗi với xác suất gán nhãn sai</sub> | [▶ Video 4](https://www.youtube.com/watch?v=qBtQHf2RkQ4)<br><sub>Tự học Bishop PRML (5.2, P4): Hàm Lỗi E(w) Ra Sao Khi Xác Suất Nhãn Sai Là ε?</sub> |
 | | **Multiple independent binary classification** · Phân loại nhiều nhãn nhị phân độc lập | |
-| 7 | [Multiple binary targets — independent Bernoulli outputs and error function](#node-jcm94hf)<br><sub>Nhiều đích nhị phân — đầu ra Bernoulli độc lập và hàm lỗi</sub> | [▶ Video 5](https://www.youtube.com/watch?v=SCVs2NRRo7s)<br><sub>Multiple Binary Classification Error Function — Pattern Recognition Machine Learning_C.Bishop</sub> |
-| 8 | [Multiple binary targets — derivative with respect to output unit activations](#node-avgsj97)<br><sub>Nhiều đích nhị phân — đạo hàm theo kích hoạt của đơn vị đầu ra</sub> | [▶ Video 6](https://www.youtube.com/watch?v=kbQmbgK_CTY) · [▶ Video 7](https://www.youtube.com/watch?v=_ny2GNFdhfo)<br><sub>Tại sao đạo hàm ∂E/∂a_k lại bằng y_k - t_k?</sub><br><sub>So sánh logistic regression và neural network</sub> |
+| 7 | [Multiple binary targets — independent Bernoulli outputs and error function](#node-jcm94hf)<br><sub>Nhiều đích nhị phân — đầu ra Bernoulli độc lập và hàm lỗi</sub> | [▶ Video 5](https://www.youtube.com/watch?v=SCVs2NRRo7s)<br><sub>Tự học Bishop PRML (5.2, P5): Cách suy ra hàm Cross-Entropy Multi-Label từ phân phối Bernoulli?</sub> |
+| 8 | [Multiple binary targets — derivative with respect to output unit activations](#node-avgsj97)<br><sub>Nhiều đích nhị phân — đạo hàm theo kích hoạt của đơn vị đầu ra</sub> | [▶ Video 6](https://www.youtube.com/watch?v=kbQmbgK_CTY) · [▶ Video 7](https://www.youtube.com/watch?v=_ny2GNFdhfo)<br><sub>Tự học Bishop PRML (5.2, P6): Tại sao đạo hàm ∂E/∂a_k lại bằng y_k - t_k?</sub><br><sub>Tự học Bishop PRML (5.2, P7): So sánh logistic regression và neural network</sub> |
 | | **Multiclass classification and softmax** · Phân loại đa lớp và hàm softmax | |
 | 9 | [Multiclass classification — 1-of-K coding and softmax cross-entropy](#node-m0zazid)<br><sub>Phân loại đa lớp — mã hóa 1-trong-K và entropy chéo softmax</sub> | [▶ Video 8](https://www.youtube.com/watch?v=56_O8qpinzE)<br><sub>Tự học Bishop PRML (5.2, P8): Tại sao hàm lỗi Multi-class có dạng -Σ tk ln yk?</sub> |
 | 10 | [Multiclass classification — exercise 5.7: derivative of softmax cross-entropy](#node-5kuxlzr)<br><sub>Phân loại đa lớp — bài tập 5.7: đạo hàm của entropy chéo softmax</sub> | [▶ Video 9](https://www.youtube.com/watch?v=x2nqrx_1N-g)<br><sub>Tự học Bishop PRML (5.2, P9): Tại sao đạo hàm Softmax Cross-Entropy theo ak bằng yk - tk?</sub> |
@@ -1574,9 +1574,9 @@
 >
 > = yk - tk
 
-📹 Video 1: [Tại sao đạo hàm ∂E/∂a_k lại bằng y_k - t_k?](https://www.youtube.com/watch?v=kbQmbgK_CTY)
+📹 Video 1: [Tự học Bishop PRML (5.2, P6): Tại sao đạo hàm ∂E/∂a_k lại bằng y_k - t_k?](https://www.youtube.com/watch?v=kbQmbgK_CTY)
 
-📹 Video 2: [So sánh logistic regression và neural network](https://www.youtube.com/watch?v=_ny2GNFdhfo)
+📹 Video 2: [Tự học Bishop PRML (5.2, P7): So sánh logistic regression và neural network](https://www.youtube.com/watch?v=_ny2GNFdhfo)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
