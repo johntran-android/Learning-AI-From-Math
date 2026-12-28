@@ -1,6 +1,6 @@
 {
   "title": "MIT 18.06",
-  "publishedAt": 1797026541309,
+  "publishedAt": 1798424745598,
   "sections": [
     {
       "title": "18.03 Lec 25",
@@ -224,7 +224,7 @@
   "videos": [
     {
       "id": "c83yY6-ViMo",
-      "title": "Vì sao hình chiếu và giải tích cho cùng nghiệm least squares?",
+      "title": "Tự học MIT 18.06 (Bài 16, P2): Vì sao hình chiếu và giải tích cho cùng nghiệm least squares?",
       "uploadedAt": 1797019731220,
       "at": [
         "LECTURE 16: PROJECTION MATRICES AND LEAST SQUARES"
@@ -360,7 +360,7 @@
     },
     {
       "id": "GCwrn_86Gos",
-      "title": "Tại sao tập chứa vector không luôn phụ thuộc tuyến tính?",
+      "title": "Tự học MIT 18.06 (Bài 9, P3): Tại sao tập chứa vector không luôn phụ thuộc tuyến tính?",
       "uploadedAt": 1791950686500,
       "at": [
         "LECTURE 9: INDEPENDECE, BASIS, AND DIMENSION"
