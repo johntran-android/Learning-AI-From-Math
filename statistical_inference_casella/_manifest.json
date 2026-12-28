@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1797882101229,
+  "publishedAt": 1798473342202,
   "sections": [
     {
       "title": "📋 Overview",
@@ -338,7 +338,7 @@
   "videos": [
     {
       "id": "rHKq8KZxzcw",
-      "title": "Vì sao phương sai tiệm cận đạt chặn dưới Cramér-Rao?",
+      "title": "Tự học Casella (10.1, P5): Vì sao phương sai tiệm cận đạt chặn dưới Cramér-Rao?",
       "uploadedAt": 1797879304150,
       "at": [
         "10.1 POINT ESTIMATION"
@@ -346,7 +346,7 @@
     },
     {
       "id": "mmxIShXvbTU",
-      "title": "Vì sao chặn dưới Cramér-Rao có hệ số n khi mẫu i.i.d.?",
+      "title": "Tự học Casella (7.3, P2): Vì sao chặn dưới Cramér-Rao có hệ số n khi mẫu i.i.d.?",
       "uploadedAt": 1797544779589,
       "at": [
         "Section 7.3 — motivation: evaluating estimators and decision theory",
@@ -355,7 +355,7 @@
     },
     {
       "id": "-SLkW13UqYQ",
-      "title": "Làm sao chứng minh bất đẳng thức Cramér-Rao bằng Cauchy-Schwarz?",
+      "title": "Tự học Casella (7.3, P1): Làm sao chứng minh bất đẳng thức Cramér-Rao bằng Cauchy-Schwarz?",
       "uploadedAt": 1797276832115,
       "at": [
         "Section 7.3 — motivation: evaluating estimators and decision theory",
@@ -388,7 +388,7 @@
     },
     {
       "id": "OV40HUr1rCE",
-      "title": "Làm sao chứng minh luật Adam E[X] = E[E[X|Y]]? (phần 1)",
+      "title": "Tự học Casella (4.4, P1): Làm sao chứng minh luật Adam E[X] = E[E[X|Y]]?",
       "uploadedAt": 1796665396105,
       "at": [
         "4.4 HIERARCHICAL MODEL & MIXTURE DISTRIBUTION"
@@ -404,7 +404,7 @@
     },
     {
       "id": "0VsNJwvCuyc",
-      "title": "Vì sao trung bình mẫu là ước lượng nhất quán của theta?",
+      "title": "Tự học Casella (10.1, P1): Vì sao trung bình mẫu là ước lượng nhất quán của theta?",
       "uploadedAt": 1796403429355,
       "at": [
         "10.1 POINT ESTIMATION"
@@ -412,7 +412,7 @@
     },
     {
       "id": "ep2pXPzn1IQ",
-      "title": "Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?",
+      "title": "Tự học Casella (12.3, P5): Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?",
       "uploadedAt": 1796059360430,
       "at": [
         "12.3 LOGISTIC REGRESSION"
@@ -436,7 +436,7 @@
     },
     {
       "id": "5y9ZCdAOOfo",
-      "title": "Tham số alpha và beta trong logistic regression có ý nghĩa gì?",
+      "title": "Tự học Casella (12.3, P2): Tham số alpha và beta trong logistic regression có ý nghĩa gì?",
       "uploadedAt": 1795466816174,
       "at": [
         "12.3 LOGISTIC REGRESSION"
@@ -452,7 +452,7 @@
     },
     {
       "id": "Gyi8uj3s0e4",
-      "title": "Làm sao xây dựng khoảng tin cậy cho alpha + beta x0?",
+      "title": "Tự học Casella (11.3, P7): Làm sao xây dựng khoảng tin cậy cho alpha + beta x0?",
       "uploadedAt": 1794955530832,
       "at": [
         "11.3 SIMPLE LINEAR REGRESSION"
@@ -516,7 +516,7 @@
     },
     {
       "id": "0QxT5Qi1RfE",
-      "title": "Ôn lại tí xíu về Best Unbiased Estimator, có Variance nhỏ nhất",
+      "title": "Tự học Casella (11.3, P3): Ôn lại tí xíu về Best Unbiased Estimator, có Variance nhỏ nhất",
       "uploadedAt": 1792691097243,
       "at": [
         "11.3 SIMPLE LINEAR REGRESSION"
@@ -540,7 +540,7 @@
     },
     {
       "id": "26Q9kLHdbkc",
-      "title": "Tại sao E[Y|X] = α + βx² vẫn là Linear Regression?",
+      "title": "Tự học Casella (11.3, P1): Tại sao E[Y|X] = α + βx² vẫn là Linear Regression?",
       "uploadedAt": 1792425779315,
       "at": [
         "11.3 SIMPLE LINEAR REGRESSION"
@@ -566,7 +566,7 @@
     },
     {
       "id": "ecVQI3CJzPc",
-      "title": "Vì sao thống kê ANOVA với S²_p tuân theo phân phối t bậc N-k?",
+      "title": "Tự học Casella (11.1–2, P3): Vì sao thống kê ANOVA với S²_p tuân theo phân phối t bậc N-k?",
       "uploadedAt": 1792002750179,
       "at": [
         "Section 11.1 — overview of simple linear regression",
@@ -616,7 +616,7 @@
     },
     {
       "id": "KRX39ibcBlE",
-      "title": "Làm sao tìm PDF của Y = X² từ hàm CDF?",
+      "title": "Tự học Casella (2.1): Làm sao tìm PDF của Y = X² từ hàm CDF?",
       "uploadedAt": 1791561404634,
       "at": [
         "2.1 DISTRIBUTION"
@@ -652,7 +652,7 @@
     },
     {
       "id": "qi2c2LvaefU",
-      "title": "Vì sao dùng √λ tốt hơn S cho khoảng tin cậy Poisson?",
+      "title": "Tự học Casella (10.4, P4): Vì sao dùng √λ tốt hơn S cho khoảng tin cậy Poisson?",
       "uploadedAt": 1790183894478,
       "at": [
         "Section 10.4 intro — motivation for large-sample interval estimation",
@@ -678,7 +678,7 @@
     },
     {
       "id": "nC7WkJULeTs",
-      "title": "Thế nào là point estimation, confidence interval và hypothesis testing",
+      "title": "Tự học Casella (9.2, P1): Thế nào là point estimation, confidence interval và hypothesis testing",
       "uploadedAt": 1790004244242,
       "at": [
         "9.2 METHODS OF FINDING INTERVAL ESTIMATORS"
@@ -695,7 +695,7 @@
     },
     {
       "id": "beyWo5KCi6c",
-      "title": "Tại sao [h(θ̂) - h(θ)] / √Var^(h(θ̂)) hội tụ về N(0,1)?",
+      "title": "Tự học Casella (10.4, P1): Tại sao [h(θ̂) - h(θ)] / √Var^(h(θ̂)) hội tụ về N(0,1)?",
       "uploadedAt": 1789149772425,
       "at": [
         "Section 10.4 intro — motivation for large-sample interval estimation",
@@ -715,7 +715,7 @@
     },
     {
       "id": "RBcsZYaHM-Q",
-      "title": "Vì Sao Kỳ Vọng Của Score Statistic E_θ[S(θ)] Bằng 0?",
+      "title": "Tự học Casella (10.3, P2): Vì Sao Kỳ Vọng Của Score Statistic E_θ[S(θ)] Bằng 0?",
       "uploadedAt": 1788566520328,
       "at": [
         "Section 10.3.2 — construction of one-sided tests",
