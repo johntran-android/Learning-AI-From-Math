@@ -16,7 +16,7 @@
 | 1 | [QP formulation — definition and motivation](#node-2xunn6m)<br><sub>Dạng bài toán QP — định nghĩa và động lực</sub> |  |
 | | **Example 16.1 — Portfolio optimization** · Ví dụ 16.1 — Tối ưu hóa danh mục đầu tư | |
 | 2 | [Example 16.1 — setup and return rates modeling](#node-7glkjzs)<br><sub>Ví dụ 16.1 — thiết lập và mô hình tỉ suất sinh lời</sub> |  |
-| 3 | [Example 16.1 — portfolio return expectation and variance](#node-uy30xgt)<br><sub>Ví dụ 16.1 — kỳ vọng và phương sai của danh mục</sub> | [▶ Video 1](https://www.youtube.com/watch?v=t6pKTKzIX_o)<br><sub>Portfolio Investment Constraints — Numerical Optimization_J.Nocedal</sub> |
+| 3 | [Example 16.1 — portfolio return expectation and variance](#node-uy30xgt)<br><sub>Ví dụ 16.1 — kỳ vọng và phương sai của danh mục</sub> | [▶ Video 1](https://www.youtube.com/watch?v=t6pKTKzIX_o)<br><sub>Tự học Nocedal (16): Vì sao phương sai danh mục đầu tư là xᵀGx?</sub> |
 
 ---
 
