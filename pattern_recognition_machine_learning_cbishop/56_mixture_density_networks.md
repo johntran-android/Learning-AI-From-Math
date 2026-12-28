@@ -13,16 +13,16 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Inverse problems and multimodality** · Bài toán nghịch đảo và tính đa đỉnh | |
-| 1 | [Inverse problems — motivation: failure of Gaussian assumption in kinematics](#node-tcyi0xm)<br><sub>Bài toán nghịch đảo — động lực: hạn chế của giả định Gauss trong động học robot</sub> | [▶ Video 1](https://www.youtube.com/watch?v=aq29nFWtdRM)<br><sub>Mixture Density Network</sub> |
+| 1 | [Inverse problems — motivation: failure of Gaussian assumption in kinematics](#node-tcyi0xm)<br><sub>Bài toán nghịch đảo — động lực: hạn chế của giả định Gauss trong động học robot</sub> | [▶ Video 1](https://www.youtube.com/watch?v=aq29nFWtdRM)<br><sub>Tự học Bishop PRML (5.6, P1): Tại sao giả định Gaussian thất bại trong bài toán ngược?</sub> |
 | 2 | [Inverse problems — example: toy problem failure with sum-of-squares error](#node-10j4wrm)<br><sub>Bài toán nghịch đảo — ví dụ: bài toán đồ chơi thất bại khi dùng tổng bình phương sai số</sub> |  |
 | | **Mixture density networks** · Mạng mật độ hỗn hợp | |
 | 3 | [Mixture density networks — definition: conditional Gaussian mixture model](#node-nyelv0g)<br><sub>Mạng mật độ hỗn hợp — định nghĩa: mô hình hỗn hợp Gauss có điều kiện</sub> |  |
 | 4 | [Mixture density networks — parameterisation: network output activation functions](#node-pcjdr1s)<br><sub>Mạng mật độ hỗn hợp — tham số hóa: các hàm kích hoạt đầu ra của mạng</sub> |  |
-| 5 | [Mixture density networks — training: negative log-likelihood error function](#node-zbmbv9s)<br><sub>Mạng mật độ hỗn hợp — huấn luyện: hàm lỗi log-likelihood âm</sub> | [▶ Video 2](https://www.youtube.com/watch?v=XF-PenyJ0TA)<br><sub>Làm sao tính đạo hàm hàm lỗi trong MDN? (part 1)</sub> |
+| 5 | [Mixture density networks — training: negative log-likelihood error function](#node-zbmbv9s)<br><sub>Mạng mật độ hỗn hợp — huấn luyện: hàm lỗi log-likelihood âm</sub> | [▶ Video 2](https://www.youtube.com/watch?v=XF-PenyJ0TA)<br><sub>Tự học Bishop PRML (5.6, P2): Làm sao tính đạo hàm hàm lỗi trong MDN?</sub> |
 | | **Figure 5.21 — Mixture density network toy problem** · Hình 5.21 — Mạng mật độ hỗn hợp trên bài toán đồ chơi | |
-| 6 | [Figure 5.21 — example: learned parameters and conditional distribution](#node-v8o17zn)<br><sub>Hình 5.21 — ví dụ: các tham số học được và phân phối điều kiện</sub> | [▶ Video 3](https://www.youtube.com/watch?v=r-wInH289Eg)<br><sub>How Do MDN Mixing Coefficients and Means Fit Multimodal Data?</sub> |
+| 6 | [Figure 5.21 — example: learned parameters and conditional distribution](#node-v8o17zn)<br><sub>Hình 5.21 — ví dụ: các tham số học được và phân phối điều kiện</sub> | [▶ Video 3](https://www.youtube.com/watch?v=r-wInH289Eg)<br><sub>Tự học Bishop PRML (5.6, P3): How Do MDN Mixing Coefficients and Means Fit Multimodal Data?</sub> |
 | | **Equation (5.158) — Conditional statistics of MDN** · Công thức (5.158) — Thống kê có điều kiện của MDN | |
-| 7 | [Equation (5.158) — derivation: conditional mean of the mixture](#node-rxlmtq8)<br><sub>Công thức (5.158) — chứng minh: kỳ vọng có điều kiện của phân phối hỗn hợp</sub> | [▶ Video 4](https://www.youtube.com/watch?v=kpRtOrq1TBo)<br><sub>Làm sao tính phương sai có điều kiện s²(x) trong MDN?</sub> |
+| 7 | [Equation (5.158) — derivation: conditional mean of the mixture](#node-rxlmtq8)<br><sub>Công thức (5.158) — chứng minh: kỳ vọng có điều kiện của phân phối hỗn hợp</sub> | [▶ Video 4](https://www.youtube.com/watch?v=kpRtOrq1TBo)<br><sub>Tự học Bishop PRML (5.6, P4): Làm sao tính phương sai có điều kiện s²(x) trong MDN?</sub> |
 
 ---
 
