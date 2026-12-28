@@ -15,7 +15,7 @@
 | | **Perceptron model** · Mô hình perceptron | |
 | 1 | [Perceptron model — definition](#node-i051b0o)<br><sub>Mô hình perceptron — định nghĩa</sub> |  |
 | | **Perceptron criterion** · Tiêu chuẩn perceptron | |
-| 2 | [Perceptron criterion — motivation](#node-s2dmh5w)<br><sub>Tiêu chuẩn perceptron — động lực</sub> | [▶ Video 1](https://www.youtube.com/watch?v=PEL_sI4YGSg)<br><sub>The Perceptron Criterion — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 2 | [Perceptron criterion — motivation](#node-s2dmh5w)<br><sub>Tiêu chuẩn perceptron — động lực</sub> | [▶ Video 1](https://www.youtube.com/watch?v=PEL_sI4YGSg)<br><sub>Tự học Bishop PRML (4.1.7): Tại sao không tối ưu Perceptron bằng số ca phân loại sai?</sub> |
 | | **Perceptron learning algorithm** · Thuật toán học perceptron | |
 | 3 | [Learning algorithm — update rule derivation](#node-p0lwb30)<br><sub>Thuật toán học — suy dẫn quy tắc cập nhật</sub> |  |
 | 4 | [Learning algorithm — stochastic gradient descent](#node-m8ujr8i)<br><sub>Thuật toán học — hạ gradient ngẫu nhiên</sub> |  |
