@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1797706302221,
+  "publishedAt": 1798473414435,
   "sections": [
     {
       "title": "📋 Overview",
@@ -260,7 +260,7 @@
   "videos": [
     {
       "id": "tXpG4aCe6wE",
-      "title": "Làm sao cập nhật vectơ g mà không cần ma trận Z?",
+      "title": "Tự học Nocedal (16.3, P4): Làm sao cập nhật vectơ g mà không cần ma trận Z?",
       "uploadedAt": 1797703735688,
       "at": [
         "Section 16.3 — motivation: indefinite KKT matrix and iterative approaches",
@@ -287,7 +287,7 @@
     },
     {
       "id": "tsJJKkj2SoU",
-      "title": "Làm sao dùng thuật toán CG giải hệ thu gọn của QP?",
+      "title": "Tự học Nocedal (16.3, P1): Làm sao dùng thuật toán CG giải hệ thu gọn của QP?",
       "uploadedAt": 1796522179697,
       "at": [
         "Section 16.3 — motivation: indefinite KKT matrix and iterative approaches",
@@ -344,7 +344,7 @@
     },
     {
       "id": "fuxN3Abpx2M",
-      "title": "Thuật toán 5.2 Practical Conjugate Gradient",
+      "title": "Tự học Nocedal (5.1, P9): Thuật toán 5.2 Practical Conjugate Gradient",
       "uploadedAt": 1795287545095,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -352,7 +352,7 @@
     },
     {
       "id": "rdfTaWa_d8w",
-      "title": "Thuật toán CG sơ bộ.",
+      "title": "Tự học Nocedal (5.1, P7): Thuật toán CG sơ bộ.",
       "uploadedAt": 1794975097563,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -368,7 +368,7 @@
     },
     {
       "id": "zYeJv7A0Hns",
-      "title": "Vì sao ma trận SᵀAS là ma trận đường chéo?",
+      "title": "Tự học Nocedal (5.1, P4): Vì sao ma trận SᵀAS là ma trận đường chéo?",
       "uploadedAt": 1794514466822,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -384,7 +384,7 @@
     },
     {
       "id": "V3qSJFNY3HM",
-      "title": "Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?",
+      "title": "Tự học Nocedal (5.1, P3): Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?",
       "uploadedAt": 1794374219628,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -400,7 +400,7 @@
     },
     {
       "id": "dWWDrFxObGg",
-      "title": "Tại sao các vectơ liên hợp luôn độc lập tuyến tính?",
+      "title": "Tự học Nocedal (5.1, P1): Tại sao các vectơ liên hợp luôn độc lập tuyến tính?",
       "uploadedAt": 1794024830641,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -416,7 +416,7 @@
     },
     {
       "id": "otwKnGhj1vE",
-      "title": "Tại sao rank(AB) = rank(A) khi ma trận B khả nghịch?",
+      "title": "Tự học Nocedal (16.2, P3): Tại sao rank(AB) = rank(A) khi ma trận B khả nghịch?",
       "uploadedAt": 1793733491163,
       "at": [
         "16.2 Direct solution of KKT system"
@@ -464,7 +464,7 @@
     },
     {
       "id": "TYA0HbfhlHQ",
-      "title": "Vì sao ma trận KKT khả nghịch khi ZᵀGZ xác định dương?",
+      "title": "Tự học Nocedal (16.1, P2): Vì sao ma trận KKT khả nghịch khi ZᵀGZ xác định dương?",
       "uploadedAt": 1792726769059,
       "at": [
         "16.1 Equality-constrained Quadratic Programs"
@@ -528,7 +528,7 @@
     },
     {
       "id": "SyvGCGAjrtQ",
-      "title": "Vì sao A full row rank đảm bảo hệ Ax=b luôn có nghiệm?",
+      "title": "Tự học Nocedal (16.1, P1): Vì sao A full row rank đảm bảo hệ Ax=b luôn có nghiệm?",
       "uploadedAt": 1791258118869,
       "at": [
         "16.1 Equality-constrained Quadratic Programs"
@@ -536,7 +536,7 @@
     },
     {
       "id": "t6pKTKzIX_o",
-      "title": "Vì sao phương sai danh mục đầu tư là xᵀGx?",
+      "title": "Tự học Nocedal (16): Vì sao phương sai danh mục đầu tư là xᵀGx?",
       "uploadedAt": 1791149804497,
       "at": [
         "16.0 Quadratic Programming"
@@ -544,7 +544,7 @@
     },
     {
       "id": "j85JoFMH0F0",
-      "title": "Tại sao bài toán đối ngẫu LP có ràng buộc ngầm A^T λ = c?",
+      "title": "Tự học Nocedal (12.9, P6): Tại sao bài toán đối ngẫu LP có ràng buộc ngầm A^T λ = c?",
       "uploadedAt": 1790911824364,
       "at": [
         "12.9 Duality"
@@ -552,7 +552,7 @@
     },
     {
       "id": "HB2-G1ppSjQ",
-      "title": "Vì Sao Nghiệm Primal (x̄, ƛ) Cũng Là Nghiệm Của Wolfe Dual?",
+      "title": "Tự học Nocedal (12.9, P5): Vì Sao Nghiệm Primal (x̄, ƛ) Cũng Là Nghiệm Của Wolfe Dual?",
       "uploadedAt": 1790828129254,
       "at": [
         "12.9 Duality"
@@ -560,7 +560,7 @@
     },
     {
       "id": "PzLtTlIO-kE",
-      "title": "Khi nào minimizer của Lagrangian cho ra đúng nghiệm Primal x̄?",
+      "title": "Tự học Nocedal (12.9, P4): Khi nào minimizer của Lagrangian cho ra đúng nghiệm Primal x̄?",
       "uploadedAt": 1790705388728,
       "at": [
         "12.9 Duality"
@@ -568,7 +568,7 @@
     },
     {
       "id": "qSrfcPuiA4k",
-      "title": "Tại sao nghiệm KKT λ̃ làm cực đại hóa hàm đối ngẫu q(λ)?",
+      "title": "Tự học Nocedal (12.9, P3): Tại sao nghiệm KKT λ̃ làm cực đại hóa hàm đối ngẫu q(λ)?",
       "uploadedAt": 1790430332543,
       "at": [
         "12.9 Duality"
@@ -592,7 +592,7 @@
     },
     {
       "id": "oS8uhtEOI9w",
-      "title": "Vì sao Projected Hessian Zᵀ∇²LZ giúp kiểm tra cực tiểu dễ hơn?",
+      "title": "Tự học Nocedal (12.5): Vì sao Projected Hessian Zᵀ∇²LZ giúp kiểm tra cực tiểu dễ hơn?",
       "uploadedAt": 1789916587155,
       "at": [
         "12.5 Second-Order Conditions"
@@ -608,7 +608,7 @@
     },
     {
       "id": "wy_PaBOEbnY",
-      "title": "Tại sao nhân tử Lagrange λ* = 0 khi ràng buộc không active?",
+      "title": "Tự học Nocedal (12.8, P1): Tại sao nhân tử Lagrange λ* = 0 khi ràng buộc không active?",
       "uploadedAt": 1789858516690,
       "at": [
         "12.8 Lagrange Multipliers and Sensitiviᵀy"
