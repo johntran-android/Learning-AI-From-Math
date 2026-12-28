@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1798473432001,
+  "publishedAt": 1798486712716,
   "sections": [
     {
       "title": "📋 Overview",
@@ -30,12 +30,21 @@
       "title": "3. Generalized Linear Regression",
       "path": "cs229_stanford/3_generalized_linear_regression.md",
       "noteCount": 1,
-      "imageCount": 3
+      "imageCount": 5
     }
   ],
   "totalNotes": 17,
-  "totalImages": 66,
+  "totalImages": 68,
   "videos": [
+    {
+      "id": "Ix1nGyr6gm4",
+      "title": "Chapter 3 Generalized Linear Models",
+      "uploadedAt": 1798486450604,
+      "at": [
+        "Chapter 3 Generalized Linear Models",
+        "3. Generalized Linear Regression"
+      ]
+    },
     {
       "id": "TxZgQQbUmhA",
       "title": "Tự học CS229 (PS1, P2): Newton's method cho logistic regression: từ công thức đến code NumPy",
