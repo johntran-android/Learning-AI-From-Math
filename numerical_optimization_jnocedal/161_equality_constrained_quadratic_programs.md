@@ -13,11 +13,11 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Formulation of equality-constrained QP** · Đặt bài toán QP có ràng buộc đẳng thức | |
-| 1 | [Problem formulation — definition and assumptions](#node-twtaw8f)<br><sub>Đặt bài toán — định nghĩa và các giả định</sub> | [▶ Video 1](https://www.youtube.com/watch?v=SyvGCGAjrtQ)<br><sub>Equality-Constrained Quadratic Programs — Numerical Optimization_J.Nocedal</sub> |
+| 1 | [Problem formulation — definition and assumptions](#node-twtaw8f)<br><sub>Đặt bài toán — định nghĩa và các giả định</sub> | [▶ Video 1](https://www.youtube.com/watch?v=SyvGCGAjrtQ)<br><sub>Tự học Nocedal (16.1, P1): Vì sao A full row rank đảm bảo hệ Ax=b luôn có nghiệm?</sub> |
 | | **KKT system for equality-constrained QP** · Hệ KKT cho bài toán QP có ràng buộc đẳng thức | |
 | 2 | [KKT system — matrix formulation](#node-feah6f9)<br><sub>Hệ KKT — biểu diễn dạng ma trận</sub> |  |
 | | **Lemma 16.1 — Nonsingularity of the KKT matrix** · Bổ đề 16.1 — Tính không suy biến của ma trận KKT | |
-| 3 | [Lemma 16.1 — statement and background](#node-zj5iwy0)<br><sub>Bổ đề 16.1 — phát biểu và ôn tập kiến thức</sub> | [▶ Video 2](https://www.youtube.com/watch?v=TYA0HbfhlHQ)<br><sub>KKT Matrix Nonsingularity Conditions — Numerical Optimization_J.Nocedal</sub> |
+| 3 | [Lemma 16.1 — statement and background](#node-zj5iwy0)<br><sub>Bổ đề 16.1 — phát biểu và ôn tập kiến thức</sub> | [▶ Video 2](https://www.youtube.com/watch?v=TYA0HbfhlHQ)<br><sub>Tự học Nocedal (16.1, P2): Vì sao ma trận KKT khả nghịch khi ZᵀGZ xác định dương?</sub> |
 | 4 | [Lemma 16.1 — proof](#node-pxczrh0)<br><sub>Bổ đề 16.1 — chứng minh</sub> |  |
 | | **Example 16.2 — First-order optimality derivation** · Ví dụ 16.2 — Thiết lập điều kiện tối ưu cấp một | |
 | 5 | [Example 16.2 — first-order conditions and gradient derivation](#node-uskk83z)<br><sub>Ví dụ 16.2 — điều kiện cấp một và tính gradient</sub> | [▶ Video 3](https://www.youtube.com/watch?v=sNjOXBKz0YM) · [▶ Video 4](https://www.youtube.com/watch?v=2u9U3nA1768) · [▶ Video 5](https://www.youtube.com/watch?v=jg7rbTIx6Wk)<br><sub>Mượn bài toán lập hệ ma trận KKT để ôn cách tìm gradient và Hessian hàm bậc hai.</sub><br><sub>Mượn bài toán tối ưu để ôn lại vài kiến thức đại số tuyến tính.</sub><br><sub>Ví dụ 16.2 minh họa một bài toán QP có nghiệm duy nhất.</sub> |
