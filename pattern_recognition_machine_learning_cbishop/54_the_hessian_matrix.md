@@ -16,7 +16,7 @@
 | 1 | [Section 5.4 — role and computational complexity](#node-ncnn80q)<br><sub>Mục 5.4 — vai trò và độ phức tạp tính toán</sub> |  |
 | | **Section 5.4.1 — Diagonal approximation** · Mục 5.4.1 — Xấp xỉ đường chéo | |
 | 2 | [Section 5.4.1 — second derivatives with respect to weights](#node-oap5h48)<br><sub>Mục 5.4.1 — đạo hàm bậc hai theo trọng số</sub> |  |
-| 3 | [Section 5.4.1 — multivariable chain rule for diagonal elements](#node-3pv5vv4)<br><sub>Mục 5.4.1 — quy tắc chuỗi nhiều biến cho các phần tử đường chéo</sub> | [▶ Video 1](https://www.youtube.com/watch?v=0ZCEjdG0CXs)<br><sub>Làm sao tính xấp xỉ đường chéo ma trận Hessian bằng backprop?</sub> |
+| 3 | [Section 5.4.1 — multivariable chain rule for diagonal elements](#node-3pv5vv4)<br><sub>Mục 5.4.1 — quy tắc chuỗi nhiều biến cho các phần tử đường chéo</sub> | [▶ Video 1](https://www.youtube.com/watch?v=0ZCEjdG0CXs)<br><sub>Tự học Bishop PRML (5.4): Làm sao tính xấp xỉ đường chéo ma trận Hessian bằng backprop?</sub> |
 
 ---
 
