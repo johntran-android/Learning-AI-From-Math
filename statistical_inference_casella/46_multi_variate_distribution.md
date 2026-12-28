@@ -36,7 +36,7 @@
 | 17 | [MGFs of sums — sum of independent Gamma variables](#node-08ciur5)<br><sub>MGF của tổng — tổng các biến Gamma độc lập</sub> |  |
 | | **Corollary 4.6.9 — MGF of linear combinations** · Hệ quả 4.6.9 — MGF của tổ hợp tuyến tính | |
 | 18 | [Corollary 4.6.9 — statement and proof](#node-wv5kgnt)<br><sub>Hệ quả 4.6.9 — phát biểu và chứng minh</sub> |  |
-| 19 | [Corollary 4.6.9 — proof that linear combinations of normals are normal](#node-uaywczk)<br><sub>Hệ quả 4.6.9 — chứng minh tổ hợp tuyến tính biến chuẩn là chuẩn</sub> | [▶ Video 1](https://www.youtube.com/watch?v=Aq3dsND50OA)<br><sub>Tại sao tổ hợp tuyến tính biến Normal độc lập là Normal?</sub> |
+| 19 | [Corollary 4.6.9 — proof that linear combinations of normals are normal](#node-uaywczk)<br><sub>Hệ quả 4.6.9 — chứng minh tổ hợp tuyến tính biến chuẩn là chuẩn</sub> | [▶ Video 1](https://www.youtube.com/watch?v=Aq3dsND50OA)<br><sub>Tự học Casella (4.6): Tại sao tổ hợp tuyến tính biến Normal độc lập là Normal?</sub> |
 | | **Generalizing independence criteria** · Khái quát tiêu chuẩn độc lập | |
 | 20 | [Independence criteria — factorization theorem and transformations](#node-hvcrd7p)<br><sub>Tiêu chuẩn độc lập — định lý tách nhân tử và phép biến đổi</sub> |  |
 | | **Multivariate transformations** · Phép biến đổi đa biến | |
