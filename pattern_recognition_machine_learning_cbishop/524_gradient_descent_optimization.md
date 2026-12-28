@@ -13,9 +13,9 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Batch gradient descent** · Hạ gradient theo lô | |
-| 1 | [Batch gradient descent — formulation and limitations](#node-n86no7e)<br><sub>Hạ gradient theo lô — công thức và hạn chế</sub> | [▶ Video 1](https://youtu.be/s0CUmjNqJO8)<br><sub>Vì sao hướng dốc nhất khiến Gradient Descent đi zíc zắc?</sub> |
+| 1 | [Batch gradient descent — formulation and limitations](#node-n86no7e)<br><sub>Hạ gradient theo lô — công thức và hạn chế</sub> | [▶ Video 1](https://youtu.be/s0CUmjNqJO8)<br><sub>Tự học Bishop PRML (5.2.4, P1): Vì sao hướng dốc nhất khiến Gradient Descent đi zíc zắc?</sub> |
 | | **On-line gradient descent** · Hạ gradient trực tuyến | |
-| 2 | [On-line gradient descent — formulation and update rule](#node-zvkum8q)<br><sub>Hạ gradient trực tuyến — công thức và quy tắc cập nhật</sub> | [▶ Video 2](https://www.youtube.com/watch?v=NP2YnuUjMIU)<br><sub>Làm sao SGD thoát khỏi local minima và điểm yên ngựa?</sub> |
+| 2 | [On-line gradient descent — formulation and update rule](#node-zvkum8q)<br><sub>Hạ gradient trực tuyến — công thức và quy tắc cập nhật</sub> | [▶ Video 2](https://www.youtube.com/watch?v=NP2YnuUjMIU)<br><sub>Tự học Bishop PRML (5.2.4, P2): Làm sao SGD thoát khỏi local minima và điểm yên ngựa?</sub> |
 | 3 | [On-line gradient descent — continuation](#node-qiwnsqw)<br><sub>Hạ gradient trực tuyến — phần tiếp theo</sub> |  |
 
 ---
