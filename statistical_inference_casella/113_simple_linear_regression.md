@@ -17,7 +17,7 @@
 | | **Simple linear regression model** · Mô hình hồi quy tuyến tính đơn | |
 | 1 | [Regression model — definition and population regression function](#node-0xbdf1h)<br><sub>Mô hình hồi quy — định nghĩa và hàm hồi quy tổng thể</sub> |  |
 | 2 | [Regression model — predictor versus response variables](#node-jc8c4m4)<br><sub>Mô hình hồi quy — biến dự báo so với biến phản hồi</sub> |  |
-| 3 | [Regression model — linearity in parameters versus variables](#node-5swaigg)<br><sub>Mô hình hồi quy — tuyến tính theo tham số so với theo biến</sub> | [▶ Video 1](https://www.youtube.com/watch?v=26Q9kLHdbkc)<br><sub>Linear Regression and Conditional Expectation — Statistical Inference - Casella</sub> |
+| 3 | [Regression model — linearity in parameters versus variables](#node-5swaigg)<br><sub>Mô hình hồi quy — tuyến tính theo tham số so với theo biến</sub> | [▶ Video 1](https://www.youtube.com/watch?v=26Q9kLHdbkc)<br><sub>Tự học Casella (11.3, P1): Tại sao EY\|X = α + βx² vẫn là Linear Regression?</sub> |
 | | **Example 11.3.1 — Predicting grape crops** · Ví dụ 11.3.1 — Dự đoán sản lượng nho | |
 | 4 | [Example 11.3.1 — grape harvest prediction data](#node-o9p0cdo)<br><sub>Ví dụ 11.3.1 — dữ liệu dự đoán sản lượng vụ nho</sub> |  |
 | | **Least squares estimation** · Ước lượng bình phương tối thiểu | |
@@ -29,7 +29,7 @@
 | | **Best linear unbiased estimators** · Ước lượng tuyến tính không chệch tốt nhất | |
 | 10 | [BLUE — model assumptions for Gauss-Markov setup](#node-l6jbbvb)<br><sub>BLUE — giả định mô hình cho thiết lập Gauss-Markov</sub> |  |
 | 11 | [BLUE — unbiased linear estimator conditions for slope](#node-9e061wl)<br><sub>BLUE — điều kiện ước lượng tuyến tính không chệch cho hệ số góc</sub> |  |
-| 12 | [BLUE — minimum variance criterion for unbiased estimators](#node-xyldl8i)<br><sub>BLUE — tiêu chuẩn phương sai cực tiểu cho ước lượng không chệch</sub> | [▶ Video 3](https://www.youtube.com/watch?v=0QxT5Qi1RfE)<br><sub>Best Linear Unbiased Estimator (BLUE) — Statistical Inference - Casella</sub> |
+| 12 | [BLUE — minimum variance criterion for unbiased estimators](#node-xyldl8i)<br><sub>BLUE — tiêu chuẩn phương sai cực tiểu cho ước lượng không chệch</sub> | [▶ Video 3](https://www.youtube.com/watch?v=0QxT5Qi1RfE)<br><sub>Tự học Casella (11.3, P3): Ôn lại tí xíu về Best Unbiased Estimator, có Variance nhỏ nhất</sub> |
 | 13 | [BLUE — variance expression of linear estimators](#node-s1vw0l4)<br><sub>BLUE — biểu thức phương sai của ước lượng tuyến tính</sub> |  |
 | 14 | [Lemma 11.2.7 — contrast maximization and Cauchy-Schwarz inequality](#node-fgu25fe)<br><sub>Bổ đề 11.2.7 — cực đại hóa tương phản và bất đẳng thức Cauchy-Schwarz</sub> | [▶ Video 4](https://www.youtube.com/watch?v=BnLldZjJnlc) · [▶ Video 5](https://www.youtube.com/watch?v=gpURGn0c_74)<br><sub>Lemma 11.2.7 Contrast Maximization — Statistical Inference - Casella</sub><br><sub>Chứng minh bất đẳng thức Cauchy-Schwarz không cần học thuộc lòng.</sub> |
 | 15 | [BLUE — derivation of optimal slope weights using Lemma 11.2.7](#node-q19qd3o)<br><sub>BLUE — tìm trọng số tối ưu cho hệ số góc bằng Bổ đề 11.2.7</sub> |  |
@@ -55,7 +55,7 @@
 | 31 | [Inference for β — F test formulation and regression sum of squares](#node-71s1z11)<br><sub>Suy luận về β — dạng kiểm định F và tổng bình phương hồi quy</sub> |  |
 | 32 | [Inference for β — confidence interval construction for slope](#node-ph4z8v7)<br><sub>Suy luận về β — xây dựng khoảng tin cậy cho hệ số góc</sub> | [▶ Video 7](https://www.youtube.com/watch?v=K8f2yncHnxg)<br><sub>Vì sao miền chấp nhận tạo ra khoảng tin cậy cho beta?</sub> |
 | | **Estimation and prediction at x₀** · Ước lượng và dự đoán tại x₀ | |
-| 33 | [Prediction at x₀ — estimating mean response at x₀](#node-y5p4urs)<br><sub>Dự đoán tại x₀ — ước lượng đáp ứng trung bình tại x₀</sub> | [▶ Video 8](https://youtu.be/Gyi8uj3s0e4)<br><sub>Làm sao xây dựng khoảng tin cậy cho alpha + beta x0?</sub> |
+| 33 | [Prediction at x₀ — estimating mean response at x₀](#node-y5p4urs)<br><sub>Dự đoán tại x₀ — ước lượng đáp ứng trung bình tại x₀</sub> | [▶ Video 8](https://youtu.be/Gyi8uj3s0e4)<br><sub>Tự học Casella (11.3, P7): Làm sao xây dựng khoảng tin cậy cho alpha + beta x0?</sub> |
 | 34 | [Definition 11.3.5 — definition of prediction interval](#node-bdew5im)<br><sub>Định nghĩa 11.3.5 — định nghĩa khoảng dự đoán</sub> |  |
 | 35 | [Prediction at x₀ — constructing prediction interval for new observation](#node-en1koyf)<br><sub>Dự đoán tại x₀ — xây dựng khoảng dự đoán cho quan sát mới</sub> |  |
 | | **Theorem 11.3.6 — Simultaneous confidence bands** · Định lý 11.3.6 — Dải tin cậy đồng thời | |
