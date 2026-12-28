@@ -25,7 +25,7 @@
 | 7 | [Matrix I - P — projecting onto the left nullspace with I - P](#node-3b7wnzq)<br><sub>Ma trận I - P — chiếu lên left nullspace bằng ma trận I - P</sub> |  |
 | 8 | [Matrix I - P — symmetry and idempotence properties of I - P](#node-j2e9bro)<br><sub>Ma trận I - P — tính chất đối xứng và lũy đẳng của I - P</sub> |  |
 | | **Least squares fitting and the two geometric pictures** · Khớp bình phương cực tiểu và hai hình ảnh hình học | |
-| 9 | [Least squares problem — motivation: finding the best-fit line](#node-w9nkjfp)<br><sub>Bài toán bình phương cực tiểu — động lực: tìm đường thẳng khớp nhất</sub> | [▶ Video 2](https://www.youtube.com/watch?v=c83yY6-ViMo)<br><sub>Vì sao hình chiếu và giải tích cho cùng nghiệm least squares?</sub> |
+| 9 | [Least squares problem — motivation: finding the best-fit line](#node-w9nkjfp)<br><sub>Bài toán bình phương cực tiểu — động lực: tìm đường thẳng khớp nhất</sub> | [▶ Video 2](https://www.youtube.com/watch?v=c83yY6-ViMo)<br><sub>Tự học MIT 18.06 (Bài 16, P2): Vì sao hình chiếu và giải tích cho cùng nghiệm least squares?</sub> |
 | 10 | [Least squares problem — best approximate solution when Ax = b has no solution](#node-4kbw1yf)<br><sub>Bài toán bình phương cực tiểu — nghiệm xấp xỉ tốt nhất khi Ax = b vô nghiệm</sub> |  |
 | 11 | [Least squares problem — defining the sum of squared errors](#node-f0131ga)<br><sub>Bài toán bình phương cực tiểu — định nghĩa tổng bình phương sai số</sub> |  |
 | 12 | [Least squares problem — connection to linear regression in statistics](#node-qybrvyy)<br><sub>Bài toán bình phương cực tiểu — liên hệ với hồi quy tuyến tính trong thống kê</sub> |  |
