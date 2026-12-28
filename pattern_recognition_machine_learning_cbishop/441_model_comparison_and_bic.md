@@ -15,7 +15,7 @@
 | | **Section 4.4.1 — Normalizing constant approximation** · Mục 4.4.1 — Xấp xỉ hằng số chuẩn hóa | |
 | 1 | [Normalizing constant — derivation via Laplace approximation](#node-lln8f53)<br><sub>Hằng số chuẩn hóa — dẫn xuất xấp xỉ qua phương pháp Laplace</sub> | [▶ Video 1](https://www.youtube.com/watch?v=_IFymiaGRCQ)<br><sub>Tự học Bishop PRML (4.4.1, P1): Làm Sao Xấp Xỉ Model Evidence Từ Normalizing Constant Z?</sub> |
 | | **Section 4.4.1 — Model evidence and likelihood** · Mục 4.4.1 — Model evidence và hàm hợp lý | |
-| 2 | [Model evidence — likelihood formulation and notation](#node-vwb8lk4)<br><sub>Model evidence — định nghĩa và ký hiệu hàm hợp lý</sub> | [▶ Video 2](https://www.youtube.com/watch?v=zhoOSzo1jv4) · [▶ Video 3](https://www.youtube.com/watch?v=k8p6u6uWNU8)<br><sub>Vì sao Occam Factor xấp xỉ thành -(1/2)M ln N trong BIC?</sub><br><sub>Tại sao Occam Factor phạt mô hình bằng -(1/2)M ln N?</sub> |
+| 2 | [Model evidence — likelihood formulation and notation](#node-vwb8lk4)<br><sub>Model evidence — định nghĩa và ký hiệu hàm hợp lý</sub> | [▶ Video 2](https://www.youtube.com/watch?v=zhoOSzo1jv4) · [▶ Video 3](https://www.youtube.com/watch?v=k8p6u6uWNU8)<br><sub>Tự học Bishop PRML (4.4.1, P2): Vì sao Occam Factor xấp xỉ thành -(1/2)M ln N trong BIC?</sub><br><sub>Tự học Bishop PRML (4.4.1, P3): Tại sao Occam Factor phạt mô hình bằng -(1/2)M ln N?</sub> |
 
 ---
 
@@ -634,9 +634,9 @@
 >
 > và cái này gọi là Bayesian Information Criterion
 
-📹 Video 1: [Vì sao Occam Factor xấp xỉ thành -(1/2)M ln N trong BIC?](https://www.youtube.com/watch?v=zhoOSzo1jv4)
+📹 Video 1: [Tự học Bishop PRML (4.4.1, P2): Vì sao Occam Factor xấp xỉ thành -(1/2)M ln N trong BIC?](https://www.youtube.com/watch?v=zhoOSzo1jv4)
 
-📹 Video 2: [Tại sao Occam Factor phạt mô hình bằng -(1/2)M ln N?](https://www.youtube.com/watch?v=k8p6u6uWNU8)
+📹 Video 2: [Tự học Bishop PRML (4.4.1, P3): Tại sao Occam Factor phạt mô hình bằng -(1/2)M ln N?](https://www.youtube.com/watch?v=k8p6u6uWNU8)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
