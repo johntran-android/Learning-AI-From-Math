@@ -24,7 +24,7 @@
 | 6 | [Satterthwaite approximation — degrees of freedom derivation](#node-cm80dbi)<br><sub>Xấp xỉ Satterthwaite — dẫn xuất bậc tự do</sub> |  |
 | 7 | [Satterthwaite approximation — estimation with positive coefficients](#node-z0ze1t9)<br><sub>Xấp xỉ Satterthwaite — ước lượng với hệ số dương</sub> |  |
 | | **Maximum likelihood estimators** · Ước lượng hợp lý cực đại | |
-| 8 | [MLE — motivation and connection to statistics](#node-wxp53go)<br><sub>MLE — động lực và mối liên hệ với thống kê</sub> | [▶ Video 1](https://www.youtube.com/watch?v=iy-3owjYDYI)<br><sub>Tại sao hàm likelihood là hàm của theta chứ không phải x?</sub> |
+| 8 | [MLE — motivation and connection to statistics](#node-wxp53go)<br><sub>MLE — động lực và mối liên hệ với thống kê</sub> | [▶ Video 1](https://www.youtube.com/watch?v=iy-3owjYDYI)<br><sub>Tự học Casella (7.2): Tại sao hàm likelihood là hàm của theta chứ không phải x?</sub> |
 | 9 | [Definition 7.2.4 — maximum likelihood estimator definition](#node-jkdovk5)<br><sub>Định nghĩa 7.2.4 — định nghĩa ước lượng hợp lý cực đại</sub> |  |
 | 10 | [MLE — parameter range and optimization drawbacks](#node-nhpym6g)<br><sub>MLE — miền tham số và nhược điểm tối ưu hóa</sub> |  |
 | 11 | [MLE — first-order necessary condition via calculus](#node-l9ary6g)<br><sub>MLE — điều kiện cần bậc nhất qua giải tích</sub> |  |
