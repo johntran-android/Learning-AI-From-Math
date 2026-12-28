@@ -13,10 +13,10 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | 1 | [Section 5.7 Bayesian Neural Networks](#node-4sr4fq1) | [▶ Video 1](https://www.youtube.com/watch?v=Qg07gd_PD54)<br><sub>Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net (phần 1)</sub> |
-| 2 | [Bayesian Treatment of Neural Networks](#node-ltn2u8d) | [▶ Video 2](https://www.youtube.com/watch?v=mHawPnU2Jlo)<br><sub>Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace?</sub> |
+| 2 | [Bayesian Treatment of Neural Networks](#node-ltn2u8d) | [▶ Video 2](https://www.youtube.com/watch?v=mHawPnU2Jlo)<br><sub>Tự học Bishop PRML (5.7.1, P2): Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace?</sub> |
 | 3 | [5.7 Bayesian Neural Networks](#node-ek7fo10) |  |
 | 4 | [Gaussian Approximation to Posterior](#node-q7v0xpl) |  |
-| 5 | [Linear-Gaussian Approximation via Taylor Expansion](#node-ivyl9h8) | [▶ Video 3](https://www.youtube.com/watch?v=0VPYiAh9Nic)<br><sub>Vì sao tuyến tính hoá mạng quanh w_MAP, và phân phối dự đoán 𝒩(y, β⁻¹ + gᵀA⁻¹g) từ đâu ra?</sub> |
+| 5 | [Linear-Gaussian Approximation via Taylor Expansion](#node-ivyl9h8) | [▶ Video 3](https://www.youtube.com/watch?v=0VPYiAh9Nic)<br><sub>Tự học Bishop PRML (5.7.1, P3): Vì sao tuyến tính hoá mạng quanh w_MAP để có phân phối dự đoán?</sub> |
 
 ---
 
