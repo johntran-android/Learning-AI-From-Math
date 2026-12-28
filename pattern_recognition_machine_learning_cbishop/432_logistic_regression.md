@@ -17,7 +17,7 @@
 | | **Derivative of the logistic sigmoid** · Đạo hàm của hàm sigmoid logistic | |
 | 2 | [Sigmoid derivative — proof](#node-5dukhnc)<br><sub>Đạo hàm sigmoid — chứng minh</sub> | [▶ Video 2](https://www.youtube.com/watch?v=W4pQ_271eXE)<br><sub>Tự học Bishop PRML (4.3.2, P2): Tại sao đạo hàm hàm Sigmoid lại bằng σ(1 - σ)?</sub> |
 | | **Error function and gradient for logistic regression** · Hàm lỗi và gradient cho hồi quy logistic | |
-| 3 | [Error function gradient — motivation and setup (1/2)](#node-gvw6cdv)<br><sub>Gradient hàm lỗi — động lực và thiết lập (1/2)</sub> | [▶ Video 3](https://www.youtube.com/watch?v=IJMvYy5NB-k)<br><sub>Cross-Entropy Error Function Gradient — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 3 | [Error function gradient — motivation and setup (1/2)](#node-gvw6cdv)<br><sub>Gradient hàm lỗi — động lực và thiết lập (1/2)</sub> | [▶ Video 3](https://www.youtube.com/watch?v=IJMvYy5NB-k)<br><sub>Tự học Bishop PRML (4.3.2, P3): Tại sao Cross-Entropy Loss thực chất là Negative Log-Likelihood?</sub> |
 | 4 | [Error function gradient — derivation (2/2)](#node-to86xxj)<br><sub>Gradient hàm lỗi — đạo hàm chi tiết (2/2)</sub> |  |
 | | **Linearly separable data in logistic regression** · Dữ liệu phân tách tuyến tính trong hồi quy logistic | |
 | 5 | [Linearly separable data — overfitting under MLE (Exercise 4.14)](#node-kdbn2hb)<br><sub>Dữ liệu phân tách tuyến tính — quá khớp theo MLE (Bài tập 4.14)</sub> | [▶ Video 4](https://www.youtube.com/watch?v=LNW4K9FY_As) · [▶ Video 5](https://www.youtube.com/watch?v=XzhGTA5AeNU)<br><sub>Maximum Likelihood on Linearly Separable Data — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Tại sao MLE làm norm của W tiến ra vô cực?</sub> |
