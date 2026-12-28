@@ -1,4 +1,4 @@
-# 2 Classification and logistic regression
+# 2. Classification and logistic regression
 
 📊 **Progress:** `4` Notes | `22` Screenshots | `4` AI Reviews
 
@@ -12,9 +12,9 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [2.1 Logistic regression](#node-ekw4f0r) | [▶ Video 1](https://www.youtube.com/watch?v=sePt1jQv8pE)<br><sub>Tại sao hàm sigmoid xuất hiện tự nhiên trong logistic regression?</sub> |
-| 2 | [Derivative of the Sigmoid Function](#node-w04axua) | [▶ Video 2](https://www.youtube.com/watch?v=2ggYVk3DoDo)<br><sub>Làm sao xây dựng hàm likelihood từ phân phối Bernoulli?</sub> |
-| 3 | [Section 2.3 Newton's Method](#node-5dco4w1) | [▶ Video 3](https://youtu.be/u9ZkgPTCV8Y)<br><sub>Làm sao dùng phương pháp Newton tối đa hoá hàm log-likelihood?</sub> |
+| 1 | [2.1 Logistic regression](#node-ekw4f0r) | [▶ Video 1](https://www.youtube.com/watch?v=sePt1jQv8pE)<br><sub>Tự học CS229 (2, P1): Tại sao hàm sigmoid xuất hiện tự nhiên trong logistic regression?</sub> |
+| 2 | [Derivative of the Sigmoid Function](#node-w04axua) | [▶ Video 2](https://www.youtube.com/watch?v=2ggYVk3DoDo)<br><sub>Tự học CS229 (2, P2): Làm sao xây dựng hàm likelihood từ phân phối Bernoulli?</sub> |
+| 3 | [Section 2.3 Newton's Method](#node-5dco4w1) | [▶ Video 3](https://youtu.be/u9ZkgPTCV8Y)<br><sub>Tự học CS229 (2, P3): Làm sao dùng phương pháp Newton tối đa hoá hàm log-likelihood?</sub> |
 | 4 | [Newton's Method for Maximization](#node-o2b7ctb) |  |
 
 ---
