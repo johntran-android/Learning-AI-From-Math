@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1798424736270,
+  "publishedAt": 1798463155391,
   "sections": [
     {
       "title": "📋 Overview",
@@ -1734,7 +1734,7 @@
     },
     {
       "id": "W4pQ_271eXE",
-      "title": "Tại sao đạo hàm hàm Sigmoid lại bằng σ(1 - σ)?",
+      "title": "Tự học Bishop PRML (4.3.2, P2): Tại sao đạo hàm hàm Sigmoid lại bằng σ(1 - σ)?",
       "uploadedAt": 1790022243689,
       "at": [
         "4.3.2 Logistic regression"
