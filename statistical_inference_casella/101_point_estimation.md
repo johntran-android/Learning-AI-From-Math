@@ -18,7 +18,7 @@
 | 1 | [Introduction — motivation and scope of asymptotic evaluations](#node-wapn3q2)<br><sub>Mở đầu — động lực và phạm vi của đánh giá tiệm cận</sub> |  |
 | 2 | [Introduction — value and simplification in large-sample inference](#node-ozps89j)<br><sub>Mở đầu — giá trị và sự đơn giản hóa trong suy luận mẫu lớn</sub> |  |
 | | **Definition 10.1.1 — Consistent sequence of estimators** · Định nghĩa 10.1.1 — Dãy ước lượng nhất quán | |
-| 3 | [Definition 10.1.1 — concept of a sequence of estimators](#node-eqqhqsv)<br><sub>Định nghĩa 10.1.1 — khái niệm dãy các ước lượng</sub> | [▶ Video 1](https://www.youtube.com/watch?v=0VsNJwvCuyc)<br><sub>Vì sao trung bình mẫu là ước lượng nhất quán của theta?</sub> |
+| 3 | [Definition 10.1.1 — concept of a sequence of estimators](#node-eqqhqsv)<br><sub>Định nghĩa 10.1.1 — khái niệm dãy các ước lượng</sub> | [▶ Video 1](https://www.youtube.com/watch?v=0VsNJwvCuyc)<br><sub>Tự học Casella (10.1, P1): Vì sao trung bình mẫu là ước lượng nhất quán của theta?</sub> |
 | 4 | [Definition 10.1.1 — mathematical definition of consistency](#node-tpmiims)<br><sub>Định nghĩa 10.1.1 — định nghĩa toán học của tính nhất quán</sub> |  |
 | 5 | [Definition 10.1.1 — meaning of convergence in probability across parameters](#node-4pzd0to)<br><sub>Định nghĩa 10.1.1 — Ý nghĩa hội tụ xác suất trên không gian tham số</sub> |  |
 | | **Example 10.1.2 — Consistency of the sample mean** · Ví dụ 10.1.2 — Tính nhất quán của trung bình mẫu | |
@@ -35,7 +35,7 @@
 | 12 | [Limiting variance — definition and comparison with variance](#node-62aug4x)<br><sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub> | [▶ Video 3](https://www.youtube.com/watch?v=6VEx9tZ_djo)<br><sub>Phương sai giới hạn vs tiệm cận: vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?</sub> |
 | 13 | [Example 10.1.10 — large-sample mixture variances](#node-slkl4m8)<br><sub>Ví dụ 10.1.10 — phương sai trong mô hình hỗn hợp mẫu lớn</sub> | [▶ Video 4](https://www.youtube.com/watch?v=lrqdnM_G9_Q)<br><sub>Ví dụ 10.1.10: vì sao phương sai của Yn ra vô cùng mà phương sai tiệm cận vẫn bằng 1?</sub> |
 | | **Definition 10.1.11 — Asymptotic efficiency** · Định nghĩa 10.1.11 — Tính hiệu quả tiệm cận | |
-| 14 | [Definition 10.1.11 — attaining the Cramér-Rao lower bound](#node-bgijdqy)<br><sub>Định nghĩa 10.1.11 — đạt được chặn dưới Cramér-Rao</sub> | [▶ Video 5](https://www.youtube.com/watch?v=rHKq8KZxzcw)<br><sub>Vì sao phương sai tiệm cận đạt chặn dưới Cramér-Rao?</sub> |
+| 14 | [Definition 10.1.11 — attaining the Cramér-Rao lower bound](#node-bgijdqy)<br><sub>Định nghĩa 10.1.11 — đạt được chặn dưới Cramér-Rao</sub> | [▶ Video 5](https://youtu.be/rHKq8KZxzcw)<br><sub>Tự học Casella (10.1, P5): Vì sao phương sai tiệm cận đạt chặn dưới Cramér-Rao?</sub> |
 | | **Theorem 10.1.12 — Asymptotic efficiency of MLEs** · Định lý 10.1.12 — Tính hiệu quả tiệm cận của MLE | |
 | 15 | [Theorem 10.1.12 — statement and asymptotic normality](#node-n1mqtrr)<br><sub>Định lý 10.1.12 — phát biểu và tính chuẩn tiệm cận</sub> |  |
 | 16 | [Theorem 10.1.12 — proof via Taylor expansion of score](#node-ucl78tu)<br><sub>Định lý 10.1.12 — chứng minh bằng khai triển Taylor hàm điểm</sub> |  |
@@ -1256,7 +1256,7 @@
 >
 > Nên ta hiểu định nghĩa 10.1.11 không trực tiếp áp dụng Theorem 7.3.9, mà chỉ lấy tinh thần của CRLB: Dùng tử số là \[τ'(θ)\]² thay vì (∂/∂θ E\_θ\[W\])²), và CRLB = \[\[τ'(θ)\]²/n𝐈1(θ)\] được dùng như mốc chuẩn của các unbiased estimator
 
-📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=rHKq8KZxzcw)
+📹 [Xem video trên YouTube](https://youtu.be/rHKq8KZxzcw)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
