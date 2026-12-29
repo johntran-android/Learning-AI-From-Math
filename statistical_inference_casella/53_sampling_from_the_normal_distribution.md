@@ -15,7 +15,7 @@
 | | **Introduction to normal sampling** · Mở đầu về lấy mẫu từ phân phối chuẩn | |
 | 1 | [Introduction — motivation and overview of normal sampling](#node-fw0jsmz)<br><sub>Mở đầu — động lực và tổng quan về lấy mẫu từ phân phối chuẩn</sub> |  |
 | | **Theorem 5.3.1 — X̄ and S² for a normal sample** · Định lý 5.3.1 — X̄ và S² khi mẫu lấy từ phân phối chuẩn | |
-| 2 | [Theorem 5.3.1 — statement and properties of sample mean and variance](#node-aytwme7)<br><sub>Định lý 5.3.1 — phát biểu và tính chất của trung bình và phương sai mẫu</sub> | [▶ Video 1](https://www.youtube.com/watch?v=8oEGxDhqdME)<br><sub>Tính chất Trung bình & Phương sai mẫu — Statistical Inference - Casella</sub> |
+| 2 | [Theorem 5.3.1 — statement and properties of sample mean and variance](#node-aytwme7)<br><sub>Định lý 5.3.1 — phát biểu và tính chất của trung bình và phương sai mẫu</sub> | [▶ Video 1](https://www.youtube.com/watch?v=8oEGxDhqdME)<br><sub>Tự học Casella (5.3, P1): Vì Sao Trung Bình Mẫu Có Phân Phối Chuẩn N(μ, σ²/n)?</sub> |
 | 3 | [Theorem 5.3.1 — proof (b): distribution of X̄ using MGF](#node-dg373v9)<br><sub>Định lý 5.3.1 — chứng minh (b): phân phối của X̄ bằng MGF</sub> |  |
 | 4 | [Theorem 5.3.1 — proof (a): independence of X̄ and S²](#node-z2xp2q0)<br><sub>Định lý 5.3.1 — chứng minh (a): tính độc lập của X̄ và S²</sub> |  |
 | 5 | [Theorem 5.3.1 — lemma 5.3.2: properties of chi-squared distribution](#node-udtt0nq)<br><sub>Định lý 5.3.1 — bổ đề 5.3.2: tính chất của phân phối chi-bình phương</sub> |  |
