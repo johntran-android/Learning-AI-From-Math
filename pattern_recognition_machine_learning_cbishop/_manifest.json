@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1798474681235,
+  "publishedAt": 1798536287275,
   "sections": [
     {
       "title": "📋 Overview",
@@ -656,7 +656,7 @@
   "videos": [
     {
       "id": "ycaqhgLsrg8",
-      "title": "Tại sao không thể tích phân hoàn toàn theo alpha và beta?",
+      "title": "Tự học Bishop PRML (3.5): Tại sao không thể tích phân hoàn toàn theo alpha và beta?",
       "uploadedAt": 1797915942498,
       "at": [
         "Section 3.5 — motivation: limitations of fixed hyperparameters in Bayesian regression",
@@ -681,7 +681,7 @@
     },
     {
       "id": "zN8OKJaXohE",
-      "title": "Dùng xấp xỉ Laplace để tính model evidence như thế nào?",
+      "title": "Tự học Bishop PRML (5.7.2, P2): Dùng xấp xỉ Laplace để tính model evidence như thế nào?",
       "uploadedAt": 1797378295281,
       "at": [
         "Section 5.7.2 Hyperparameter Optimization",
@@ -707,7 +707,7 @@
     },
     {
       "id": "3E3zto9T59Y",
-      "title": "Làm sao phân rã trị riêng ma trận hiệp phương sai Gaussian?",
+      "title": "Tự học Bishop PRML (2.3, P2): Làm sao phân rã trị riêng ma trận hiệp phương sai Gaussian?",
       "uploadedAt": 1797052510423,
       "at": [
         "2.3.0 Gaussian Distribution"
@@ -742,7 +742,7 @@
     },
     {
       "id": "Qg07gd_PD54",
-      "title": "Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net (phần 1)",
+      "title": "Tự học Bishop PRML (5.7.1): Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net",
       "uploadedAt": 1796777421769,
       "at": [
         "Section 5.7 Bayesian Neural Networks",
@@ -751,7 +751,7 @@
     },
     {
       "id": "bL84aeeNfUg",
-      "title": "Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?",
+      "title": "Tự học Bishop PRML (2.1, P6): Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?",
       "uploadedAt": 1796698105285,
       "at": [
         "2.1 Binary Variables"
@@ -791,7 +791,7 @@
     },
     {
       "id": "2aWLf4m1SxY",
-      "title": "Soft weight sharing tự động gom cụm trọng số thế nào? (phần 2)",
+      "title": "Tự học Bishop PRML (5.5.7, P2): Soft weight sharing tự động gom cụm trọng số thế nào?",
       "uploadedAt": 1795645091579,
       "at": [
         "5.5.7 Soft weight sharing"
@@ -799,7 +799,7 @@
     },
     {
       "id": "856zuU_VmJg",
-      "title": "Tại sao cần để mạng tự học cách chia sẻ trọng số? — Soft Weight Sharing §5.5.7 (phần 1)",
+      "title": "Tự học Bishop PRML: Tại sao cần để mạng tự học cách chia sẻ trọng số? — Soft Weight Sharing §5.5.7",
       "uploadedAt": 1795638687147,
       "at": [
         "5.5.7 Soft weight sharing"
@@ -807,7 +807,7 @@
     },
     {
       "id": "YhqXLoQBBv4",
-      "title": "Convolutional Networks tạo tính bất biến dịch chuyển như thế nào?",
+      "title": "Tự học Bishop PRML (5.5.6): Convolutional Networks tạo tính bất biến dịch chuyển như thế nào?",
       "uploadedAt": 1795480083728,
       "at": [
         "5.5.6 Convolutional networks"
@@ -815,7 +815,7 @@
     },
     {
       "id": "g_7hFLLIgX4",
-      "title": "Vì sao data augmentation tương đương tangent propagation?",
+      "title": "Tự học Bishop PRML (5.5.5): Vì sao data augmentation tương đương tangent propagation?",
       "uploadedAt": 1795226404370,
       "at": [
         "5.5.5 Training with transformed data"
@@ -823,7 +823,7 @@
     },
     {
       "id": "Fu4hPTwO1bY",
-      "title": "Tangent propagation liên kết Jacobian và vectơ tiếp tuyến thế nào?",
+      "title": "Tự học Bishop PRML (5.5.4): Tangent propagation liên kết Jacobian và vectơ tiếp tuyến thế nào?",
       "uploadedAt": 1795053232109,
       "at": [
         "5.5.4 Tangent propagation"
@@ -847,7 +847,7 @@
     },
     {
       "id": "xjTMaLGPvWY",
-      "title": "Tại sao đường đồng mức Likelihood là elip và trị riêng λ đo độ cong?",
+      "title": "Tự học Bishop PRML (3.5.3, P2): Tại sao đường đồng mức Likelihood là elip và trị riêng λ đo độ cong?",
       "uploadedAt": 1794878759446,
       "at": [
         "3.5.3 Effective number of parameters"
@@ -855,7 +855,7 @@
     },
     {
       "id": "nL-1X9-G1rk",
-      "title": "Tại sao ma trận chuyển cơ sở là A = W^-1 V và Q^T giúp chuyển tọa độ cơ sở e's sang u's",
+      "title": "Tự học Bishop PRML (3.5.3, P1): Tại sao ma trận chuyển cơ sở là A = W⁻¹V?",
       "uploadedAt": 1794876414080,
       "at": [
         "3.5.3 Effective number of parameters"
@@ -863,7 +863,7 @@
     },
     {
       "id": "dgb3RYacT4g",
-      "title": "Hyperparameter của weight và bias định hình hàm số mạng thế nào?",
+      "title": "Tự học Bishop PRML (5.5.1, P4): Hyperparameter của weight và bias định hình hàm số mạng thế nào?",
       "uploadedAt": 1794594019796,
       "at": [
         "5.5.1 Consistent Gaussian priors"
@@ -1418,7 +1418,7 @@
     },
     {
       "id": "BulxSUVG87E",
-      "title": "Derive công thức Sn, covariance của Gaussian xấp xỉ Laplace cho phân phối posterior của w (p2)",
+      "title": "Tự học Bishop PRML (4.5, P4): Derive Sn, covariance của xấp xỉ Laplace cho posterior của w (tiếp)",
       "uploadedAt": 1791499884880,
       "at": [
         "Section 4.5.1 — method (2/2): posterior Gaussian approximation via MAP",
@@ -1429,7 +1429,7 @@
     },
     {
       "id": "g7UVXPc31tw",
-      "title": "Derive công thức Sn, covariance của Gaussian xấp xỉ Laplace cho phân phối posterior của w",
+      "title": "Tự học Bishop PRML (4.5, P3): Derive Sn, covariance của xấp xỉ Laplace cho posterior của w",
       "uploadedAt": 1791499659166,
       "at": [
         "Section 4.5.1 — method (2/2): posterior Gaussian approximation via MAP",
@@ -1523,7 +1523,7 @@
     },
     {
       "id": "0uDZAp4dJl4",
-      "title": "Vì sao Taylor bậc hai của ln f(z) tạo ra Gaussian?",
+      "title": "Tự học Bishop PRML (4.4, P2): Vì sao Taylor bậc hai của ln f(z) tạo ra Gaussian?",
       "uploadedAt": 1790986264800,
       "at": [
         "4.4 Laplace Approximation"
@@ -1531,7 +1531,7 @@
     },
     {
       "id": "K9yDgHwWRc0",
-      "title": "The Laplace Approximation",
+      "title": "Tự học Bishop PRML (4.4, P1): Tại sao Posterior của Logistic Regression không còn là Gaussian?",
       "uploadedAt": 1790982064549,
       "at": [
         "4.4 Laplace Approximation"
@@ -1539,7 +1539,7 @@
     },
     {
       "id": "K9QxrW2g1z4",
-      "title": "Canonical Link Function Gradient",
+      "title": "Tự học Bishop PRML (4.3.6, P3): Vì sao đạo hàm hàm lỗi GLM luôn có dạng (yn - tn)Φn?",
       "uploadedAt": 1790973977150,
       "at": [
         "Section 4.3.6 — motivation and error gradient pattern",
@@ -1548,7 +1548,7 @@
     },
     {
       "id": "4_PShg7dBDo",
-      "title": "Cách biến đổi hàm Log-Likelihood theo tham số η trong GLM?",
+      "title": "Tự học Bishop PRML (4.3.6, P2): Cách biến đổi hàm Log-Likelihood theo tham số η trong GLM?",
       "uploadedAt": 1790958963978,
       "at": [
         "Section 4.3.6 — motivation and error gradient pattern",
@@ -1557,7 +1557,7 @@
     },
     {
       "id": "IGptJPe9ENw",
-      "title": "Conditional Mean in Exponential Family",
+      "title": "Tự học Bishop PRML (4.3.6, P1): Tại sao E[T|η] = -s d/dη ln g(η) trong Exponential Family?",
       "uploadedAt": 1790956154446,
       "at": [
         "Section 4.3.6 — motivation and error gradient pattern",
@@ -1566,7 +1566,7 @@
     },
     {
       "id": "87DFX_8wgPE",
-      "title": "2.4.1 Maximum likelihood & sufficient statistic",
+      "title": "Tự học Bishop PRML (2.4.1): Tại sao -∇ln g(η) lại bằng E[u(x)] trong Exponential Family?",
       "uploadedAt": 1790952673452,
       "at": [
         "2.4.1 Maximum likelihood & sufficient statistic"
@@ -1582,7 +1582,7 @@
     },
     {
       "id": "YrNpRZMgk-4",
-      "title": "Vì sao Probit Regression nhạy cảm với Outlier hơn Logistic Regression?",
+      "title": "Tự học Bishop PRML (4.3.5): Vì sao Probit Regression nhạy cảm với Outlier hơn Logistic Regression?",
       "uploadedAt": 1790892354795,
       "at": [
         "4.3.5 Probit Regression"
@@ -1598,7 +1598,7 @@
     },
     {
       "id": "bHTMl05EoAY",
-      "title": "Tại sao Activation Function trong Noisy Threshold Model là CDF của θ?",
+      "title": "Tự học Bishop PRML (4.3.5): Tại sao Activation Function trong Noisy Threshold Model là CDF của θ?",
       "uploadedAt": 1790809010064,
       "at": [
         "4.3.5 Probit Regression"
@@ -1606,7 +1606,7 @@
     },
     {
       "id": "kGoVAIslUsQ",
-      "title": "Vì Sao Ma Trận Hessian Của Multiclass Logistic Regression Gồm Các Block M×M (p2) ?",
+      "title": "Tự học Bishop PRML (4.3.4, P6): Vì sao Hessian của Multiclass Logistic Regression gồm các block M×M?",
       "uploadedAt": 1790800830972,
       "at": [
         "4.3.4 Multiclass logistic regression"
@@ -1614,7 +1614,7 @@
     },
     {
       "id": "Sz2QRKW9wLA",
-      "title": "Tại sao ma trận Hessian Multiclass gồm các block M×M?",
+      "title": "Tự học Bishop PRML (4.3.4, P5): Tại sao ma trận Hessian Multiclass gồm các block M×M?",
       "uploadedAt": 1790730933980,
       "at": [
         "4.3.4 Multiclass logistic regression"
@@ -1630,7 +1630,7 @@
     },
     {
       "id": "S4kORpAgTsQ",
-      "title": "Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?",
+      "title": "Tự học Bishop PRML (4.3.4, P3): Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?",
       "uploadedAt": 1790632928275,
       "at": [
         "4.3.4 Multiclass logistic regression"
@@ -1638,7 +1638,7 @@
     },
     {
       "id": "RfrcgvaQmgU",
-      "title": "Activation Derivative for Maximum Likelihood",
+      "title": "Tự học Bishop PRML (4.3.4, P2): Tại sao đạo hàm Softmax ∂yk/∂aj lại bằng yk(Ikj - yj)?",
       "uploadedAt": 1790626221283,
       "at": [
         "4.3.4 Multiclass logistic regression"
@@ -1678,7 +1678,7 @@
     },
     {
       "id": "FZ8WIyEcWwk",
-      "title": "Mẹo dùng vi phân vector để tìm ma trận Hessian của Logistic Regression chỉ trong 3 phút.",
+      "title": "Tự học Bishop PRML (4.3.3, P4): Mẹo dùng vi phân vector tìm Hessian của Logistic Regression",
       "uploadedAt": 1790220529722,
       "at": [
         "4.3.3 Iterative reweighted least squares"
@@ -1686,7 +1686,7 @@
     },
     {
       "id": "KQozp2d2dy8",
-      "title": "Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?",
+      "title": "Tự học Bishop PRML (4.3.3, P3): Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?",
       "uploadedAt": 1790197183525,
       "at": [
         "4.3.3 Iterative reweighted least squares"
@@ -1710,7 +1710,7 @@
     },
     {
       "id": "XzhGTA5AeNU",
-      "title": "Tại sao MLE làm norm của W tiến ra vô cực?",
+      "title": "Tự học Bishop PRML (4.3.2, P5): Tại sao MLE làm norm của W tiến ra vô cực?",
       "uploadedAt": 1790117348534,
       "at": [
         "4.3.2 Logistic regression"
@@ -1718,7 +1718,7 @@
     },
     {
       "id": "LNW4K9FY_As",
-      "title": "Learning with me: Maximum Likelihood on Linearly Separable Data ",
+      "title": "Tự học Bishop PRML (4.3.2, P4): Learning with me: Maximum Likelihood on Linearly Separable Data",
       "uploadedAt": 1790112160343,
       "at": [
         "4.3.2 Logistic regression"
@@ -1742,7 +1742,7 @@
     },
     {
       "id": "YN8gyl1HEAA",
-      "title": "Tại sao Logistic Regression chỉ tốn M tham số thay vì M(M+5)/2+1?",
+      "title": "Tự học Bishop PRML (4.3.2, P1): Tại sao Logistic Regression chỉ tốn M tham số thay vì M(M+5)/2+1?",
       "uploadedAt": 1789775417418,
       "at": [
         "4.3.2 Logistic regression"
@@ -1759,7 +1759,7 @@
     },
     {
       "id": "OMWS53GIrUI",
-      "title": "Tại sao nên giả định trực tiếp f(C|x) thay vì ước lượng f(x|C)?",
+      "title": "Tự học Bishop PRML (4.3): Tại sao nên giả định trực tiếp f(C|x) thay vì ước lượng f(x|C)?",
       "uploadedAt": 1789766773670,
       "at": [
         "Section 4.3 Probabilistic Discriminative Models",
@@ -1786,7 +1786,7 @@
     },
     {
       "id": "jbPysqwE8nc",
-      "title": "Vì sao Naive Bayes giảm số tham số từ 2^D xuống D?",
+      "title": "Tự học Bishop PRML (4.2.4): Vì sao Naive Bayes giảm số tham số từ 2^D xuống D?",
       "uploadedAt": 1789678706927,
       "at": [
         "Section 4.2.3 Discrete Features",
@@ -1795,7 +1795,7 @@
     },
     {
       "id": "2Dy41xan6xg",
-      "title": "Vì sao ma trận hiệp phương sai chung Σ bằng S?",
+      "title": "Tự học Bishop PRML (4.2.2, P3): Vì sao ma trận hiệp phương sai chung Σ bằng S?",
       "uploadedAt": 1789610153199,
       "at": [
         "Section 4.2.2 — motivation: likelihood function and parameters",
@@ -1830,7 +1830,7 @@
     },
     {
       "id": "AxZbMJ3AD1E",
-      "title": "Vì sao Least Squares lại cho cùng nghiệm w với Fisher Criterion?",
+      "title": "Tự học Bishop PRML (4.1.5, P1): Vì sao Least Squares lại cho cùng nghiệm w với Fisher Criterion?",
       "uploadedAt": 1788988069347,
       "at": [
         "Section 4.1.5 intro — motivation and target coding scheme",
@@ -1839,7 +1839,7 @@
     },
     {
       "id": "fuo5lM8PyCk",
-      "title": "Làm sao chọn threshold cho Fisher Discriminant nhờ CLT và MLE?",
+      "title": "Tự học Bishop PRML (4.1.4, P3): Làm sao chọn threshold cho Fisher Discriminant nhờ CLT và MLE?",
       "uploadedAt": 1788910581229,
       "at": [
         "Section 4.1.4 — motivation: classification as dimensionality reduction",
@@ -1857,7 +1857,7 @@
     },
     {
       "id": "9rn2c18KCbI",
-      "title": "Tại sao vectơ chiếu w phải song song với đường nối hai tâm?",
+      "title": "Tự học Bishop PRML (4.1.4, P1): Tại sao vectơ chiếu w phải song song với đường nối hai tâm?",
       "uploadedAt": 1788632547156,
       "at": [
         "Section 4.1.4 — motivation: classification as dimensionality reduction",
@@ -1866,7 +1866,7 @@
     },
     {
       "id": "TSv9sh-O1Os",
-      "title": "Vì sao Least Squares phân loại kém do giả định Gaussian?",
+      "title": "Tự học Bishop PRML (4.1.3, P5): Vì sao Least Squares phân loại kém do giả định Gaussian?",
       "uploadedAt": 1788623614956,
       "at": [
         "4.1.3 Least squares for classification"
