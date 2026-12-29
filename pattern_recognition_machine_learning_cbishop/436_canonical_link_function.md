@@ -15,10 +15,10 @@
 | | **Section 4.3.6 — Canonical link functions** · Mục 4.3.6 — Hàm liên kết chính tắc | |
 | 1 | [Section 4.3.6 — motivation and error gradient pattern](#node-tn8x82z)<br><sub>Mục 4.3.6 — động lực và quy luật đạo hàm sai số</sub> |  |
 | | **Exponential family target distribution** · Phân phối của biến mục tiêu trong họ hàm mũ | |
-| 2 | [Exponential family target — setup and conditional mean](#node-tp0pbj6)<br><sub>Biến mục tiêu họ hàm mũ — thiết lập và kỳ vọng có điều kiện</sub> | [▶ Video 1](https://www.youtube.com/watch?v=IGptJPe9ENw)<br><sub>Conditional Mean in Exponential Family — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 2 | [Exponential family target — setup and conditional mean](#node-tp0pbj6)<br><sub>Biến mục tiêu họ hàm mũ — thiết lập và kỳ vọng có điều kiện</sub> | [▶ Video 1](https://www.youtube.com/watch?v=IGptJPe9ENw)<br><sub>Tự học Bishop PRML (4.3.6, P1): Tại sao ET\|η = -s d/dη ln g(η) trong Exponential Family?</sub> |
 | | **Gradient of the log-likelihood function** · Đạo hàm của hàm log-likelihood | |
-| 3 | [Log-likelihood gradient — derivation (1/2): log-likelihood function](#node-94u51hz)<br><sub>Đạo hàm log-likelihood — biến đổi (1/2): hàm log-likelihood</sub> | [▶ Video 2](https://www.youtube.com/watch?v=4_PShg7dBDo)<br><sub>Generalized Linear Models Likelihood — Pattern Recognition Machine Learning_C.Bishop</sub> |
-| 4 | [Log-likelihood gradient — derivation (2/2): chain rule and canonical link](#node-17q6goh)<br><sub>Đạo hàm log-likelihood — biến đổi (2/2): quy tắc dây chuyền và liên kết chính tắc</sub> | [▶ Video 3](https://www.youtube.com/watch?v=K9QxrW2g1z4)<br><sub>Canonical Link Function Gradient — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 3 | [Log-likelihood gradient — derivation (1/2): log-likelihood function](#node-94u51hz)<br><sub>Đạo hàm log-likelihood — biến đổi (1/2): hàm log-likelihood</sub> | [▶ Video 2](https://www.youtube.com/watch?v=4_PShg7dBDo)<br><sub>Tự học Bishop PRML (4.3.6, P2): Cách biến đổi hàm Log-Likelihood theo tham số η trong GLM?</sub> |
+| 4 | [Log-likelihood gradient — derivation (2/2): chain rule and canonical link](#node-17q6goh)<br><sub>Đạo hàm log-likelihood — biến đổi (2/2): quy tắc dây chuyền và liên kết chính tắc</sub> | [▶ Video 3](https://www.youtube.com/watch?v=K9QxrW2g1z4)<br><sub>Tự học Bishop PRML (4.3.6, P3): Vì sao đạo hàm hàm lỗi GLM luôn có dạng (yn - tn)Φn?</sub> |
 
 ---
 
@@ -57,7 +57,7 @@
 > - Sách gốc sử dụng negative log-likelihood (hàm mất mát), do đó gradient đóng góp từ điểm dữ liệu $n$ có dạng $(y_n - t_n)oldsymbol{\phi}_n$. Nếu lấy đạo hàm trực tiếp của log-likelihood thì dấu sẽ ngược lại là $(t_n - y_n)oldsymbol{\phi}_n$.
 > - Về mặt thuật ngữ thống kê tổng quát (GLM), hàm kích hoạt (activation function) thực chất là hàm liên kết nghịch đảo (inverse link function), ánh xạ từ tổ hợp tuyến tính $a = \mathbf{w}^T \boldsymbol{\phi}$ sang kỳ vọng của biến mục tiêu.
 
-**🔗 See also:** [MLE for w — (2/2): gradient and stationary point](./311_maximum_likelihood_and_least_squares.md#node-ogc31vz) · [Error gradient — derivative with respect to weight vectors](./434_multiclass_logistic_regression.md#node-8j52rv4) · [Error function gradient — derivation (2/2)](./432_logistic_regression.md#node-to86xxj)
+**🔗 See also:** [MLE for w — (2/2): gradient and stationary point](./311_maximum_likelihood_and_least_squares.md#node-ogc31vz) · [Error gradient — derivative with respect to weight vectors](./434_multiclass_logistic_regression.md#node-8j52rv4) · [Error function gradient — derivation (2/2)](./432_logistic_regression.md#node-to86xxj) · [3.2 Constructing GLMs *(CS229_Stanford)*](../cs229_stanford/3_generalized_linear_regression.md#node-sx55yiu)
 
 <br>
 
