@@ -22,7 +22,7 @@
 | 5 | [Probabilistic issues — failure to produce valid probabilities](#node-rcpu27f)<br><sub>Vấn đề xác suất — không tạo ra phân phối xác suất hợp lệ</sub> |  |
 | | **Section 4.1.3 — Limitations of least squares** · Mục 4.1.3 — Hạn chế của bình phương tối thiểu | |
 | 6 | [Limitations (1/2) — sensitivity to outliers](#node-juvn8qj)<br><sub>Hạn chế (1/2) — nhạy cảm với điểm ngoại lai</sub> | [▶ Video 4](https://www.youtube.com/watch?v=D1LgZ77Hxgs)<br><sub>Tự học Bishop PRML (4.1.3, P4): Vì sao least squares phạt nặng dự đoán "quá đúng"?</sub> |
-| 7 | [Limitations (2/2) — masking problem and lack of robustness](#node-axnutml)<br><sub>Hạn chế (2/2) — hiện tượng che lấp và thiếu tính vững</sub> | [▶ Video 5](https://www.youtube.com/watch?v=TSv9sh-O1Os)<br><sub>Limitations of Least Squares Classification — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 7 | [Limitations (2/2) — masking problem and lack of robustness](#node-axnutml)<br><sub>Hạn chế (2/2) — hiện tượng che lấp và thiếu tính vững</sub> | [▶ Video 5](https://www.youtube.com/watch?v=TSv9sh-O1Os)<br><sub>Tự học Bishop PRML (4.1.3, P5): Vì sao Least Squares phân loại kém do giả định Gaussian?</sub> |
 
 ---
 
