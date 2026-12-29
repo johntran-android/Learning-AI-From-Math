@@ -13,7 +13,7 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Section 3.5 — Introduction to the evidence approximation** · Mục 3.5 — Mở đầu về xấp xỉ evidence | |
-| 1 | [Section 3.5 — motivation: limitations of fixed hyperparameters in Bayesian regression](#node-b9cf3zb)<br><sub>Mục 3.5 — động lực: giới hạn của siêu tham số cố định trong hồi quy Bayesian</sub> | [▶ Video 1](https://youtu.be/ycaqhgLsrg8)<br><sub>Tại sao không thể tích phân hoàn toàn theo alpha và beta?</sub> |
+| 1 | [Section 3.5 — motivation: limitations of fixed hyperparameters in Bayesian regression](#node-b9cf3zb)<br><sub>Mục 3.5 — động lực: giới hạn của siêu tham số cố định trong hồi quy Bayesian</sub> | [▶ Video 1](https://youtu.be/ycaqhgLsrg8)<br><sub>Tự học Bishop PRML (3.5): Tại sao không thể tích phân hoàn toàn theo alpha và beta?</sub> |
 | | **Evidence approximation framework** · Khuôn khổ xấp xỉ evidence | |
 | 2 | [Evidence framework — step (1/3): fully Bayesian predictive distribution](#node-0sy5yof)<br><sub>Khuôn khổ evidence — bước (1/3): phân phối dự đoán Bayesian đầy đủ</sub> |  |
 | 3 | [Evidence framework — step (2/3): approximation via sharply peaked posterior](#node-emrqua3)<br><sub>Khuôn khổ evidence — bước (2/3): xấp xỉ qua hậu nghiệm có đỉnh nhọn</sub> |  |
