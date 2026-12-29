@@ -16,7 +16,7 @@
 | 1 | [Section 4.5 — motivation: intractability of exact inference](#node-1plrjxe)<br><sub>Mục 4.5 — động lực: tính bất khả thi của suy diễn chính xác</sub> | [▶ Video 1](https://www.youtube.com/watch?v=qsnFuqhhQhI)<br><sub>Tự học Bishop PRML (4.5, P1): Tại sao hàm Sigmoid khiến Bayesian Logistic Regression bị intractable?</sub> |
 | | **Section 4.5.1 — Laplace approximation for posterior distribution** · Mục 4.5.1 — Xấp xỉ Laplace cho phân phối hậu nghiệm | |
 | 2 | [Section 4.5.1 — method (1/2): laplace framework and prior specification](#node-gnv598k)<br><sub>Mục 4.5.1 — phương pháp (1/2): khuôn khổ Laplace và chọn tiên nghiệm</sub> | [▶ Video 2](https://www.youtube.com/watch?v=BOlKZldjLic)<br><sub>Tự học Bishop PRML: Làm sao dùng Laplace Approximation xấp xỉ Posterior trong Logistic Regression?</sub> |
-| 3 | [Section 4.5.1 — method (2/2): posterior Gaussian approximation via MAP](#node-tf9n2kb)<br><sub>Mục 4.5.1 — phương pháp (2/2): xấp xỉ Gauss cho hậu nghiệm qua MAP</sub> | [▶ Video 3](https://www.youtube.com/watch?v=g7UVXPc31tw) · [▶ Video 4](https://www.youtube.com/watch?v=BulxSUVG87E)<br><sub>Gaussian Approximation to Posterior Distribution — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Derive công thức Sn, covariance của Gaussian xấp xỉ Laplace cho phân phối posterior của w (p2)</sub> |
+| 3 | [Section 4.5.1 — method (2/2): posterior Gaussian approximation via MAP](#node-tf9n2kb)<br><sub>Mục 4.5.1 — phương pháp (2/2): xấp xỉ Gauss cho hậu nghiệm qua MAP</sub> | [▶ Video 3](https://www.youtube.com/watch?v=g7UVXPc31tw) · [▶ Video 4](https://www.youtube.com/watch?v=BulxSUVG87E)<br><sub>Tự học Bishop PRML (4.5, P3): Derive Sn, covariance của xấp xỉ Laplace cho posterior của w</sub><br><sub>Tự học Bishop PRML (4.5, P4): Derive Sn, covariance của xấp xỉ Laplace cho posterior của w (tiếp)</sub> |
 
 ---
 
@@ -597,9 +597,9 @@
 >
 > 𝐒N = \[𝐒0⁻¹ + Σi yi(1-yi) ΦiΦiᵀ\]⁻¹ |𝐰=𝐰MAP
 
-📹 Video 1: [Gaussian Approximation to Posterior Distribution — Pattern Recognition Machine Learning_C.Bishop](https://www.youtube.com/watch?v=g7UVXPc31tw)
+📹 Video 1: [Tự học Bishop PRML (4.5, P3): Derive Sn, covariance của xấp xỉ Laplace cho posterior của w](https://www.youtube.com/watch?v=g7UVXPc31tw)
 
-📹 Video 2: [Derive công thức Sn, covariance của Gaussian xấp xỉ Laplace cho phân phối posterior của w (p2)](https://www.youtube.com/watch?v=BulxSUVG87E)
+📹 Video 2: [Tự học Bishop PRML (4.5, P4): Derive Sn, covariance của xấp xỉ Laplace cho posterior của w (tiếp)](https://www.youtube.com/watch?v=BulxSUVG87E)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
