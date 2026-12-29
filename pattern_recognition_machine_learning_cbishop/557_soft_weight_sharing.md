@@ -13,11 +13,11 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Introduction to soft weight sharing** · Mở đầu về chia sẻ trọng số mềm | |
-| 1 | [Introduction — hard versus soft weight sharing](#node-qpm55s6)<br><sub>Mở đầu — chia sẻ trọng số cứng và mềm</sub> | [▶ Video 1](https://www.youtube.com/watch?v=856zuU_VmJg)<br><sub>Tại sao cần để mạng tự học cách chia sẻ trọng số? — Soft Weight Sharing §5.5.7 (phần 1)</sub> |
+| 1 | [Introduction — hard versus soft weight sharing](#node-qpm55s6)<br><sub>Mở đầu — chia sẻ trọng số cứng và mềm</sub> | [▶ Video 1](https://www.youtube.com/watch?v=856zuU_VmJg)<br><sub>Tự học Bishop PRML: Tại sao cần để mạng tự học cách chia sẻ trọng số? — Soft Weight Sharing §5.5.7</sub> |
 | | **Mixture of Gaussians prior** · Tiền nghiệm hỗn hợp Gauss | |
 | 2 | [Mixture prior — weight decay as a Gaussian prior](#node-biftuft)<br><sub>Tiền nghiệm hỗn hợp — suy giảm trọng số dưới dạng tiền nghiệm Gauss</sub> |  |
 | | **Optimization of the regularizer** · Tối ưu hóa số hạng điều hòa | |
-| 3 | [Optimization — derivative with respect to weights](#node-hyin3tw)<br><sub>Tối ưu hóa — đạo hàm theo trọng số</sub> | [▶ Video 2](https://www.youtube.com/watch?v=2aWLf4m1SxY)<br><sub>Soft weight sharing tự động gom cụm trọng số thế nào? (phần 2)</sub> |
+| 3 | [Optimization — derivative with respect to weights](#node-hyin3tw)<br><sub>Tối ưu hóa — đạo hàm theo trọng số</sub> | [▶ Video 2](https://www.youtube.com/watch?v=2aWLf4m1SxY)<br><sub>Tự học Bishop PRML (5.5.7, P2): Soft weight sharing tự động gom cụm trọng số thế nào?</sub> |
 | 4 | [Optimization — derivative with respect to component means](#node-co99q0y)<br><sub>Tối ưu hóa — đạo hàm theo kỳ vọng của thành phần</sub> |  |
 | 5 | [Optimization — softmax parameterization of mixing coefficients](#node-ivqbtiv)<br><sub>Tối ưu hóa — tham số hóa softmax cho các hệ số hỗn hợp</sub> |  |
 
