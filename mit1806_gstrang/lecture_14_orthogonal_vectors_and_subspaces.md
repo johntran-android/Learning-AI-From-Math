@@ -42,7 +42,7 @@
 | 22 | [Fundamental subspaces — geometric view: normal vector and nullspace plane](#node-mp2yafb)<br><sub>Không gian con cơ bản — góc nhìn hình học: pháp tuyến và mặt phẳng null</sub> |  |
 | 23 | [Fundamental subspaces — definition: orthogonal complements in Rⁿ](#node-7q5uw9k)<br><sub>Không gian con cơ bản — định nghĩa: phần bù trực giao trong Rⁿ</sub> |  |
 | | **Motivation for least squares and normal equations** · Động lực cho bình phương tối thiểu và phương trình chuẩn tắc | |
-| 24 | [Normal equations — problem: inconsistent Ax = b when m n](#node-wrqltex)<br><sub>Phương trình chuẩn tắc — vấn đề: ax = b vô nghiệm khi m n</sub> | [▶ Video 3](https://www.youtube.com/watch?v=gkxPk7hBGNE)<br><sub>Khi Ax=b vô nghiệm, điều kiện nào để A^T A khả nghịch?</sub> |
+| 24 | [Normal equations — problem: inconsistent Ax = b when m n](#node-wrqltex)<br><sub>Phương trình chuẩn tắc — vấn đề: ax = b vô nghiệm khi m n</sub> | [▶ Video 3](https://www.youtube.com/watch?v=gkxPk7hBGNE)<br><sub>Tự học MIT 18.06 (Bài 14, P3): Khi Ax=b vô nghiệm, điều kiện nào để A^T A khả nghịch?</sub> |
 | 25 | [Normal equations — why discarding equations is an undesirable strategy](#node-eyrvns1)<br><sub>Phương trình chuẩn tắc — vì sao vứt bớt phương trình là cách tồi</sub> |  |
 | 26 | [Normal equations — properties of AᵀA: square and symmetric](#node-kuaxxp9)<br><sub>Phương trình chuẩn tắc — tính chất của AᵀA: vuông và đối xứng</sub> |  |
 | 27 | [Normal equations — proof: (AᵀA)ᵀ = AᵀA](#node-yqftgl5)<br><sub>Phương trình chuẩn tắc — chứng minh: (AᵀA)ᵀ = AᵀA</sub> |  |
