@@ -14,7 +14,7 @@
 |:-:|:--|:--|
 | | **Generalized linear models** · Mô hình tuyến tính tổng quát | |
 | 1 | [GLM — motivation from conditional normal model](#node-idv2zz5)<br><sub>GLM — động lực từ mô hình chuẩn có điều kiện</sub> |  |
-| 2 | [GLM — three defining components](#node-64gqvcq)<br><sub>GLM — ba thành phần cấu thành</sub> | [▶ Video 1](https://www.youtube.com/watch?v=Ti80vUWcbrA)<br><sub>Vì sao hồi quy logistic và tuyến tính đều là GLM?</sub> |
+| 2 | [GLM — three defining components](#node-64gqvcq)<br><sub>GLM — ba thành phần cấu thành</sub> | [▶ Video 1](https://www.youtube.com/watch?v=Ti80vUWcbrA)<br><sub>Tự học Casella (12.3, P1): Vì sao hồi quy logistic và tuyến tính đều là GLM?</sub> |
 | | **Logistic regression model** · Mô hình hồi quy logistic | |
 | 3 | [Logistic regression — definition via logit link](#node-2jk3h1m)<br><sub>Hồi quy logistic — định nghĩa qua liên kết logit</sub> |  |
 | 4 | [Logistic regression — derivative and monotonicity of π(x)](#node-yvpngir)<br><sub>Hồi quy logistic — đạo hàm và tính đơn điệu của π(x)</sub> |  |
@@ -23,8 +23,8 @@
 | 6 | [Alternative links — probit and other CDF links](#node-7hcnyrb)<br><sub>Hàm liên kết khác — probit và các liên kết dạng CDF</sub> |  |
 | | **Maximum likelihood estimation in logistic regression** · Ước lượng hợp lý cực đại trong hồi quy logistic | |
 | 7 | [Logistic MLE — motivation and comparison with least squares](#node-b0gitdr)<br><sub>MLE logistic — động lực và so sánh với bình phương bé nhất</sub> |  |
-| 8 | [Logistic MLE — likelihood for Bernoulli observations](#node-g8x43qt)<br><sub>MLE logistic — hàm hợp lý cho quan sát Bernoulli</sub> | [▶ Video 3](https://www.youtube.com/watch?v=c7g727RW818)<br><sub>Xây dựng likelihood của Logistics Regression như thế nào? (phần 1)</sub> |
-| 9 | [Logistic MLE — uniqueness and non-existence conditions](#node-k5kkz46)<br><sub>MLE logistic — tính duy nhất và điều kiện vô nghiệm</sub> | [▶ Video 4](https://youtu.be/ciIfBvGwo9w)<br><sub>Vì sao MLE của Logistic Regression không tồn tại với extreme data?</sub> |
+| 8 | [Logistic MLE — likelihood for Bernoulli observations](#node-g8x43qt)<br><sub>MLE logistic — hàm hợp lý cho quan sát Bernoulli</sub> | [▶ Video 3](https://www.youtube.com/watch?v=c7g727RW818)<br><sub>Tự học Casella (12.3, P3): Xây dựng likelihood của Logistics Regression như thế nào?</sub> |
+| 9 | [Logistic MLE — uniqueness and non-existence conditions](#node-k5kkz46)<br><sub>MLE logistic — tính duy nhất và điều kiện vô nghiệm</sub> | [▶ Video 4](https://youtu.be/ciIfBvGwo9w)<br><sub>Tự học Casella (12.3, P4): Vì sao MLE của Logistic Regression không tồn tại với extreme data?</sub> |
 | | **Example 12.3.1 — Challenger O-ring data** · Ví dụ 12.3.1 — Dữ liệu vòng đệm Challenger | |
 | 10 | [Example 12.3.1 — log-likelihood and estimation](#node-z2j5ode)<br><sub>Ví dụ 12.3.1 — hàm log-likelihood và ước lượng</sub> | [▶ Video 5](https://www.youtube.com/watch?v=ep2pXPzn1IQ)<br><sub>Tự học Casella (12.3, P5): Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?</sub> |
 | | **Grouped binomial data** · Dữ liệu nhị thức gộp | |
@@ -133,6 +133,8 @@
 >
 > **💡 Deeper notes**
 > - Về mặt thuật ngữ chuẩn, systematic component (thành phần hệ thống) thường được gọi là linear predictor (bộ dự báo tuyến tính), có đặc trưng cốt lõi là phải 'tuyến tính theo các tham số' (linear in parameters, ví dụ α + βx), thay vì chỉ là một hàm bất kỳ của x.
+
+**🔗 See also:** [3.2 Constructing GLMs *(CS229_Stanford)*](../cs229_stanford/3_generalized_linear_regression.md#node-sx55yiu)
 
 <br>
 
