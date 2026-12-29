@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1798474654497,
+  "publishedAt": 1798535647188,
   "sections": [
     {
       "title": "📋 Overview",
@@ -364,7 +364,7 @@
     },
     {
       "id": "6VEx9tZ_djo",
-      "title": "Phương sai giới hạn vs tiệm cận: vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?",
+      "title": "Tự học Casella (10.1, P3): Vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?",
       "uploadedAt": 1796778653859,
       "at": [
         "10.1 POINT ESTIMATION"
@@ -372,7 +372,7 @@
     },
     {
       "id": "lrqdnM_G9_Q",
-      "title": "Ví dụ 10.1.10: vì sao phương sai của Yn ra vô cùng mà phương sai tiệm cận vẫn bằng 1?",
+      "title": "Tự học Casella (10.1, P4): Vì sao phương sai của Yn vô cùng mà phương sai tiệm cận bằng 1?",
       "uploadedAt": 1796778503436,
       "at": [
         "10.1 POINT ESTIMATION"
@@ -380,7 +380,7 @@
     },
     {
       "id": "3NWxyJ2ZEG8",
-      "title": "Làm sao chứng minh luật Eve Var(X) = E[Var(X|Y)] + Var(E[X|Y])?",
+      "title": "Tự học Casella (4.4, P2): Làm sao chứng minh luật Eve Var(X) = E[Var(X|Y)] + Var(E[X|Y])?",
       "uploadedAt": 1796673909500,
       "at": [
         "4.4 HIERARCHICAL MODEL & MIXTURE DISTRIBUTION"
@@ -396,7 +396,7 @@
     },
     {
       "id": "poSnFMbZrPE",
-      "title": "Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?",
+      "title": "Tự học Casella (10.1, P2): Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?",
       "uploadedAt": 1796577349935,
       "at": [
         "10.1 POINT ESTIMATION"
@@ -420,7 +420,7 @@
     },
     {
       "id": "ciIfBvGwo9w",
-      "title": "Vì sao MLE của Logistic Regression không tồn tại với extreme data?",
+      "title": "Tự học Casella (12.3, P4): Vì sao MLE của Logistic Regression không tồn tại với extreme data?",
       "uploadedAt": 1795824657667,
       "at": [
         "12.3 LOGISTIC REGRESSION"
@@ -428,7 +428,7 @@
     },
     {
       "id": "c7g727RW818",
-      "title": "Xây dựng likelihood của Logistics Regression như thế nào? (phần 1)",
+      "title": "Tự học Casella (12.3, P3): Xây dựng likelihood của Logistics Regression như thế nào?",
       "uploadedAt": 1795655700923,
       "at": [
         "12.3 LOGISTIC REGRESSION"
@@ -444,7 +444,7 @@
     },
     {
       "id": "Ti80vUWcbrA",
-      "title": "Vì sao hồi quy logistic và tuyến tính đều là GLM?",
+      "title": "Tự học Casella (12.3, P1): Vì sao hồi quy logistic và tuyến tính đều là GLM?",
       "uploadedAt": 1795304584598,
       "at": [
         "12.3 LOGISTIC REGRESSION"
@@ -460,7 +460,7 @@
     },
     {
       "id": "K8f2yncHnxg",
-      "title": "Vì sao miền chấp nhận tạo ra khoảng tin cậy cho beta?",
+      "title": "Tự học Casella (11.3, P6): Vì sao miền chấp nhận tạo ra khoảng tin cậy cho beta?",
       "uploadedAt": 1794631750355,
       "at": [
         "11.3 SIMPLE LINEAR REGRESSION"
@@ -624,7 +624,7 @@
     },
     {
       "id": "8oEGxDhqdME",
-      "title": "Vì Sao Trung Bình Mẫu Có Phân Phối Chuẩn N(μ, σ²/n)?",
+      "title": "Tự học Casella (5.3, P1): Vì Sao Trung Bình Mẫu Có Phân Phối Chuẩn N(μ, σ²/n)?",
       "uploadedAt": 1791304434638,
       "at": [
         "5.3 SAMPLING FROM THE NORMAL DISTRIBUTION"
@@ -632,7 +632,7 @@
     },
     {
       "id": "LLi-ShGm1AI",
-      "title": "Vì sao Ȳi. có phân phối n(θi, σ²/ni) trong mô hình ANOVA?",
+      "title": "Tự học Casella (11.1–2, P2): Vì sao Ȳi. có phân phối n(θi, σ²/ni) trong mô hình ANOVA?",
       "uploadedAt": 1791131506962,
       "at": [
         "Section 11.1 — overview of simple linear regression",
@@ -642,7 +642,7 @@
     },
     {
       "id": "iyUvmtl4bpg",
-      "title": "Làm sao đảo Acceptance Region A(θ) thành khoảng tin cậy C(X)?",
+      "title": "Tự học Casella (11.1–2, P1): Làm sao đảo Acceptance Region A(θ) thành khoảng tin cậy C(X)?",
       "uploadedAt": 1790878283466,
       "at": [
         "Section 11.1 — overview of simple linear regression",
@@ -661,7 +661,7 @@
     },
     {
       "id": "UO_2KJVR6fY",
-      "title": "Tại sao nghịch đảo Score Test ra khoảng tin cậy cho p?",
+      "title": "Tự học Casella (10.4, P3): Tại sao nghịch đảo Score Test ra khoảng tin cậy cho p?",
       "uploadedAt": 1790101523675,
       "at": [
         "Section 10.4 intro — motivation for large-sample interval estimation",
@@ -670,7 +670,7 @@
     },
     {
       "id": "OcJDysX87L0",
-      "title": "Cách đảo ngược acceptance region thành khoảng tin cậy cho μ?",
+      "title": "Tự học Casella (9.2, P2): Cách đảo ngược acceptance region thành khoảng tin cậy cho μ?",
       "uploadedAt": 1790009733415,
       "at": [
         "9.2 METHODS OF FINDING INTERVAL ESTIMATORS"
@@ -686,7 +686,7 @@
     },
     {
       "id": "t5L8jQeG_nU",
-      "title": "Cách lập phương trình bậc hai tìm khoảng tin cậy Binomial Score?",
+      "title": "Tự học Casella (10.4, P2): Cách lập phương trình bậc hai tìm khoảng tin cậy Binomial Score?",
       "uploadedAt": 1789746141654,
       "at": [
         "Section 10.4 intro — motivation for large-sample interval estimation",
@@ -704,7 +704,7 @@
     },
     {
       "id": "Z_OW_2fvLbE",
-      "title": "Làm sao xây dựng Generalized Wald Test từ M-estimator?",
+      "title": "Tự học Casella (10.3, P3): Làm sao xây dựng Generalized Wald Test từ M-estimator?",
       "uploadedAt": 1788902153576,
       "at": [
         "Section 10.3.2 — construction of one-sided tests",
@@ -726,7 +726,7 @@
     },
     {
       "id": "UmyowzIGpGE",
-      "title": "Large-Sample Binomial Tests",
+      "title": "Tự học Casella (10.3, P1): Large-Sample Binomial Tests",
       "uploadedAt": 1788452614121,
       "at": [
         "Section 10.3.2 — construction of one-sided tests",
