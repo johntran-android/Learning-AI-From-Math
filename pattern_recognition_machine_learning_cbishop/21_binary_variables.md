@@ -28,7 +28,7 @@
 | 10 | [Posterior and sequential — sequential Bayesian updating](#node-8tz9iz5)<br><sub>Hậu nghiệm và tuần tự — cập nhật Bayes tuần tự</sub> |  |
 | | **Bayesian prediction and asymptotics** · Dự đoán Bayes và tính chất tiệm cận | |
 | 11 | [Bayesian prediction — predictive distribution for new observations](#node-qdnf5ck)<br><sub>Dự đoán Bayes — phân phối dự đoán cho quan sát mới</sub> |  |
-| 12 | [Bayesian prediction — convergence to maximum likelihood estimate](#node-odl8u2x)<br><sub>Dự đoán Bayes — sự hội tụ về ước lượng hợp lý cực đại</sub> | [▶ Video 6](https://www.youtube.com/watch?v=bL84aeeNfUg)<br><sub>Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?</sub> |
+| 12 | [Bayesian prediction — convergence to maximum likelihood estimate](#node-odl8u2x)<br><sub>Dự đoán Bayes — sự hội tụ về ước lượng hợp lý cực đại</sub> | [▶ Video 6](https://www.youtube.com/watch?v=bL84aeeNfUg)<br><sub>Tự học Bishop PRML (2.1, P6): Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?</sub> |
 | 13 | [Bayesian prediction — reduction of posterior variance](#node-e6oik6z)<br><sub>Dự đoán Bayes — sự thu hẹp phương sai hậu nghiệm</sub> |  |
 | | **Frequentist properties of Bayesian estimators** · Tính chất tần suất của ước lượng Bayes | |
 | 14 | [Frequentist properties — law of total expectation](#node-uj4v7gz)<br><sub>Tính chất tần suất — luật kỳ vọng toàn phần</sub> |  |
