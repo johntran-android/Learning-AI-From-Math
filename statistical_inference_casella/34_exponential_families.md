@@ -471,6 +471,8 @@
 >
 > f(x|λ) = I(-inf, inf)(x) h(x) c(λ) exp { Σi wi(λ)ti(x) }
 
+**🔗 See also:** [Chapter 3 Generalized Linear Models *(CS229_Stanford)*](../cs229_stanford/3_generalized_linear_regression.md#node-tr0tn5d)
+
 <br>
 
 <a id="node-iid8zor"></a>
