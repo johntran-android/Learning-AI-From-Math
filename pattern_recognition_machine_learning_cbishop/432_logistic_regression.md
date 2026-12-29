@@ -13,14 +13,14 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Section 4.3.2 — Logistic regression model** · Mục 4.3.2 — Mô hình hồi quy logistic | |
-| 1 | [Logistic regression — definition and motivation](#node-oyj7m7j)<br><sub>Hồi quy logistic — định nghĩa và động lực</sub> | [▶ Video 1](https://www.youtube.com/watch?v=YN8gyl1HEAA)<br><sub>4.3.2 Logistic Regression — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 1 | [Logistic regression — definition and motivation](#node-oyj7m7j)<br><sub>Hồi quy logistic — định nghĩa và động lực</sub> | [▶ Video 1](https://www.youtube.com/watch?v=YN8gyl1HEAA)<br><sub>Tự học Bishop PRML (4.3.2, P1): Tại sao Logistic Regression chỉ tốn M tham số thay vì M(M+5)/2+1?</sub> |
 | | **Derivative of the logistic sigmoid** · Đạo hàm của hàm sigmoid logistic | |
 | 2 | [Sigmoid derivative — proof](#node-5dukhnc)<br><sub>Đạo hàm sigmoid — chứng minh</sub> | [▶ Video 2](https://www.youtube.com/watch?v=W4pQ_271eXE)<br><sub>Tự học Bishop PRML (4.3.2, P2): Tại sao đạo hàm hàm Sigmoid lại bằng σ(1 - σ)?</sub> |
 | | **Error function and gradient for logistic regression** · Hàm lỗi và gradient cho hồi quy logistic | |
 | 3 | [Error function gradient — motivation and setup (1/2)](#node-gvw6cdv)<br><sub>Gradient hàm lỗi — động lực và thiết lập (1/2)</sub> | [▶ Video 3](https://www.youtube.com/watch?v=IJMvYy5NB-k)<br><sub>Tự học Bishop PRML (4.3.2, P3): Tại sao Cross-Entropy Loss thực chất là Negative Log-Likelihood?</sub> |
 | 4 | [Error function gradient — derivation (2/2)](#node-to86xxj)<br><sub>Gradient hàm lỗi — đạo hàm chi tiết (2/2)</sub> |  |
 | | **Linearly separable data in logistic regression** · Dữ liệu phân tách tuyến tính trong hồi quy logistic | |
-| 5 | [Linearly separable data — overfitting under MLE (Exercise 4.14)](#node-kdbn2hb)<br><sub>Dữ liệu phân tách tuyến tính — quá khớp theo MLE (Bài tập 4.14)</sub> | [▶ Video 4](https://www.youtube.com/watch?v=LNW4K9FY_As) · [▶ Video 5](https://www.youtube.com/watch?v=XzhGTA5AeNU)<br><sub>Maximum Likelihood on Linearly Separable Data — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Tại sao MLE làm norm của W tiến ra vô cực?</sub> |
+| 5 | [Linearly separable data — overfitting under MLE (Exercise 4.14)](#node-kdbn2hb)<br><sub>Dữ liệu phân tách tuyến tính — quá khớp theo MLE (Bài tập 4.14)</sub> | [▶ Video 4](https://www.youtube.com/watch?v=LNW4K9FY_As) · [▶ Video 5](https://www.youtube.com/watch?v=XzhGTA5AeNU)<br><sub>Tự học Bishop PRML (4.3.2, P4): Learning with me: Maximum Likelihood on Linearly Separable Data</sub><br><sub>Tự học Bishop PRML (4.3.2, P5): Tại sao MLE làm norm của W tiến ra vô cực?</sub> |
 
 ---
 
@@ -695,9 +695,9 @@
 >
 > Cuối cùng, ông nói sơ ta có thể giải quyết vấn đề này thông qua việc thay vì đi tìm MLE của 𝐰, ta sẽ tìm MAP tức là maximum posterior. Còn nhớ, đây chính là cách làm theo trường phái Bayes (thật ra là cách làm Bayes nửa mùa: trong đó ta coi 𝐰 như random variable, chọn priori và đi xây dựng posteriori của nó, tức f(𝐰|data), sau đó lấy 𝐰 có posterior lớn nhất) và cái này cũng tương đương với việc add thêm regularization term vào cross entropy error function.
 
-📹 Video 1: [Maximum Likelihood on Linearly Separable Data — Pattern Recognition Machine Learning_C.Bishop](https://www.youtube.com/watch?v=LNW4K9FY_As)
+📹 Video 1: [Tự học Bishop PRML (4.3.2, P4): Learning with me: Maximum Likelihood on Linearly Separable Data](https://www.youtube.com/watch?v=LNW4K9FY_As)
 
-📹 Video 2: [Tại sao MLE làm norm của W tiến ra vô cực?](https://www.youtube.com/watch?v=XzhGTA5AeNU)
+📹 Video 2: [Tự học Bishop PRML (4.3.2, P5): Tại sao MLE làm norm của W tiến ra vô cực?](https://www.youtube.com/watch?v=XzhGTA5AeNU)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
