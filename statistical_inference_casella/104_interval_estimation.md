@@ -23,8 +23,8 @@
 | 5 | [Score intervals — definition and asymptotic normality](#node-k8b5j5h)<br><sub>Khoảng score — định nghĩa và tính chuẩn tiệm cận</sub> |  |
 | 6 | [Score intervals — asymptotic optimality property](#node-ggsgt5l)<br><sub>Khoảng score — tính tối ưu tiệm cận</sub> |  |
 | | **Example 10.4.2 — Binomial score interval** · Ví dụ 10.4.2 — Khoảng score nhị thức | |
-| 7 | [Example 10.4.2 — score statistic derivation for binomial](#node-xi6jvh6)<br><sub>Ví dụ 10.4.2 — đạo hàm thống kê score cho phân phối nhị thức</sub> | [▶ Video 2](https://www.youtube.com/watch?v=t5L8jQeG_nU)<br><sub>Example 10.4.2 Binomial Score Interval — Statistical Inference - Casella</sub> |
-| 8 | [Example 10.4.2 — inverting the score test to obtain the interval](#node-9xoyatw)<br><sub>Ví dụ 10.4.2 — nghịch đảo kiểm định score để tìm khoảng tin cậy</sub> | [▶ Video 3](https://www.youtube.com/watch?v=UO_2KJVR6fY)<br><sub>Inverting the Score Statistic — Statistical Inference - Casella</sub> |
+| 7 | [Example 10.4.2 — score statistic derivation for binomial](#node-xi6jvh6)<br><sub>Ví dụ 10.4.2 — đạo hàm thống kê score cho phân phối nhị thức</sub> | [▶ Video 2](https://www.youtube.com/watch?v=t5L8jQeG_nU)<br><sub>Tự học Casella (10.4, P2): Cách lập phương trình bậc hai tìm khoảng tin cậy Binomial Score?</sub> |
+| 8 | [Example 10.4.2 — inverting the score test to obtain the interval](#node-9xoyatw)<br><sub>Ví dụ 10.4.2 — nghịch đảo kiểm định score để tìm khoảng tin cậy</sub> | [▶ Video 3](https://www.youtube.com/watch?v=UO_2KJVR6fY)<br><sub>Tự học Casella (10.4, P3): Tại sao nghịch đảo Score Test ra khoảng tin cậy cho p?</sub> |
 | | **Likelihood ratio confidence intervals** · Khoảng tin cậy dựa trên tỉ số hợp lý | |
 | 9 | [LRT intervals — construction by inverting the likelihood ratio test](#node-025zirs)<br><sub>Khoảng LRT — cách xây dựng bằng nghịch đảo kiểm định tỉ số hợp lý</sub> |  |
 | | **Subsection 10.4.2 — Other large-sample intervals** · Mục 10.4.2 — Các khoảng tin cậy mẫu lớn khác | |
