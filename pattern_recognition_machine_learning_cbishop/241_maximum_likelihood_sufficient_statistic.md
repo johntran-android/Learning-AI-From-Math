@@ -12,7 +12,7 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [2.4.1 Maximum likelihood & sufficient statistic](#node-niekuox) | [▶ Video 1](https://www.youtube.com/watch?v=87DFX_8wgPE) |
+| 1 | [2.4.1 Maximum likelihood & sufficient statistic](#node-niekuox) | [▶ Video 1](https://www.youtube.com/watch?v=87DFX_8wgPE)<br><sub>Tự học Bishop PRML (2.4.1): Tại sao -∇ln g(η) lại bằng Eu(x) trong Exponential Family?</sub> |
 | | **Moments of the exponential family** · Các mô-men của họ phân phối mũ | |
 | 2 | [Moments of exponential family — motivation](#node-z1b3dzz)<br><sub>Mô-men của họ phân phối mũ — động lực</sub> |  |
 | | **Maximum likelihood and sufficient statistics** · Hợp lý cực đại và thống kê đủ | |
