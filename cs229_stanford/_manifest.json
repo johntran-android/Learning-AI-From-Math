@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1798507148650,
+  "publishedAt": 1798536325291,
   "sections": [
     {
       "title": "📋 Overview",
@@ -38,7 +38,7 @@
   "videos": [
     {
       "id": "Y9o39MwRPgE",
-      "title": "Làm sao suy ra hồi quy tuyến tính và logistic từ GLM?",
+      "title": "Tự học CS229 (3, P2): Làm sao suy ra hồi quy tuyến tính và logistic từ GLM?",
       "uploadedAt": 1798505887427,
       "at": [
         "3.2 Constructing GLMs",
@@ -48,7 +48,7 @@
     },
     {
       "id": "Ix1nGyr6gm4",
-      "title": "Làm sao đưa phân phối chuẩn và Bernoulli về họ hàm mũ?",
+      "title": "Tự học CS229 (3, P1): Làm sao đưa phân phối chuẩn và Bernoulli về họ hàm mũ?",
       "uploadedAt": 1798486450604,
       "at": [
         "Chapter 3 Generalized Linear Models",
