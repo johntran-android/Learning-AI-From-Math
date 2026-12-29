@@ -16,7 +16,7 @@
 |:-:|:--|:--|
 | | **Projection onto a line** · Hình chiếu lên đường thẳng | |
 | 1 | [Projection onto line — introduction](#node-wv5up5i)<br><sub>Chiếu lên đường thẳng — mở đầu</sub> |  |
-| 2 | [Projection onto line — problem formulation](#node-lzzbmqo)<br><sub>Chiếu lên đường thẳng — đặt bài toán</sub> | [▶ Video 1](https://www.youtube.com/watch?v=N3lyFCha--0)<br><sub>Chiếu lên 1D subspace span{a}. Vì sao ma trận chiếu luôn đối xứng và có P² = P?</sub> |
+| 2 | [Projection onto line — problem formulation](#node-lzzbmqo)<br><sub>Chiếu lên đường thẳng — đặt bài toán</sub> | [▶ Video 1](https://www.youtube.com/watch?v=N3lyFCha--0)<br><sub>Tự học MIT 18.06: Chiếu lên 1D subspace span{a}. Vì sao ma trận chiếu luôn đối xứng và có P² = P?</sub> |
 | 3 | [Projection onto line — setup p = xa and error e](#node-ztclrq9)<br><sub>Chiếu lên đường thẳng — thiết lập p = xa và sai số e</sub> |  |
 | 4 | [Projection onto line — orthogonality condition aᵀe = 0](#node-624nhj2)<br><sub>Chiếu lên đường thẳng — điều kiện trực giao aᵀe = 0</sub> |  |
 | 5 | [Projection onto line — deriving scalar equation](#node-h9vivir)<br><sub>Chiếu lên đường thẳng — biến đổi phương trình vô hướng</sub> |  |
@@ -32,7 +32,7 @@
 | 14 | [1D projection matrix — idempotence property P² = P](#node-eo7tabw)<br><sub>Ma trận chiếu 1D — tính lũy đẳng P² = P</sub> |  |
 | 15 | [1D projection matrix — summary of properties](#node-ltdmtzs)<br><sub>Ma trận chiếu 1D — tóm tắt hai tính chất</sub> |  |
 | | **Motivation: solving Ax = b via projection** · Động lực: giải hệ Ax = b bằng phép chiếu | |
-| 16 | [Projection motivation — resolving unsolvable systems Ax = b](#node-pdkvpdd)<br><sub>Động lực phép chiếu — xử lý hệ vô nghiệm Ax = b</sub> | [▶ Video 2](https://www.youtube.com/watch?v=GaugfLdPv3I)<br><sub>Làm sao tìm ma trận chiếu lên không gian cột C(A)?</sub> |
+| 16 | [Projection motivation — resolving unsolvable systems Ax = b](#node-pdkvpdd)<br><sub>Động lực phép chiếu — xử lý hệ vô nghiệm Ax = b</sub> | [▶ Video 2](https://www.youtube.com/watch?v=GaugfLdPv3I)<br><sub>Tự học MIT 18.06 (Bài 15, P2): Làm sao tìm ma trận chiếu lên không gian cột C(A)?</sub> |
 | 17 | [Projection motivation — moving from 1D to higher dimensions](#node-katlkhi)<br><sub>Động lực phép chiếu — mở rộng từ 1 chiều lên nhiều chiều</sub> |  |
 | 18 | [Projection motivation — projecting vector b onto a plane](#node-eb13jz9)<br><sub>Động lực phép chiếu — chiếu vectơ b lên một mặt phẳng</sub> |  |
 | 19 | [Projection motivation — plane as column space C(A)](#node-ay9m7hh)<br><sub>Động lực phép chiếu — mặt phẳng là không gian cột C(A)</sub> |  |
@@ -52,7 +52,7 @@
 | | **Projection matrix P = A(AᵀA)⁻¹Aᵀ** · Ma trận chiếu P = A(AᵀA)⁻¹Aᵀ | |
 | 32 | [Projection matrix — solutions for x̂ and p](#node-73wd1s0)<br><sub>Ma trận chiếu — nghiệm x̂ và công thức hình chiếu p</sub> |  |
 | 33 | [Projection matrix — formula P = A(AᵀA)⁻¹Aᵀ](#node-e4ftlh2)<br><sub>Ma trận chiếu — công thức P = A(AᵀA)⁻¹Aᵀ</sub> |  |
-| 34 | [Projection matrix — false simplification when A is rectangular](#node-n45i2ju)<br><sub>Ma trận chiếu — sai lầm rút gọn khi A không vuông</sub> | [▶ Video 3](https://www.youtube.com/watch?v=PCZ6P7Jpni4)<br><sub>Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?</sub> |
+| 34 | [Projection matrix — false simplification when A is rectangular](#node-n45i2ju)<br><sub>Ma trận chiếu — sai lầm rút gọn khi A không vuông</sub> | [▶ Video 3](https://www.youtube.com/watch?v=PCZ6P7Jpni4)<br><sub>Tự học MIT 18.06 (Bài 15, P3): Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?</sub> |
 | 35 | [Projection matrix — column space when A is square invertible](#node-qiqdgem)<br><sub>Ma trận chiếu — không gian cột khi A vuông và khả nghịch</sub> |  |
 | 36 | [Projection matrix — P = I for full space projection](#node-b7ooxnt)<br><sub>Ma trận chiếu — P = I khi chiếu lên toàn bộ không gian</sub> |  |
 | 37 | [Projection matrix — condition for P = I versus subspace](#node-v5ijbff)<br><sub>Ma trận chiếu — điều kiện P = I so với chiếu lên không gian con</sub> |  |
