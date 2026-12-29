@@ -12,8 +12,8 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Chapter 3 Generalized Linear Models](#node-tr0tn5d) | [▶ Video 1](https://youtu.be/Ix1nGyr6gm4)<br><sub>Làm sao đưa phân phối chuẩn và Bernoulli về họ hàm mũ?</sub> |
-| 2 | [3.2 Constructing GLMs](#node-sx55yiu) | [▶ Video 2](https://www.youtube.com/watch?v=Y9o39MwRPgE)<br><sub>Làm sao suy ra hồi quy tuyến tính và logistic từ GLM?</sub> |
+| 1 | [Chapter 3 Generalized Linear Models](#node-tr0tn5d) | [▶ Video 1](https://youtu.be/Ix1nGyr6gm4)<br><sub>Tự học CS229 (3, P1): Làm sao đưa phân phối chuẩn và Bernoulli về họ hàm mũ?</sub> |
+| 2 | [3.2 Constructing GLMs](#node-sx55yiu) | [▶ Video 2](https://www.youtube.com/watch?v=Y9o39MwRPgE)<br><sub>Tự học CS229 (3, P2): Làm sao suy ra hồi quy tuyến tính và logistic từ GLM?</sub> |
 | 3 | [Section 3.2.1 Ordinary Least Squares](#node-vvny8h9) |  |
 
 ---
