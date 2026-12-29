@@ -16,9 +16,9 @@
 | 1 | [Section 16.3 — motivation: indefinite KKT matrix and iterative approaches](#node-fyrr63y)<br><sub>Mục 16.3 — động lực: tính không xác định dương của hệ KKT và hướng tiếp cận</sub> |  |
 | | **CG applied to the reduced system** · Áp dụng CG cho hệ thu gọn | |
 | 2 | [Reduced CG — derivation: null-space formulation for x_z](#node-3dvcjcc)<br><sub>CG hệ thu gọn — thiết lập: biểu diễn bài toán theo không gian hạt nhân cho x_z</sub> | [▶ Video 1](https://www.youtube.com/watch?v=tsJJKkj2SoU)<br><sub>Tự học Nocedal (16.3, P1): Làm sao dùng thuật toán CG giải hệ thu gọn của QP?</sub> |
-| 3 | [The Projected CG Method](#node-jo0nhtl) | [▶ Video 2](https://www.youtube.com/watch?v=5bPRwGjoTIs)<br><sub>Làm sao projected CG tìm x mà không cần ma trận Z?</sub> |
+| 3 | [The Projected CG Method](#node-jo0nhtl) | [▶ Video 2](https://www.youtube.com/watch?v=5bPRwGjoTIs)<br><sub>Tự học Nocedal (16.3, P2): Làm sao projected CG tìm x mà không cần ma trận Z?</sub> |
 | 4 | [Properties of Algorithm 16.2](#node-v2r666w) |  |
-| 5 | [Normal Equations Projection Approach](#node-9cs67rr) | [▶ Video 3](https://www.youtube.com/watch?v=KLadjw4g5PM)<br><sub>Làm sao cập nhật vector g mà không cần ma trận Z?</sub> |
+| 5 | [Normal Equations Projection Approach](#node-9cs67rr) | [▶ Video 3](https://www.youtube.com/watch?v=KLadjw4g5PM)<br><sub>Tự học Nocedal (16.3, P3): Làm sao cập nhật vector g mà không cần ma trận Z?</sub> |
 | 6 | [Augmented System Approach](#node-nix77j5) | [▶ Video 4](https://www.youtube.com/watch?v=tXpG4aCe6wE)<br><sub>Tự học Nocedal (16.3, P4): Làm sao cập nhật vectơ g mà không cần ma trận Z?</sub> |
 
 ---
