@@ -13,11 +13,11 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Section 4.1.4 — Dimensionality reduction perspective** · Mục 4.1.4 — Góc nhìn giảm số chiều | |
-| 1 | [Section 4.1.4 — motivation: classification as dimensionality reduction](#node-kvwpq0a)<br><sub>Mục 4.1.4 — động lực: phân lớp dưới góc nhìn giảm số chiều</sub> | [▶ Video 1](https://www.youtube.com/watch?v=9rn2c18KCbI)<br><sub>Fisher's Linear Discriminant — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 1 | [Section 4.1.4 — motivation: classification as dimensionality reduction](#node-kvwpq0a)<br><sub>Mục 4.1.4 — động lực: phân lớp dưới góc nhìn giảm số chiều</sub> | [▶ Video 1](https://www.youtube.com/watch?v=9rn2c18KCbI)<br><sub>Tự học Bishop PRML (4.1.4, P1): Tại sao vectơ chiếu w phải song song với đường nối hai tâm?</sub> |
 | | **Fisher's criterion** · Tiêu chuẩn Fisher | |
 | 2 | [Fisher criterion — motivation: between-class distance versus within-class variance](#node-vhsr51g)<br><sub>Tiêu chuẩn Fisher — động lực: khoảng cách giữa các lớp và phương sai nội lớp</sub> | [▶ Video 2](https://www.youtube.com/watch?v=XWXHBKtAWK0)<br><sub>Tự học Bishop PRML (4.1.4, P2): Vì sao hướng tối ưu w của Fisher là Sw⁻¹(m2 - m1)?</sub> |
 | | **Threshold selection for classification** · Chọn ngưỡng quyết định | |
-| 3 | [Threshold selection — method: gaussian modeling of 1D projected data](#node-6pxgyiw)<br><sub>Chọn ngưỡng — cách: mô hình hóa Gauss cho dữ liệu chiếu 1 chiều</sub> | [▶ Video 3](https://www.youtube.com/watch?v=fuo5lM8PyCk)<br><sub>Fisher's Linear Discriminant Projection — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 3 | [Threshold selection — method: gaussian modeling of 1D projected data](#node-6pxgyiw)<br><sub>Chọn ngưỡng — cách: mô hình hóa Gauss cho dữ liệu chiếu 1 chiều</sub> | [▶ Video 3](https://www.youtube.com/watch?v=fuo5lM8PyCk)<br><sub>Tự học Bishop PRML (4.1.4, P3): Làm sao chọn threshold cho Fisher Discriminant nhờ CLT và MLE?</sub> |
 
 ---
 
