@@ -29,7 +29,7 @@
 | 9 | [ANOVA assumptions — variance homogeneity, transformation, and robustness](#node-cdum9ns)<br><sub>Giả định ANOVA — tính đồng nhất phương sai, biến đổi và độ bền vững</sub> |  |
 | | **Section 11.2 — The classic ANOVA hypothesis** · Mục 11.2 — Giả thuyết ANOVA cổ điển | |
 | 10 | [ANOVA hypothesis — null hypothesis and testing versus estimation](#node-lcqp7ha)<br><sub>Giả thuyết ANOVA — giả thuyết không và so sánh kiểm định với ước lượng</sub> |  |
-| 11 | [ANOVA hypothesis — test inversion for confidence regions](#node-5s0xpks)<br><sub>Giả thuyết ANOVA — đảo ngược kiểm định để tìm vùng tin cậy</sub> | [▶ Video 1](https://www.youtube.com/watch?v=iyUvmtl4bpg)<br><sub>Inverting Tests for Confidence Regions — Statistical Inference - Casella</sub> |
+| 11 | [ANOVA hypothesis — test inversion for confidence regions](#node-5s0xpks)<br><sub>Giả thuyết ANOVA — đảo ngược kiểm định để tìm vùng tin cậy</sub> | [▶ Video 1](https://www.youtube.com/watch?v=iyUvmtl4bpg)<br><sub>Tự học Casella (11.1–2, P1): Làm sao đảo Acceptance Region A(θ) thành khoảng tin cậy C(X)?</sub> |
 | 12 | [ANOVA hypothesis — decomposing hypotheses via union-intersection](#node-nxn6q1i)<br><sub>Giả thuyết ANOVA — phân rã giả thuyết bằng phương pháp hợp-giao</sub> |  |
 | | **Definition 11.2.4 & Theorem 11.2.5 — Contrasts** · Định nghĩa 11.2.4 & Định lý 11.2.5 — Tương phản (contrasts) | |
 | 13 | [Definition 11.2.4 — definition of parameter contrasts](#node-ib6av8x)<br><sub>Định nghĩa 11.2.4 — định nghĩa tổ hợp tương phản</sub> |  |
@@ -37,7 +37,7 @@
 | 15 | [Theorem 11.2.5 — expressing ANOVA hypotheses via contrasts](#node-tfggl48)<br><sub>Định lý 11.2.5 — biểu diễn giả thuyết ANOVA qua các tương phản</sub> |  |
 | | **Theorem 11.2.6 — Inference for linear combinations of means** · Định lý 11.2.6 — Suy luận cho tổ hợp tuyến tính các giá trị trung bình | |
 | 16 | [Theorem 11.2.6 — motivation for linear combinations of means](#node-k4sw356)<br><sub>Định lý 11.2.6 — động lực nghiên cứu tổ hợp tuyến tính các trung bình</sub> |  |
-| 17 | [Theorem 11.2.6 — normality of cell means and linear combinations](#node-tp60spi)<br><sub>Định lý 11.2.6 — tính chuẩn của trung bình mẫu từng nhóm và tổ hợp tuyến tính</sub> | [▶ Video 2](https://www.youtube.com/watch?v=LLi-ShGm1AI)<br><sub>Oneway ANOVA Assumptions — Statistical Inference - Casella</sub> |
+| 17 | [Theorem 11.2.6 — normality of cell means and linear combinations](#node-tp60spi)<br><sub>Định lý 11.2.6 — tính chuẩn của trung bình mẫu từng nhóm và tổ hợp tuyến tính</sub> | [▶ Video 2](https://www.youtube.com/watch?v=LLi-ShGm1AI)<br><sub>Tự học Casella (11.1–2, P2): Vì sao Ȳi. có phân phối n(θi, σ²/ni) trong mô hình ANOVA?</sub> |
 | 18 | [Theorem 11.2.6 — pooled variance estimator and Student t distribution](#node-680r0w1)<br><sub>Định lý 11.2.6 — ước lượng phương sai gộp và phân phối Student t</sub> | [▶ Video 3](https://www.youtube.com/watch?v=ecVQI3CJzPc)<br><sub>Tự học Casella (11.1–2, P3): Vì sao thống kê ANOVA với S²_p tuân theo phân phối t bậc N-k?</sub> |
 | 19 | [Theorem 11.2.6 — deriving the t-test via likelihood ratio test](#node-gjyj05b)<br><sub>Định lý 11.2.6 — dẫn xuất kiểm định t bằng phương pháp tỷ số hợp lý</sub> | [▶ Video 4](https://www.youtube.com/watch?v=7zjlggrD-iQ)<br><sub>Tự học Casella (11.1–2, P4): Làm sao dẫn xuất quy tắc t-test từ Likelihood Ratio Test?</sub> |
 | 20 | [Theorem 11.2.6 — size alpha test for linear combinations of means](#node-a1xjk4i)<br><sub>Định lý 11.2.6 — kiểm định kích thước alpha cho tổ hợp tuyến tính trung bình</sub> |  |
