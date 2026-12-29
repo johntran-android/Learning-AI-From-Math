@@ -14,9 +14,9 @@
 |:-:|:--|:--|
 | | **Newton-Raphson for linear regression** · Phương pháp Newton-Raphson cho hồi quy tuyến tính | |
 | 1 | [Newton-Raphson for linear regression — motivation: quadratic log-likelihood](#node-q3zyd3g)<br><sub>Newton-Raphson cho hồi quy tuyến tính — động lực: hàm log-likelihood bậc hai</sub> | [▶ Video 1](https://www.youtube.com/watch?v=yOm1k_DQ3K0)<br><sub>Tự học Bishop PRML (4.3.3, P1): Tại sao bước lặp Newton dùng xấp xỉ bậc hai cục bộ?</sub> |
-| 2 | [Newton-Raphson for linear regression — derivation: gradient, Hessian, and exact solution](#node-m7p2qhb)<br><sub>Newton-Raphson cho hồi quy tuyến tính — biến đổi: gradient, Hessian và nghiệm chính xác</sub> | [▶ Video 2](https://www.youtube.com/watch?v=kI2yukn25aQ) · [▶ Video 3](https://www.youtube.com/watch?v=KQozp2d2dy8)<br><sub>Tự học Bishop PRML (4.3.3, P2): Cách tự derive gradient và Hessian của hàm quadratic</sub><br><sub>Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?</sub> |
+| 2 | [Newton-Raphson for linear regression — derivation: gradient, Hessian, and exact solution](#node-m7p2qhb)<br><sub>Newton-Raphson cho hồi quy tuyến tính — biến đổi: gradient, Hessian và nghiệm chính xác</sub> | [▶ Video 2](https://www.youtube.com/watch?v=kI2yukn25aQ) · [▶ Video 3](https://www.youtube.com/watch?v=KQozp2d2dy8)<br><sub>Tự học Bishop PRML (4.3.3, P2): Cách tự derive gradient và Hessian của hàm quadratic</sub><br><sub>Tự học Bishop PRML (4.3.3, P3): Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?</sub> |
 | | **IRLS for logistic regression** · Phương pháp IRLS cho hồi quy logistic | |
-| 3 | [IRLS for logistic regression — derivation (1/2): gradient and Hessian](#node-7nipjyu)<br><sub>IRLS cho hồi quy logistic — biến đổi (1/2): gradient và ma trận Hessian</sub> | [▶ Video 4](https://www.youtube.com/watch?v=FZ8WIyEcWwk)<br><sub>Hessian for Logistic Regression — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 3 | [IRLS for logistic regression — derivation (1/2): gradient and Hessian](#node-7nipjyu)<br><sub>IRLS cho hồi quy logistic — biến đổi (1/2): gradient và ma trận Hessian</sub> | [▶ Video 4](https://www.youtube.com/watch?v=FZ8WIyEcWwk)<br><sub>Tự học Bishop PRML (4.3.3, P4): Mẹo dùng vi phân vector tìm Hessian của Logistic Regression</sub> |
 | 4 | [IRLS for logistic regression — derivation (2/2): update formula and weighted least squares](#node-4xxpqnw)<br><sub>IRLS cho hồi quy logistic — biến đổi (2/2): công thức cập nhật và bình phương tối thiểu có trọng số</sub> | [▶ Video 5](https://www.youtube.com/watch?v=OefUwDAl93Q)<br><sub>Tự học Bishop PRML: Tại sao Newton-Raphson trong Logistic Regression lại ra Weighted Least Squares?</sub> |
 | | **Interpretation of IRLS** · Bản chất và ý nghĩa của IRLS | |
 | 5 | [Interpretation of IRLS — meaning: connection to weighted least squares with unequal variances](#node-2ut4slh)<br><sub>Ý nghĩa của IRLS — ý nghĩa: mối liên hệ với bình phương tối thiểu có phương sai khác nhau</sub> | [▶ Video 6](https://www.youtube.com/watch?v=uW9swHIgaPw)<br><sub>Tự học Bishop PRML (4.3.3, P6): Vì sao nghiệm IRLS lại có dạng Weighted Least Squares?</sub> |
@@ -427,7 +427,7 @@
 
 📹 Video 1: [Tự học Bishop PRML (4.3.3, P2): Cách tự derive gradient và Hessian của hàm quadratic](https://www.youtube.com/watch?v=kI2yukn25aQ)
 
-📹 Video 2: [Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?](https://www.youtube.com/watch?v=KQozp2d2dy8)
+📹 Video 2: [Tự học Bishop PRML (4.3.3, P3): Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?](https://www.youtube.com/watch?v=KQozp2d2dy8)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
