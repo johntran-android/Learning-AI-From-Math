@@ -12,7 +12,7 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 5.7.2 Hyperparameter Optimization](#node-lp5frz3) | [▶ Video 1](https://www.youtube.com/watch?v=FXZJdWvYTa4) · [▶ Video 2](https://www.youtube.com/watch?v=zN8OKJaXohE)<br><sub>Tự học Bishop PRML (5.7.2, P1): Tại sao tính model evidence phải tích phân qua trọng số w?</sub><br><sub>Dùng xấp xỉ Laplace để tính model evidence như thế nào?</sub> |
+| 1 | [Section 5.7.2 Hyperparameter Optimization](#node-lp5frz3) | [▶ Video 1](https://www.youtube.com/watch?v=FXZJdWvYTa4) · [▶ Video 2](https://www.youtube.com/watch?v=zN8OKJaXohE)<br><sub>Tự học Bishop PRML (5.7.2, P1): Tại sao tính model evidence phải tích phân qua trọng số w?</sub><br><sub>Tự học Bishop PRML (5.7.2, P2): Dùng xấp xỉ Laplace để tính model evidence như thế nào?</sub> |
 | 2 | [Evidence Framework Alpha Estimation](#node-y03z4dg) |  |
 
 ---
@@ -248,7 +248,7 @@
 
 📹 Video 1: [Tự học Bishop PRML (5.7.2, P1): Tại sao tính model evidence phải tích phân qua trọng số w?](https://www.youtube.com/watch?v=FXZJdWvYTa4)
 
-📹 Video 2: [Dùng xấp xỉ Laplace để tính model evidence như thế nào?](https://www.youtube.com/watch?v=zN8OKJaXohE)
+📹 Video 2: [Tự học Bishop PRML (5.7.2, P2): Dùng xấp xỉ Laplace để tính model evidence như thế nào?](https://www.youtube.com/watch?v=zN8OKJaXohE)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
