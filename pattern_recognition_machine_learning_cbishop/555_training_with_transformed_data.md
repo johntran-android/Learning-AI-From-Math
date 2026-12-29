@@ -13,7 +13,7 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Transformed data error function** · Hàm sai số với dữ liệu biến đổi | |
-| 1 | [Transformed error — infinite data limit formulation](#node-gy33med)<br><sub>Sai số biến đổi — thiết lập trong giới hạn dữ liệu vô hạn</sub> | [▶ Video 1](https://www.youtube.com/watch?v=g_7hFLLIgX4)<br><sub>Vì sao data augmentation tương đương tangent propagation?</sub> |
+| 1 | [Transformed error — infinite data limit formulation](#node-gy33med)<br><sub>Sai số biến đổi — thiết lập trong giới hạn dữ liệu vô hạn</sub> | [▶ Video 1](https://www.youtube.com/watch?v=g_7hFLLIgX4)<br><sub>Tự học Bishop PRML (5.5.5): Vì sao data augmentation tương đương tangent propagation?</sub> |
 | | **Equivalence to regularized error** · Sự tương đương với sai số có điều chuẩn | |
 | 2 | [Regularization equivalence — derivation (1/2): expansion and marginalization](#node-031snbo)<br><sub>Tương đương điều chuẩn — dẫn xuất (1/2): khai triển và tích phân biên</sub> |  |
 | 3 | [Regularization equivalence — derivation (2/2): simplification near minimum](#node-sievddk)<br><sub>Tương đương điều chuẩn — dẫn xuất (2/2): rút gọn quanh cực tiểu</sub> |  |
