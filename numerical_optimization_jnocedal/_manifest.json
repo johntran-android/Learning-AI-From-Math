@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1798474695563,
+  "publishedAt": 1798536299754,
   "sections": [
     {
       "title": "📋 Overview",
@@ -269,7 +269,7 @@
     },
     {
       "id": "KLadjw4g5PM",
-      "title": "Làm sao cập nhật vector g mà không cần ma trận Z?",
+      "title": "Tự học Nocedal (16.3, P3): Làm sao cập nhật vector g mà không cần ma trận Z?",
       "uploadedAt": 1797395612846,
       "at": [
         "Section 16.3 — motivation: indefinite KKT matrix and iterative approaches",
@@ -278,7 +278,7 @@
     },
     {
       "id": "5bPRwGjoTIs",
-      "title": "Làm sao projected CG tìm x mà không cần ma trận Z?",
+      "title": "Tự học Nocedal (16.3, P2): Làm sao projected CG tìm x mà không cần ma trận Z?",
       "uploadedAt": 1796943557200,
       "at": [
         "Section 16.3 — motivation: indefinite KKT matrix and iterative approaches",
@@ -296,7 +296,7 @@
     },
     {
       "id": "y32g58ig4uE",
-      "title": "Thuật toán Preconditioned CG",
+      "title": "Tự học Nocedal (5.1, P14): Thuật toán Preconditioned CG",
       "uploadedAt": 1796176327549,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -304,7 +304,7 @@
     },
     {
       "id": "h9LjOsBxP8s",
-      "title": "Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?",
+      "title": "Tự học Nocedal (5.1, P13): Condition number đánh giá sai số conjugate gradient thế nào?",
       "uploadedAt": 1796143435583,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -312,7 +312,7 @@
     },
     {
       "id": "oXPpOjqmydk",
-      "title": "Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm? (phần 1)",
+      "title": "Tự học Nocedal (5.1, P12): Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm?",
       "uploadedAt": 1795992595951,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -320,7 +320,7 @@
     },
     {
       "id": "0ANvAfw43UE",
-      "title": "Vì sao conjugate gradient chỉ mất r bước với r trị riêng?",
+      "title": "Tự học Nocedal (5.1, P11): Vì sao conjugate gradient chỉ mất r bước với r trị riêng?",
       "uploadedAt": 1795705971752,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -328,7 +328,7 @@
     },
     {
       "id": "c6gBFtYkgSk",
-      "title": "Làm sao biểu diễn sai số conjugate gradient qua các trị riêng?",
+      "title": "Tự học Nocedal (5.1, P10): Làm sao biểu diễn sai số conjugate gradient qua các trị riêng?",
       "uploadedAt": 1795550668041,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -336,7 +336,7 @@
     },
     {
       "id": "LqnLjjuFg2k",
-      "title": "Chứng minh theorem 5.3 (Conjugate Gradient)",
+      "title": "Tự học Nocedal (5.1, P8): Chứng minh theorem 5.3 (Conjugate Gradient)",
       "uploadedAt": 1795288146319,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -360,7 +360,7 @@
     },
     {
       "id": "QpNTm5otibM",
-      "title": "Tại sao cực tiểu hóa phi tương đương r_x vuông góc p_i?",
+      "title": "Tự học Nocedal (5.1, P6): Tại sao cực tiểu hóa phi tương đương r_x vuông góc p_i?",
       "uploadedAt": 1794718274523,
       "at": [
         "5.1 Linear Conjugate Gradient"
@@ -576,7 +576,7 @@
     },
     {
       "id": "GtOATZjDGQs",
-      "title": "Theorem 12.11 Weak Duality",
+      "title": "Tự học Nocedal (12.9, P2): Tại sao q(λ) ≤ f(x) trong định lý Weak Duality?",
       "uploadedAt": 1790393266298,
       "at": [
         "12.9 Duality"
@@ -584,7 +584,7 @@
     },
     {
       "id": "UGddFxbogXU",
-      "title": "Tại sao hàm dual objective q(λ) luôn concave và domain 𝒟 lồi?",
+      "title": "Tự học Nocedal (12.9, P1): Tại sao hàm dual objective q(λ) luôn concave và domain 𝒟 lồi?",
       "uploadedAt": 1790306878388,
       "at": [
         "12.9 Duality"
@@ -600,7 +600,7 @@
     },
     {
       "id": "6g2qIzX9yO0",
-      "title": "Vì sao df/dε = -λ*||∇ci|| khi thay đổi ràng buộc ci(x)?",
+      "title": "Tự học Nocedal (12.8, P2): Vì sao df/dε = -λ*||∇ci|| khi thay đổi ràng buộc ci(x)?",
       "uploadedAt": 1789916409346,
       "at": [
         "12.8 Lagrange Multipliers and Sensitiviᵀy"
