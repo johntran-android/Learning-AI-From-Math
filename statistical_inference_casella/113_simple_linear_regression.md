@@ -53,7 +53,7 @@
 | | **Inferences about the slope β** · Suy luận về hệ số góc β | |
 | 30 | [Inference for β — hypothesis testing that slope equals zero](#node-0czbau8)<br><sub>Suy luận về β — kiểm định giả thuyết hệ số góc bằng 0</sub> |  |
 | 31 | [Inference for β — F test formulation and regression sum of squares](#node-71s1z11)<br><sub>Suy luận về β — dạng kiểm định F và tổng bình phương hồi quy</sub> |  |
-| 32 | [Inference for β — confidence interval construction for slope](#node-ph4z8v7)<br><sub>Suy luận về β — xây dựng khoảng tin cậy cho hệ số góc</sub> | [▶ Video 7](https://www.youtube.com/watch?v=K8f2yncHnxg)<br><sub>Vì sao miền chấp nhận tạo ra khoảng tin cậy cho beta?</sub> |
+| 32 | [Inference for β — confidence interval construction for slope](#node-ph4z8v7)<br><sub>Suy luận về β — xây dựng khoảng tin cậy cho hệ số góc</sub> | [▶ Video 7](https://www.youtube.com/watch?v=K8f2yncHnxg)<br><sub>Tự học Casella (11.3, P6): Vì sao miền chấp nhận tạo ra khoảng tin cậy cho beta?</sub> |
 | | **Estimation and prediction at x₀** · Ước lượng và dự đoán tại x₀ | |
 | 33 | [Prediction at x₀ — estimating mean response at x₀](#node-y5p4urs)<br><sub>Dự đoán tại x₀ — ước lượng đáp ứng trung bình tại x₀</sub> | [▶ Video 8](https://youtu.be/Gyi8uj3s0e4)<br><sub>Tự học Casella (11.3, P7): Làm sao xây dựng khoảng tin cậy cho alpha + beta x0?</sub> |
 | 34 | [Definition 11.3.5 — definition of prediction interval](#node-bdew5im)<br><sub>Định nghĩa 11.3.5 — định nghĩa khoảng dự đoán</sub> |  |
