@@ -15,9 +15,9 @@
 | | **Dual problem for convex programming** · Bài toán đối ngẫu cho quy hoạch lồi | |
 | 1 | [Dual problem — definition](#node-nr19nrj)<br><sub>Bài toán đối ngẫu — định nghĩa</sub> |  |
 | | **Theorem 12.10 — Concavity of dual objective** · Định lý 12.10 — Tính lõm của hàm mục tiêu đối ngẫu | |
-| 2 | [Theorem 12.10 — proof](#node-qaxpu6x)<br><sub>Định lý 12.10 — chứng minh</sub> | [▶ Video 1](https://www.youtube.com/watch?v=UGddFxbogXU)<br><sub>Tính lõm hàm đối ngẫu — Numerical Optimization_J.Nocedal</sub> |
+| 2 | [Theorem 12.10 — proof](#node-qaxpu6x)<br><sub>Định lý 12.10 — chứng minh</sub> | [▶ Video 1](https://www.youtube.com/watch?v=UGddFxbogXU)<br><sub>Tự học Nocedal (12.9, P1): Tại sao hàm dual objective q(λ) luôn concave và domain 𝒟 lồi?</sub> |
 | | **Theorem 12.11 — Weak duality** · Định lý 12.11 — Đối ngẫu yếu | |
-| 3 | [Theorem 12.11 — statement and proof](#node-pm4rolj)<br><sub>Định lý 12.11 — phát biểu và chứng minh</sub> | [▶ Video 2](https://www.youtube.com/watch?v=GtOATZjDGQs)<br><sub>Theorem 12.11 Weak Duality — Numerical Optimization_J.Nocedal</sub> |
+| 3 | [Theorem 12.11 — statement and proof](#node-pm4rolj)<br><sub>Định lý 12.11 — phát biểu và chứng minh</sub> | [▶ Video 2](https://www.youtube.com/watch?v=GtOATZjDGQs)<br><sub>Tự học Nocedal (12.9, P2): Tại sao q(λ) ≤ f(x) trong định lý Weak Duality?</sub> |
 | | **Theorem 12.12 — Strong duality** · Định lý 12.12 — Đối ngẫu mạnh | |
 | 4 | [Theorem 12.12 — proof: convexity of Lagrangian](#node-5koe9af)<br><sub>Định lý 12.12 — chứng minh: tính lồi của Lagrangian</sub> | [▶ Video 3](https://www.youtube.com/watch?v=qSrfcPuiA4k)<br><sub>Tự học Nocedal (12.9, P3): Tại sao nghiệm KKT λ̃ làm cực đại hóa hàm đối ngẫu q(λ)?</sub> |
 | | **Theorem 12.13 — Primal solutions and strict convexity** · Định lý 12.13 — Nghiệm gốc và tính lồi ngặt | |
