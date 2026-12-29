@@ -17,7 +17,7 @@
 | 2 | [Consistent priors — method: separate hyperparameters per layer without bias](#node-coru8dg)<br><sub>Tiên nghiệm nhất quán — phương pháp: dùng siêu tham số riêng, bỏ qua bias</sub> |  |
 | | **Gaussian priors for bias parameters** · Tiên nghiệm Gauss cho tham số chệch | |
 | 3 | [Bias priors — issue: improper priors in Bayesian model comparison](#node-wbjhok5)<br><sub>Tiên nghiệm chệch — vấn đề: tiên nghiệm suy biến khi so sánh mô hình</sub> | [▶ Video 3](https://youtu.be/y3SUVfjJbPc)<br><sub>Tự học Bishop PRML (5.5.1, P3): Vì sao không phạt bias dẫn đến tiên nghiệm không hợp lệ?</sub> |
-| 4 | [Bias priors — resolution: proper Gaussian prior with separate bias hyperparameters](#node-wsg2852)<br><sub>Tiên nghiệm chệch — giải pháp: dùng tiên nghiệm Gauss riêng cho bias</sub> | [▶ Video 4](https://www.youtube.com/watch?v=dgb3RYacT4g)<br><sub>Hyperparameter của weight và bias định hình hàm số mạng thế nào?</sub> |
+| 4 | [Bias priors — resolution: proper Gaussian prior with separate bias hyperparameters](#node-wsg2852)<br><sub>Tiên nghiệm chệch — giải pháp: dùng tiên nghiệm Gauss riêng cho bias</sub> | [▶ Video 4](https://www.youtube.com/watch?v=dgb3RYacT4g)<br><sub>Tự học Bishop PRML (5.5.1, P4): Hyperparameter của weight và bias định hình hàm số mạng thế nào?</sub> |
 
 ---
 
