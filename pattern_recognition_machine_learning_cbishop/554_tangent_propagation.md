@@ -13,7 +13,7 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Tangent vectors on transformation manifolds** · Vector tiếp tuyến trên đa tạp biến đổi | |
-| 1 | [Tangent vectors — geometric definition via parameterized transformations](#node-to3h1bm)<br><sub>Vector tiếp tuyến — định nghĩa hình học qua phép biến đổi tham số hóa</sub> | [▶ Video 1](https://www.youtube.com/watch?v=Fu4hPTwO1bY)<br><sub>Tangent propagation liên kết Jacobian và vectơ tiếp tuyến thế nào?</sub> |
+| 1 | [Tangent vectors — geometric definition via parameterized transformations](#node-to3h1bm)<br><sub>Vector tiếp tuyến — định nghĩa hình học qua phép biến đổi tham số hóa</sub> | [▶ Video 1](https://www.youtube.com/watch?v=Fu4hPTwO1bY)<br><sub>Tự học Bishop PRML (5.5.4): Tangent propagation liên kết Jacobian và vectơ tiếp tuyến thế nào?</sub> |
 | | **Tangent propagation regularizer** · Số hạng chính quy hóa lan truyền tiếp tuyến | |
 | 2 | [Tangent propagation — finite difference approximation and Jacobian](#node-2mh0v9q)<br><sub>Lan truyền tiếp tuyến — xấp xỉ sai phân hữu hạn và ma trận Jacobian</sub> |  |
 
