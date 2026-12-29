@@ -13,7 +13,7 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Motivation for convolutional networks** · Động lực cho mạng tích chập | |
-| 1 | [CNN motivation — structural invariance and spatial correlations](#node-fzowkbg)<br><sub>Động lực CNN — tính bất biến cấu trúc và tương quan không gian</sub> | [▶ Video 1](https://www.youtube.com/watch?v=YhqXLoQBBv4)<br><sub>Convolutional Networks tạo tính bất biến dịch chuyển như thế nào?</sub> |
+| 1 | [CNN motivation — structural invariance and spatial correlations](#node-fzowkbg)<br><sub>Động lực CNN — tính bất biến cấu trúc và tương quan không gian</sub> | [▶ Video 1](https://www.youtube.com/watch?v=YhqXLoQBBv4)<br><sub>Tự học Bishop PRML (5.5.6): Convolutional Networks tạo tính bất biến dịch chuyển như thế nào?</sub> |
 | | **Figure 5.17 — CNN architecture** · Hình 5.17 — Kiến trúc CNN | |
 | 2 | [Figure 5.17 — convolutional layer, receptive fields, and weight sharing](#node-gzg90fa)<br><sub>Hình 5.17 — lớp tích chập, trường tiếp nhận và chia sẻ trọng số</sub> |  |
 | 3 | [Figure 5.17 — subsampling layer and spatial pooling](#node-izejo5f)<br><sub>Hình 5.17 — lớp lấy mẫu con và gộp không gian</sub> |  |
