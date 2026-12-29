@@ -15,7 +15,7 @@
 | | **Section 4.1.5 — Introduction and target coding** · Mục 4.1.5 — Mở đầu và cách mã hóa nhãn | |
 | 1 | [Section 4.1.5 intro — motivation and target coding scheme](#node-s37f72k)<br><sub>Mở đầu Mục 4.1.5 — động lực và quy tắc mã hóa nhãn mục tiêu</sub> |  |
 | | **Section 4.1.5 — Equivalence to Fisher's criterion** · Mục 4.1.5 — Sự tương đương với tiêu chuẩn Fisher | |
-| 2 | [Fisher from least squares — derivation (1): derivative wrt w0](#node-8zzhmi6)<br><sub>Fisher từ bình phương tối thiểu — rút ra (1): đạo hàm theo w0</sub> | [▶ Video 1](https://www.youtube.com/watch?v=AxZbMJ3AD1E)<br><sub>Bình phương tối thiểu phân lớp — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 2 | [Fisher from least squares — derivation (1): derivative wrt w0](#node-8zzhmi6)<br><sub>Fisher từ bình phương tối thiểu — rút ra (1): đạo hàm theo w0</sub> | [▶ Video 1](https://www.youtube.com/watch?v=AxZbMJ3AD1E)<br><sub>Tự học Bishop PRML (4.1.5, P1): Vì sao Least Squares lại cho cùng nghiệm w với Fisher Criterion?</sub> |
 
 ---
 
