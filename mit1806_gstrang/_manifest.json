@@ -1,6 +1,6 @@
 {
   "title": "MIT 18.06",
-  "publishedAt": 1798474704904,
+  "publishedAt": 1798536335613,
   "sections": [
     {
       "title": "18.03 Lec 25",
@@ -232,7 +232,7 @@
     },
     {
       "id": "ZmxPWbZiJHs",
-      "title": "Vì sao b ∈ C(A) thì Pb = b, b ⟂ C(A) thì Pb = 0, và I − P chiếu lên N(Aᵀ)?",
+      "title": "Tự học MIT 18.06: Vì sao b ∈ C(A) thì Pb = b, b ⟂ C(A) thì Pb = 0, và I − P chiếu lên N(Aᵀ)?",
       "uploadedAt": 1796910887514,
       "at": [
         "LECTURE 16: PROJECTION MATRICES AND LEAST SQUARES"
@@ -240,7 +240,7 @@
     },
     {
       "id": "PCZ6P7Jpni4",
-      "title": "Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?",
+      "title": "Tự học MIT 18.06 (Bài 15, P3): Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?",
       "uploadedAt": 1796357907052,
       "at": [
         "LECTURE 15: PROJECTIONS ONTO SUBSPACES"
@@ -248,7 +248,7 @@
     },
     {
       "id": "GaugfLdPv3I",
-      "title": "Làm sao tìm ma trận chiếu lên không gian cột C(A)?",
+      "title": "Tự học MIT 18.06 (Bài 15, P2): Làm sao tìm ma trận chiếu lên không gian cột C(A)?",
       "uploadedAt": 1795845907227,
       "at": [
         "LECTURE 15: PROJECTIONS ONTO SUBSPACES"
@@ -256,7 +256,7 @@
     },
     {
       "id": "N3lyFCha--0",
-      "title": "Chiếu lên 1D subspace span{a}. Vì sao ma trận chiếu luôn đối xứng và có P² = P?",
+      "title": "Tự học MIT 18.06: Chiếu lên 1D subspace span{a}. Vì sao ma trận chiếu luôn đối xứng và có P² = P?",
       "uploadedAt": 1795737945430,
       "at": [
         "LECTURE 15: PROJECTIONS ONTO SUBSPACES"
@@ -264,7 +264,7 @@
     },
     {
       "id": "gkxPk7hBGNE",
-      "title": "Khi Ax=b vô nghiệm, điều kiện nào để A^T A khả nghịch?",
+      "title": "Tự học MIT 18.06 (Bài 14, P3): Khi Ax=b vô nghiệm, điều kiện nào để A^T A khả nghịch?",
       "uploadedAt": 1795387259368,
       "at": [
         "LECTURE 14: ORTHOGONAL VECTORS AND SUBSPACES"
