@@ -13,7 +13,7 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Geometric interpretation of effective parameters γ** · Ý nghĩa hình học của số tham số hiệu dụng γ | |
-| 1 | [Effective parameters γ — likelihood contours in eigenvector coordinates](#node-2wanjgv)<br><sub>Tham số hiệu dụng γ — đường đồng mức likelihood theo tọa độ vector riêng</sub> | [▶ Video 1](https://www.youtube.com/watch?v=nL-1X9-G1rk) · [▶ Video 2](https://www.youtube.com/watch?v=xjTMaLGPvWY)<br><sub>Tại sao ma trận chuyển cơ sở là A = W^-1 V và Q^T giúp chuyển tọa độ cơ sở e's sang u's</sub><br><sub>Tại sao đường đồng mức Likelihood là elip và trị riêng λ đo độ cong?</sub> |
+| 1 | [Effective parameters γ — likelihood contours in eigenvector coordinates](#node-2wanjgv)<br><sub>Tham số hiệu dụng γ — đường đồng mức likelihood theo tọa độ vector riêng</sub> | [▶ Video 1](https://www.youtube.com/watch?v=nL-1X9-G1rk) · [▶ Video 2](https://www.youtube.com/watch?v=xjTMaLGPvWY)<br><sub>Tự học Bishop PRML (3.5.3, P1): Tại sao ma trận chuyển cơ sở là A = W⁻¹V?</sub><br><sub>Tự học Bishop PRML (3.5.3, P2): Tại sao đường đồng mức Likelihood là elip và trị riêng λ đo độ cong?</sub> |
 | 2 | [Effective parameters γ — shrinkage of w_MAP along eigenvectors](#node-jdgevif)<br><sub>Tham số hiệu dụng γ — độ co của w_MAP dọc theo các vector riêng</sub> | [▶ Video 3](https://www.youtube.com/watch?v=csrfieA6pNk)<br><sub>Tự học Bishop PRML (3.5.3, P3): Tại sao λ và α kéo w_MAP về 0 hay w_ML?</sub> |
 | | **Degrees of freedom in variance re-estimation** · Bậc tự do trong tái ước lượng phương sai | |
 | 3 | [Degrees of freedom — interpretation of N - γ in variance formula](#node-tdezntx)<br><sub>Bậc tự do — ý nghĩa của N - γ trong công thức phương sai</sub> |  |
@@ -653,9 +653,9 @@
 >
 > Từ đó ta hiểu việc đặt 𝐲 = 𝐐ᵀ𝐰' bản chất chính là 𝐐ᵀ \[𝐰'\]\_e = \[𝐰'\]\_u, chuyển tọa độ của 𝐰' từ cơ sở 𝐞's sang cơ sở 𝐮's.
 
-📹 Video 1: [Tại sao ma trận chuyển cơ sở là A = W^-1 V và Q^T giúp chuyển tọa độ cơ sở e's sang u's](https://www.youtube.com/watch?v=nL-1X9-G1rk)
+📹 Video 1: [Tự học Bishop PRML (3.5.3, P1): Tại sao ma trận chuyển cơ sở là A = W⁻¹V?](https://www.youtube.com/watch?v=nL-1X9-G1rk)
 
-📹 Video 2: [Tại sao đường đồng mức Likelihood là elip và trị riêng λ đo độ cong?](https://www.youtube.com/watch?v=xjTMaLGPvWY)
+📹 Video 2: [Tự học Bishop PRML (3.5.3, P2): Tại sao đường đồng mức Likelihood là elip và trị riêng λ đo độ cong?](https://www.youtube.com/watch?v=xjTMaLGPvWY)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
