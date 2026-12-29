@@ -14,13 +14,13 @@
 |:-:|:--|:--|
 | | **Section 4.3.4 — Multiclass logistic regression model** · Mục 4.3.4 — Mô hình hồi quy logistic nhiều lớp | |
 | 1 | [Multiclass logistic model — generative motivation and softmax posterior](#node-fbzfqyw)<br><sub>Mô hình logistic nhiều lớp — động lực mô hình sinh và xác suất softmax</sub> | [▶ Video 1](https://www.youtube.com/watch?v=-9YldVmpmPU)<br><sub>Tự học Bishop PRML (4.3.4, P1): Tại sao Class Posterior lại là Softmax tuyến tính của feature Φ?</sub> |
-| 2 | [Multiclass logistic model — direct discriminative approach](#node-bhochq3)<br><sub>Mô hình logistic nhiều lớp — tiếp cận phân biệt trực tiếp</sub> | [▶ Video 2](https://www.youtube.com/watch?v=RfrcgvaQmgU)<br><sub>Activation Derivative for Maximum Likelihood — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 2 | [Multiclass logistic model — direct discriminative approach](#node-bhochq3)<br><sub>Mô hình logistic nhiều lớp — tiếp cận phân biệt trực tiếp</sub> | [▶ Video 2](https://www.youtube.com/watch?v=RfrcgvaQmgU)<br><sub>Tự học Bishop PRML (4.3.4, P2): Tại sao đạo hàm Softmax ∂yk/∂aj lại bằng yk(Ikj - yj)?</sub> |
 | | **Section 4.3.4 — Maximum likelihood and cross-entropy error** · Mục 4.3.4 — Hợp lý cực đại và sai số cross-entropy | |
-| 3 | [Cross-entropy error — likelihood formulation with 1-of-K coding](#node-ndts6t4)<br><sub>Sai số cross-entropy — thiết lập hàm hợp lý với mã hóa 1-trong-K</sub> | [▶ Video 3](https://youtu.be/S4kORpAgTsQ)<br><sub>Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?</sub> |
+| 3 | [Cross-entropy error — likelihood formulation with 1-of-K coding](#node-ndts6t4)<br><sub>Sai số cross-entropy — thiết lập hàm hợp lý với mã hóa 1-trong-K</sub> | [▶ Video 3](https://youtu.be/S4kORpAgTsQ)<br><sub>Tự học Bishop PRML (4.3.4, P3): Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?</sub> |
 | | **Section 4.3.4 — Gradient of the error function** · Mục 4.3.4 — Gradient của hàm sai số | |
 | 4 | [Error gradient — derivative with respect to weight vectors](#node-8j52rv4)<br><sub>Gradient sai số — đạo hàm theo các vector trọng số</sub> | [▶ Video 4](https://www.youtube.com/watch?v=SNbte9J7NL8)<br><sub>Tự học Bishop PRML (4.3.4, P4): Tại sao đạo hàm Cross-Entropy theo w_j bằng (y_nj - t_nj)Φ_n?</sub> |
 | | **Section 4.3.4 — Newton-Raphson optimization and Hessian** · Mục 4.3.4 — Tối ưu hóa Newton-Raphson và Hessian | |
-| 5 | [Newton-Raphson & Hessian — second-order parameter update](#node-y3mt2hk)<br><sub>Newton-Raphson & Hessian — cập nhật tham số bậc hai</sub> | [▶ Video 5](https://www.youtube.com/watch?v=Sz2QRKW9wLA) · [▶ Video 6](https://www.youtube.com/watch?v=kGoVAIslUsQ)<br><sub>Hessian for Multiclass Logistic Regression — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Vì Sao Ma Trận Hessian Của Multiclass Logistic Regression Gồm Các Block M×M (p2) ?</sub> |
+| 5 | [Newton-Raphson & Hessian — second-order parameter update](#node-y3mt2hk)<br><sub>Newton-Raphson & Hessian — cập nhật tham số bậc hai</sub> | [▶ Video 5](https://www.youtube.com/watch?v=Sz2QRKW9wLA) · [▶ Video 6](https://www.youtube.com/watch?v=kGoVAIslUsQ)<br><sub>Tự học Bishop PRML (4.3.4, P5): Tại sao ma trận Hessian Multiclass gồm các block M×M?</sub><br><sub>Tự học Bishop PRML (4.3.4, P6): Vì sao Hessian của Multiclass Logistic Regression gồm các block M×M?</sub> |
 
 ---
 
@@ -1076,9 +1076,9 @@
 >
 > Câu khó là chứng minh matrix Hessian này xác định bán dương. (làm sau)
 
-📹 Video 1: [Hessian for Multiclass Logistic Regression — Pattern Recognition Machine Learning_C.Bishop](https://www.youtube.com/watch?v=Sz2QRKW9wLA)
+📹 Video 1: [Tự học Bishop PRML (4.3.4, P5): Tại sao ma trận Hessian Multiclass gồm các block M×M?](https://www.youtube.com/watch?v=Sz2QRKW9wLA)
 
-📹 Video 2: [Vì Sao Ma Trận Hessian Của Multiclass Logistic Regression Gồm Các Block M×M (p2) ?](https://www.youtube.com/watch?v=kGoVAIslUsQ)
+📹 Video 2: [Tự học Bishop PRML (4.3.4, P6): Vì sao Hessian của Multiclass Logistic Regression gồm các block M×M?](https://www.youtube.com/watch?v=kGoVAIslUsQ)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -1095,7 +1095,7 @@
 
 **🔗 See also:** [Multiclass logistic model — direct discriminative approach](#node-bhochq3) · [Newton-Raphson for linear regression — motivation: quadratic log-likelihood](./433_iterative_reweighted_least_squares.md#node-q3zyd3g)
 
-🔗 **Video liên quan:** [Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?](https://youtu.be/S4kORpAgTsQ) · [Đọc ghi chú: "Cross-entropy error — likelihood formulation with 1-of-K coding"](#node-ndts6t4)
+🔗 **Video liên quan:** [Tự học Bishop PRML (4.3.4, P3): Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?](https://youtu.be/S4kORpAgTsQ) · [Đọc ghi chú: "Cross-entropy error — likelihood formulation with 1-of-K coding"](#node-ndts6t4)
 
 <br>
 
