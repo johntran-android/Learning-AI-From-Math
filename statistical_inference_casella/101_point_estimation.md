@@ -24,7 +24,7 @@
 | | **Example 10.1.2 — Consistency of the sample mean** · Ví dụ 10.1.2 — Tính nhất quán của trung bình mẫu | |
 | 6 | [Example 10.1.2 — direct proof for normal sample mean](#node-yx0vqu9)<br><sub>Ví dụ 10.1.2 — chứng minh trực tiếp cho trung bình mẫu chuẩn</sub> |  |
 | | **Theorem 10.1.3 — Consistency via mean squared error** · Định lý 10.1.3 — Tính nhất quán qua sai số bình phương trung bình | |
-| 7 | [Theorem 10.1.3 — statement and Chebyshev inequality proof](#node-u07qsmw)<br><sub>Định lý 10.1.3 — phát biểu và chứng minh bằng bất đẳng thức Chebyshev</sub> | [▶ Video 2](https://www.youtube.com/watch?v=poSnFMbZrPE)<br><sub>Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?</sub> |
+| 7 | [Theorem 10.1.3 — statement and Chebyshev inequality proof](#node-u07qsmw)<br><sub>Định lý 10.1.3 — phát biểu và chứng minh bằng bất đẳng thức Chebyshev</sub> | [▶ Video 2](https://www.youtube.com/watch?v=poSnFMbZrPE)<br><sub>Tự học Casella (10.1, P2): Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?</sub> |
 | 8 | [Theorem 10.1.3 — application to sample mean with finite variance](#node-47kutgs)<br><sub>Định lý 10.1.3 — ứng dụng cho trung bình mẫu có phương sai hữu hạn</sub> |  |
 | | **Theorem 10.1.5 — Linear combinations of consistent estimators** · Định lý 10.1.5 — Tổ hợp tuyến tính của các ước lượng nhất quán | |
 | 9 | [Theorem 10.1.5 — preserving consistency under linear transformations](#node-itwfbr1)<br><sub>Định lý 10.1.5 — bảo toàn tính nhất quán qua phép biến đổi tuyến tính</sub> |  |
@@ -32,8 +32,8 @@
 | 10 | [Theorem 10.1.6 — statement and properties of consistent MLEs](#node-d19dn75)<br><sub>Định lý 10.1.6 — phát biểu và tính chất nhất quán của MLE</sub> |  |
 | | **Limiting variance and Example 10.1.10** · Giới hạn phương sai và Ví dụ 10.1.10 | |
 | 11 | [Limiting variance — motivation from consistency to efficiency](#node-e2xtw8s)<br><sub>Giới hạn phương sai — động lực từ tính nhất quán sang hiệu quả</sub> |  |
-| 12 | [Limiting variance — definition and comparison with variance](#node-62aug4x)<br><sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub> | [▶ Video 3](https://www.youtube.com/watch?v=6VEx9tZ_djo)<br><sub>Phương sai giới hạn vs tiệm cận: vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?</sub> |
-| 13 | [Example 10.1.10 — large-sample mixture variances](#node-slkl4m8)<br><sub>Ví dụ 10.1.10 — phương sai trong mô hình hỗn hợp mẫu lớn</sub> | [▶ Video 4](https://www.youtube.com/watch?v=lrqdnM_G9_Q)<br><sub>Ví dụ 10.1.10: vì sao phương sai của Yn ra vô cùng mà phương sai tiệm cận vẫn bằng 1?</sub> |
+| 12 | [Limiting variance — definition and comparison with variance](#node-62aug4x)<br><sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub> | [▶ Video 3](https://www.youtube.com/watch?v=6VEx9tZ_djo)<br><sub>Tự học Casella (10.1, P3): Vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?</sub> |
+| 13 | [Example 10.1.10 — large-sample mixture variances](#node-slkl4m8)<br><sub>Ví dụ 10.1.10 — phương sai trong mô hình hỗn hợp mẫu lớn</sub> | [▶ Video 4](https://www.youtube.com/watch?v=lrqdnM_G9_Q)<br><sub>Tự học Casella (10.1, P4): Vì sao phương sai của Yn vô cùng mà phương sai tiệm cận bằng 1?</sub> |
 | | **Definition 10.1.11 — Asymptotic efficiency** · Định nghĩa 10.1.11 — Tính hiệu quả tiệm cận | |
 | 14 | [Definition 10.1.11 — attaining the Cramér-Rao lower bound](#node-bgijdqy)<br><sub>Định nghĩa 10.1.11 — đạt được chặn dưới Cramér-Rao</sub> | [▶ Video 5](https://youtu.be/rHKq8KZxzcw)<br><sub>Tự học Casella (10.1, P5): Vì sao phương sai tiệm cận đạt chặn dưới Cramér-Rao?</sub> |
 | | **Theorem 10.1.12 — Asymptotic efficiency of MLEs** · Định lý 10.1.12 — Tính hiệu quả tiệm cận của MLE | |
