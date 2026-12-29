@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1798487907032,
+  "publishedAt": 1798507148650,
   "sections": [
     {
       "title": "📋 Overview",
@@ -23,8 +23,8 @@
     {
       "title": "3. Generalized Linear Regression",
       "path": "cs229_stanford/3_generalized_linear_regression.md",
-      "noteCount": 1,
-      "imageCount": 5
+      "noteCount": 2,
+      "imageCount": 10
     },
     {
       "title": "Ps1",
@@ -33,9 +33,19 @@
       "imageCount": 7
     }
   ],
-  "totalNotes": 17,
-  "totalImages": 68,
+  "totalNotes": 18,
+  "totalImages": 73,
   "videos": [
+    {
+      "id": "Y9o39MwRPgE",
+      "title": "Làm sao suy ra hồi quy tuyến tính và logistic từ GLM?",
+      "uploadedAt": 1798505887427,
+      "at": [
+        "3.2 Constructing GLMs",
+        "Chapter 3 Generalized Linear Models",
+        "3. Generalized Linear Regression"
+      ]
+    },
     {
       "id": "Ix1nGyr6gm4",
       "title": "Làm sao đưa phân phối chuẩn và Bernoulli về họ hàm mũ?",
