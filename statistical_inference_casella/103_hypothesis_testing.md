@@ -35,7 +35,7 @@
 | | **The Wald test** · Kiểm định Wald | |
 | 14 | [Wald test — definition of the Wald test statistic](#node-2zkyopq)<br><sub>Kiểm định Wald — định nghĩa thống kê kiểm định Wald</sub> |  |
 | | **Large-sample binomial tests** · Kiểm định mẫu lớn cho phân phối nhị thức | |
-| 15 | [Binomial tests — one-sided Wald test for proportion](#node-8xsav7v)<br><sub>Kiểm định nhị thức — kiểm định Wald một phía cho tỉ lệ</sub> | [▶ Video 1](https://www.youtube.com/watch?v=UmyowzIGpGE)<br><sub>Large-Sample Binomial Tests — Statistical Inference - Casella</sub> |
+| 15 | [Binomial tests — one-sided Wald test for proportion](#node-8xsav7v)<br><sub>Kiểm định nhị thức — kiểm định Wald một phía cho tỉ lệ</sub> | [▶ Video 1](https://www.youtube.com/watch?v=UmyowzIGpGE)<br><sub>Tự học Casella (10.3, P1): Large-Sample Binomial Tests — Statistical Inference - Casella</sub> |
 | 16 | [Binomial tests — two-sided test and standard error choices](#node-c96epf4)<br><sub>Kiểm định nhị thức — kiểm định hai phía và lựa chọn sai số chuẩn</sub> |  |
 | 17 | [Binomial tests — role of continuity correction](#node-ebeglx6)<br><sub>Kiểm định nhị thức — vai trò của hiệu chỉnh liên tục</sub> |  |
 | | **The score test** · Kiểm định điểm (Score test) | |
@@ -43,7 +43,7 @@
 | 19 | [Score test — variance and asymptotic normality of score statistic](#node-xudioev)<br><sub>Kiểm định Score — phương sai và tính chuẩn tiệm cận của hàm điểm</sub> |  |
 | 20 | [Score test — application to binomial proportion](#node-3qjyz3i)<br><sub>Kiểm định Score — áp dụng kiểm định điểm cho tham số nhị thức</sub> |  |
 | | **Robust tests with M-estimators** · Kiểm định vững dựa trên M-ước lượng | |
-| 21 | [Robust tests — background and motivation of M-estimators](#node-h69718k)<br><sub>Kiểm định vững — khái niệm và động lực của M-ước lượng</sub> | [▶ Video 3](https://www.youtube.com/watch?v=Z_OW_2fvLbE)<br><sub>Robust Tests with M-Estimators — Statistical Inference - Casella</sub> |
+| 21 | [Robust tests — background and motivation of M-estimators](#node-h69718k)<br><sub>Kiểm định vững — khái niệm và động lực của M-ước lượng</sub> | [▶ Video 3](https://www.youtube.com/watch?v=Z_OW_2fvLbE)<br><sub>Tự học Casella (10.3, P3): Làm sao xây dựng Generalized Wald Test từ M-estimator?</sub> |
 | 22 | [Robust tests — first-order expansion for asymptotic distribution](#node-sza0hhp)<br><sub>Kiểm định vững — khai triển bậc nhất cho phân phối tiệm cận</sub> |  |
 
 ---
