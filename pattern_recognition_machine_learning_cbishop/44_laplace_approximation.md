@@ -13,9 +13,9 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | | **Section 4.4 — Motivation for the Laplace approximation** · Mục 4.4 — Động lực của phương pháp xấp xỉ Laplace | |
-| 1 | [Motivation — intractable posterior in Bayesian classification](#node-8chgnke)<br><sub>Động lực — phân phối hậu nghiệm bất khả tích trong phân loại Bayesian</sub> | [▶ Video 1](https://www.youtube.com/watch?v=K9yDgHwWRc0)<br><sub>The Laplace Approximation — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 1 | [Motivation — intractable posterior in Bayesian classification](#node-8chgnke)<br><sub>Động lực — phân phối hậu nghiệm bất khả tích trong phân loại Bayesian</sub> | [▶ Video 1](https://www.youtube.com/watch?v=K9yDgHwWRc0)<br><sub>Tự học Bishop PRML (4.4, P1): Tại sao Posterior của Logistic Regression không còn là Gaussian?</sub> |
 | | **Laplace approximation derivation** · Xây dựng phương pháp xấp xỉ Laplace | |
-| 2 | [Laplace derivation — derivation (1/2): one-dimensional case](#node-wkngu8h)<br><sub>Xây dựng xấp xỉ Laplace — xây dựng (1/2): trường hợp một chiều</sub> | [▶ Video 2](https://www.youtube.com/watch?v=0uDZAp4dJl4)<br><sub>Laplace Approximation Framework — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 2 | [Laplace derivation — derivation (1/2): one-dimensional case](#node-wkngu8h)<br><sub>Xây dựng xấp xỉ Laplace — xây dựng (1/2): trường hợp một chiều</sub> | [▶ Video 2](https://www.youtube.com/watch?v=0uDZAp4dJl4)<br><sub>Tự học Bishop PRML (4.4, P2): Vì sao Taylor bậc hai của ln f(z) tạo ra Gaussian?</sub> |
 | 3 | [Laplace derivation — derivation (2/2): multivariate extension](#node-x9ndslg)<br><sub>Xây dựng xấp xỉ Laplace — xây dựng (2/2): mở rộng đa biến</sub> | [▶ Video 3](https://www.youtube.com/watch?v=7rFrudmIrBk)<br><sub>Tự học Bishop PRML (4.4, P4): Tại sao ma trận hiệp phương sai của xấp xỉ Laplace là A⁻¹?</sub> |
 | | **Properties and limitations of Laplace approximation** · Đặc điểm và hạn chế của xấp xỉ Laplace | |
 | 4 | [Properties & limitations — normalization bypass and CLT justification](#node-4n7dhij)<br><sub>Đặc điểm và hạn chế — bỏ qua tính chuẩn hóa và cơ sở CLT</sub> |  |
