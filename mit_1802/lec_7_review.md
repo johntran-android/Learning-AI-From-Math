@@ -3,11 +3,49 @@
 📊 **Progress:** `16` Notes | `17` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**17 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Review — Dot product and cross product** · Ôn tập — Tích vô hướng và tích có hướng |
+| 1 | [Dot and cross products — review: dot product and law of cosines](#node-9zu69zs)<br><sub>Tích vô hướng và có hướng — ôn tập: tích vô hướng và định lý cosin</sub> |
+| 2 | [Dot and cross products — review: cross product and geometric applications](#node-7pf021k)<br><sub>Tích vô hướng và có hướng — ôn tập: tích có hướng và ứng dụng hình học</sub> |
+| | **Review — Lines, planes, and linear systems** · Ôn tập — Đường thẳng, mặt phẳng và hệ phương trình tuyến tính |
+| 3 | [Lines and linear systems — review: line and plane intersections](#node-eu6y262)<br><sub>Đường thẳng và hệ tuyến tính — ôn tập: giao điểm đường thẳng và mặt phẳng</sub> |
+| 4 | [Lines and linear systems — review: parametric equation of a line](#node-xroy4wf)<br><sub>Đường thẳng và hệ tuyến tính — ôn tập: phương trình tham số của đường thẳng</sub> |
+| 5 | [Lines and linear systems — review: solvability of system Ax = b](#node-g5g1qoh)<br><sub>Đường thẳng và hệ tuyến tính — ôn tập: tính khả giải của hệ Ax = b</sub> |
+| | **Exam problem — Matrix inverse via cofactors** · Bài tập ôn thi — Tìm ma trận nghịch đảo bằng cofactor |
+| 6 | [Matrix inversion — problem: missing entries in matrix inverse](#node-vl1pql7)<br><sub>Ma trận nghịch đảo — đề bài: các phần tử khuyết trong ma trận nghịch đảo</sub> |
+| 7 | [Matrix inversion — solution: calculating missing cofactors](#node-k0rokqx)<br><sub>Ma trận nghịch đảo — lời giải: tính các cofactor còn thiếu</sub> |
+| 8 | [Matrix inversion — check: confirming the missing entries](#node-4xgjhoi)<br><sub>Ma trận nghịch đảo — kiểm tra: xác nhận kết quả các phần tử khuyết</sub> |
+| | **Exam problem — Singular matrix and homogeneous system** · Bài tập ôn thi — Ma trận suy biến và hệ thuần nhất |
+| 9 | [Singular systems — method: finding parameter c for det(M) = 0](#node-qtouv0h)<br><sub>Hệ ma trận suy biến — phương pháp: tìm tham số c để det(M) = 0</sub> |
+| 10 | [Singular systems — check: verifying singularity at c = 1](#node-4zdlf2k)<br><sub>Hệ ma trận suy biến — kiểm tra: xác nhận tính suy biến tại c = 1</sub> |
+| 11 | [Singular systems — meaning: infinite solutions and redundant equations](#node-owgvif3)<br><sub>Hệ ma trận suy biến — ý nghĩa: vô số nghiệm và phương trình dư thừa</sub> |
+| 12 | [Singular systems — insight: intersection line as nullspace](#node-y9viisj)<br><sub>Hệ ma trận suy biến — hiểu sâu: giao tuyến chính là không gian hạt nhân</sub> |
+| 13 | [Singular systems — method: finding nullspace vector via cross product](#node-nr9g6wj)<br><sub>Hệ ma trận suy biến — phương pháp: tìm vector hạt nhân qua tích có hướng</sub> |
+| 14 | [Singular systems — visualization: planes intersecting along a line](#node-qmpuok0)<br><sub>Hệ ma trận suy biến — trực quan: các mặt phẳng cắt nhau theo giao tuyến</sub> |
+| | **Exam problem — Geometric applications of vectors** · Bài tập ôn thi — Ứng dụng hình học của vector |
+| 15 | [Vector geometry — example: triangle area and plane equation](#node-etl7cot)<br><sub>Hình học vector — ví dụ: diện tích tam giác và phương trình mặt phẳng</sub> |
+| 16 | [Vector geometry — example: line and plane intersection](#node-7uibm7o)<br><sub>Hình học vector — ví dụ: giao điểm giữa đường thẳng và mặt phẳng</sub> |
+| | **Exam problem — Derivative of vector dot product** · Bài tập ôn thi — Đạo hàm của tích vô hướng |
+| 17 | [Vector calculus — rule: derivative of R(t) · R(t)](#node-q78th75)<br><sub>Giải tích vector — quy tắc: đạo hàm của tích vô hướng R(t) · R(t)</sub> |
+
+---
+
 <a id="node-u3ru51m"></a>
 
 <br>
 
 <a id="node-9zu69zs"></a>
+
+## Dot and cross products — review: dot product and law of cosines
+<sub>Tích vô hướng và có hướng — ôn tập: tích vô hướng và định lý cosin</sub>
 
 <p align="center"><kbd><img src="assets/vvdmjkp416l.png" width="80%"></kbd></p>
 
@@ -65,6 +103,9 @@
 
 <a id="node-7pf021k"></a>
 
+### Dot and cross products — review: cross product and geometric applications
+<sub>Tích vô hướng và có hướng — ôn tập: tích có hướng và ứng dụng hình học</sub>
+
 <p align="center"><kbd><img src="assets/p3r62krkcuh.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -107,6 +148,9 @@
 
 <a id="node-eu6y262"></a>
 
+#### Lines and linear systems — review: line and plane intersections
+<sub>Đường thẳng và hệ tuyến tính — ôn tập: giao điểm đường thẳng và mặt phẳng</sub>
+
 <p align="center"><kbd><img src="assets/31oaet5ni5h.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -116,6 +160,9 @@
 <br>
 
 <a id="node-xroy4wf"></a>
+
+##### Lines and linear systems — review: parametric equation of a line
+<sub>Đường thẳng và hệ tuyến tính — ôn tập: phương trình tham số của đường thẳng</sub>
 
 <p align="center"><kbd><img src="assets/kp746sp7v5.png" width="80%"></kbd></p>
 
@@ -130,6 +177,9 @@
 <br>
 
 <a id="node-g5g1qoh"></a>
+
+###### Lines and linear systems — review: solvability of system Ax = b
+<sub>Đường thẳng và hệ tuyến tính — ôn tập: tính khả giải của hệ Ax = b</sub>
 
 <p align="center"><kbd><img src="assets/z0xs98rq8pc.png" width="80%"></kbd></p>
 
@@ -162,11 +212,17 @@
 
 <a id="node-vl1pql7"></a>
 
+###### Matrix inversion — problem: missing entries in matrix inverse
+<sub>Ma trận nghịch đảo — đề bài: các phần tử khuyết trong ma trận nghịch đảo</sub>
+
 <p align="center"><kbd><img src="assets/19ipo3mbltz.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-k0rokqx"></a>
+
+###### Matrix inversion — solution: calculating missing cofactors
+<sub>Ma trận nghịch đảo — lời giải: tính các cofactor còn thiếu</sub>
 
 <p align="center"><kbd><img src="assets/gkvlzx0j29h.png" width="80%"></kbd></p>
 
@@ -207,6 +263,9 @@
 
 <a id="node-4xgjhoi"></a>
 
+###### Matrix inversion — check: confirming the missing entries
+<sub>Ma trận nghịch đảo — kiểm tra: xác nhận kết quả các phần tử khuyết</sub>
+
 <p align="center"><kbd><img src="assets/p02f2dbfyh.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -215,6 +274,9 @@
 <br>
 
 <a id="node-qtouv0h"></a>
+
+###### Singular systems — method: finding parameter c for det(M) = 0
+<sub>Hệ ma trận suy biến — phương pháp: tìm tham số c để det(M) = 0</sub>
 
 <p align="center"><kbd><img src="assets/1iyxfe8z0p3.png" width="80%"></kbd></p>
 
@@ -263,6 +325,9 @@
 
 <a id="node-4zdlf2k"></a>
 
+###### Singular systems — check: verifying singularity at c = 1
+<sub>Hệ ma trận suy biến — kiểm tra: xác nhận tính suy biến tại c = 1</sub>
+
 <p align="center"><kbd><img src="assets/zorxddkbox.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -271,6 +336,9 @@
 <br>
 
 <a id="node-owgvif3"></a>
+
+###### Singular systems — meaning: infinite solutions and redundant equations
+<sub>Hệ ma trận suy biến — ý nghĩa: vô số nghiệm và phương trình dư thừa</sub>
 
 <p align="center"><kbd><img src="assets/yjjwhvtyne.png" width="80%"></kbd></p>
 
@@ -334,6 +402,9 @@
 
 <a id="node-y9viisj"></a>
 
+###### Singular systems — insight: intersection line as nullspace
+<sub>Hệ ma trận suy biến — hiểu sâu: giao tuyến chính là không gian hạt nhân</sub>
+
 <p align="center"><kbd><img src="assets/jlkzgculg28.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -366,6 +437,9 @@
 
 <a id="node-nr9g6wj"></a>
 
+###### Singular systems — method: finding nullspace vector via cross product
+<sub>Hệ ma trận suy biến — phương pháp: tìm vector hạt nhân qua tích có hướng</sub>
+
 <p align="center"><kbd><img src="assets/4513qf1lhh5.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -392,6 +466,9 @@
 
 <a id="node-qmpuok0"></a>
 
+###### Singular systems — visualization: planes intersecting along a line
+<sub>Hệ ma trận suy biến — trực quan: các mặt phẳng cắt nhau theo giao tuyến</sub>
+
 <p align="center"><kbd><img src="assets/eujtkluvhuu.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -401,6 +478,9 @@
 <br>
 
 <a id="node-etl7cot"></a>
+
+###### Vector geometry — example: triangle area and plane equation
+<sub>Hình học vector — ví dụ: diện tích tam giác và phương trình mặt phẳng</sub>
 
 <p align="center"><kbd><img src="assets/s558f2uk17e.png" width="80%"></kbd></p>
 
@@ -422,6 +502,9 @@
 
 <a id="node-7uibm7o"></a>
 
+###### Vector geometry — example: line and plane intersection
+<sub>Hình học vector — ví dụ: giao điểm giữa đường thẳng và mặt phẳng</sub>
+
 <p align="center"><kbd><img src="assets/fh70k3p536b.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -437,6 +520,9 @@
 <br>
 
 <a id="node-q78th75"></a>
+
+###### Vector calculus — rule: derivative of R(t) · R(t)
+<sub>Giải tích vector — quy tắc: đạo hàm của tích vô hướng R(t) · R(t)</sub>
 
 <p align="center"><kbd><img src="assets/403ri2xjh8q.png" width="80%"></kbd></p>
 
