@@ -3,13 +3,54 @@
 📊 **Progress:** `23` Notes | `24` Screenshots | `11` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**24 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Parametric equations of a line** · Phương trình tham số của đường thẳng |
+| 1 | [Parametric line — motivation: line as trajectory of a moving point](#node-lcp75rv)<br><sub>Đường thẳng tham số — động lực: đường thẳng là quỹ đạo điểm chuyển động</sub> |
+| 2 | [Parametric line — setup: moving point between two points](#node-n9ayvry)<br><sub>Đường thẳng tham số — thiết lập: điểm chuyển động giữa hai điểm</sub> |
+| 3 | [Parametric line — derivation (1/3): position vector relation](#node-n1g5lth)<br><sub>Đường thẳng tham số — dẫn xuất (1/3): hệ thức vector vị trí</sub> |
+| 4 | [Parametric line — derivation (2/3): geometric representation](#node-x6vkco7)<br><sub>Đường thẳng tham số — dẫn xuất (2/3): biểu diễn hình học</sub> |
+| 5 | [Parametric line — derivation (3/3): parametric component equations](#node-6c9n8da)<br><sub>Đường thẳng tham số — dẫn xuất (3/3): phương trình tọa độ tham số</sub> |
+| | **Intersection of a line and a plane** · Giao điểm của đường thẳng và mặt phẳng |
+| 6 | [Line-plane intersection — problem statement: intersection of line and plane](#node-2gkfx16)<br><sub>Giao điểm đường và mp — bài toán: đường thẳng cắt mặt phẳng</sub> |
+| 7 | [Line-plane intersection — formulation: relative position of two points to plane](#node-8fhzadq)<br><sub>Giao điểm đường và mp — đặt vấn đề: vị trí tương đối hai điểm với mặt phẳng</sub> |
+| 8 | [Line-plane intersection — method: checking sides via plane equation](#node-y8dlb83)<br><sub>Giao điểm đường và mp — phương pháp: xét phía mặt phẳng qua phương trình</sub> |
+| 9 | [Line-plane intersection — computation (1/2): dot product with normal vector](#node-1w2vyx2)<br><sub>Giao điểm đường và mp — tính toán (1/2): tích vô hướng với pháp vector</sub> |
+| 10 | [Line-plane intersection — computation (2/2): finding intersection parameter t](#node-psxx55b)<br><sub>Giao điểm đường và mp — tính toán (2/2): tìm tham số t của giao điểm</sub> |
+| | **Parametric equations of a cycloid** · Phương trình tham số của đường cycloid |
+| 11 | [Cycloid equations — motivation: trajectory of a rolling wheel point](#node-wom59iv)<br><sub>Đường cycloid — động lực: quỹ đạo điểm trên bánh xe lăn</sub> |
+| 12 | [Cycloid equations — setup: rolling wheel on horizontal axis](#node-lk6523i)<br><sub>Đường cycloid — thiết lập: bánh xe lăn trên trục hoành</sub> |
+| 13 | [Cycloid equations — geometric shape: trajectory curve of point P](#node-l3h6jc1)<br><sub>Đường cycloid — dạng hình học: đường cong quỹ đạo của điểm P</sub> |
+| 14 | [Cycloid equations — problem: finding coordinates of P in terms of θ](#node-l7hbkdv)<br><sub>Đường cycloid — bài toán: tìm tọa độ P theo góc θ</sub> |
+| 15 | [Cycloid equations — strategy: vector sum decomposition OP = OA + AB + BP](#node-xx0y2wk)<br><sub>Đường cycloid — chiến lược: phân tích tổng vector OP = OA + AB + BP</sub> |
+| 16 | [Cycloid equations — derivation (1/3): vector OA along x-axis](#node-emv1htv)<br><sub>Đường cycloid — dẫn xuất (1/3): vector OA dọc trục x</sub> |
+| 17 | [Cycloid equations — derivation (2/3): vectors AB and BP](#node-3s1a0ao)<br><sub>Đường cycloid — dẫn xuất (2/3): các vector AB và BP</sub> |
+| 18 | [Cycloid equations — formula: parametric equations of cycloid](#node-iz08e7n)<br><sub>Đường cycloid — công thức: phương trình tham số của cycloid</sub> |
+| | **Cycloid behavior near cusp via Taylor approximation** · Hình dạng cycloid tại điểm lùi qua xấp xỉ Taylor |
+| 19 | [Cycloid cusp — motivation: shape of trajectory near bottom contact](#node-hohnagb)<br><sub>Điểm lùi cycloid — động lực: dạng quỹ đạo gần điểm tiếp xúc đáy</sub> |
+| 20 | [Cycloid cusp — limitation: failure of first-order linear approximation](#node-u5s44n4)<br><sub>Điểm lùi cycloid — hạn chế: xấp xỉ tuyến tính bậc một không đủ</sub> |
+| 21 | [Cycloid cusp — tool: recall Taylor series expansion](#node-x71ifut)<br><sub>Điểm lùi cycloid — công cụ: nhắc lại khai triển chuỗi Taylor</sub> |
+| 22 | [Cycloid cusp — approximation (1/3): higher-order Taylor series for sin and cos](#node-wcsyz4h)<br><sub>Điểm lùi cycloid — xấp xỉ (1/3): chuỗi Taylor bậc cao cho sin và cos</sub> |
+| 23 | [Cycloid cusp — approximation (2/3): approximations for x(θ) and y(θ)](#node-sqvvidq)<br><sub>Điểm lùi cycloid — xấp xỉ (2/3): các xấp xỉ cho x(θ) và y(θ)</sub> |
+| 24 | [Cycloid cusp — conclusion (3/3): vertical slope and cusp shape](#node-4fy5j34)<br><sub>Điểm lùi cycloid — kết luận (3/3): tiếp tuyến thẳng đứng và dạng điểm lùi</sub> |
+
+---
+
 <a id="node-21w9gfu"></a>
 
 <br>
 
 <a id="node-lcp75rv"></a>
 
-## Phương trình tham số đường thẳng
+## Parametric line — motivation: line as trajectory of a moving point
+<sub>Đường thẳng tham số — động lực: đường thẳng là quỹ đạo điểm chuyển động</sub>
 
 <p align="center"><kbd><img src="assets/ek27821ka9g.png" width="80%"></kbd></p>
 
@@ -37,7 +78,8 @@
 
 <a id="node-n9ayvry"></a>
 
-### Phương trình tham số đường thẳng
+### Parametric line — setup: moving point between two points
+<sub>Đường thẳng tham số — thiết lập: điểm chuyển động giữa hai điểm</sub>
 
 <p align="center"><kbd><img src="assets/tk8upaskvbd.png" width="80%"></kbd></p>
 
@@ -55,7 +97,8 @@
 
 <a id="node-n1g5lth"></a>
 
-#### Vector vị trí điểm chuyển động
+#### Parametric line — derivation (1/3): position vector relation
+<sub>Đường thẳng tham số — dẫn xuất (1/3): hệ thức vector vị trí</sub>
 
 <p align="center"><kbd><img src="assets/iup236i6v9f.png" width="80%"></kbd></p>
 
@@ -74,7 +117,8 @@
 
 <a id="node-x6vkco7"></a>
 
-##### Phương trình tham số đường thẳng
+##### Parametric line — derivation (2/3): geometric representation
+<sub>Đường thẳng tham số — dẫn xuất (2/3): biểu diễn hình học</sub>
 
 <p align="center"><kbd><img src="assets/aijk80e87wk.png" width="80%"></kbd></p>
 
@@ -82,7 +126,8 @@
 
 <a id="node-6c9n8da"></a>
 
-###### Phương trình tham số đường thẳng
+###### Parametric line — derivation (3/3): parametric component equations
+<sub>Đường thẳng tham số — dẫn xuất (3/3): phương trình tọa độ tham số</sub>
 
 <p align="center"><kbd><img src="assets/m0ofbzyq6p.png" width="80%"></kbd></p>
 
@@ -152,7 +197,8 @@
 
 <a id="node-2gkfx16"></a>
 
-###### Giao điểm với mặt phẳng
+###### Line-plane intersection — problem statement: intersection of line and plane
+<sub>Giao điểm đường và mp — bài toán: đường thẳng cắt mặt phẳng</sub>
 
 <p align="center"><kbd><img src="assets/s4wlkhzye8.png" width="80%"></kbd></p>
 
@@ -164,7 +210,8 @@
 
 <a id="node-8fhzadq"></a>
 
-###### Điểm đối với mặt phẳng
+###### Line-plane intersection — formulation: relative position of two points to plane
+<sub>Giao điểm đường và mp — đặt vấn đề: vị trí tương đối hai điểm với mặt phẳng</sub>
 
 <p align="center"><kbd><img src="assets/y9vs1nx8u0a.png" width="80%"></kbd></p>
 
@@ -187,7 +234,8 @@
 
 <a id="node-y8dlb83"></a>
 
-###### Hai phía mặt phẳng
+###### Line-plane intersection — method: checking sides via plane equation
+<sub>Giao điểm đường và mp — phương pháp: xét phía mặt phẳng qua phương trình</sub>
 
 <p align="center"><kbd><img src="assets/yytv9uw9wb.png" width="80%"></kbd></p>
 
@@ -206,7 +254,8 @@
 
 <a id="node-1w2vyx2"></a>
 
-###### Tích vô hướng của Q(t)
+###### Line-plane intersection — computation (1/2): dot product with normal vector
+<sub>Giao điểm đường và mp — tính toán (1/2): tích vô hướng với pháp vector</sub>
 
 <p align="center"><kbd><img src="assets/yuaubnm2qwd.png" width="80%"></kbd></p>
 
@@ -229,7 +278,8 @@
 
 <a id="node-psxx55b"></a>
 
-###### Giao điểm với mặt phẳng
+###### Line-plane intersection — computation (2/2): finding intersection parameter t
+<sub>Giao điểm đường và mp — tính toán (2/2): tìm tham số t của giao điểm</sub>
 
 <p align="center"><kbd><img src="assets/xb30bw2gvyp.png" width="80%"></kbd></p>
 
@@ -241,7 +291,8 @@
 
 <a id="node-wom59iv"></a>
 
-###### Quỹ đạo Cycloid
+###### Cycloid equations — motivation: trajectory of a rolling wheel point
+<sub>Đường cycloid — động lực: quỹ đạo điểm trên bánh xe lăn</sub>
 
 <p align="center"><kbd><img src="assets/hspeycbo65s.png" width="80%"></kbd></p>
 
@@ -253,7 +304,8 @@
 
 <a id="node-lk6523i"></a>
 
-###### Đường Cycloid
+###### Cycloid equations — setup: rolling wheel on horizontal axis
+<sub>Đường cycloid — thiết lập: bánh xe lăn trên trục hoành</sub>
 
 <p align="center"><kbd><img src="assets/69ixlutdhzj.png" width="80%"></kbd></p>
 
@@ -265,7 +317,8 @@
 
 <a id="node-l3h6jc1"></a>
 
-###### Quỹ đạo đường Cycloid
+###### Cycloid equations — geometric shape: trajectory curve of point P
+<sub>Đường cycloid — dạng hình học: đường cong quỹ đạo của điểm P</sub>
 
 <p align="center"><kbd><img src="assets/bsm0hppd6a.png" width="80%"></kbd></p>
 
@@ -276,7 +329,8 @@
 
 <a id="node-l7hbkdv"></a>
 
-###### Hàm vị trí điểm P
+###### Cycloid equations — problem: finding coordinates of P in terms of θ
+<sub>Đường cycloid — bài toán: tìm tọa độ P theo góc θ</sub>
 
 <p align="center"><kbd><img src="assets/8fjn901g7sd.png" width="80%"></kbd></p>
 
@@ -288,7 +342,8 @@
 
 <a id="node-xx0y2wk"></a>
 
-###### Phân tích vector vị trí OP
+###### Cycloid equations — strategy: vector sum decomposition OP = OA + AB + BP
+<sub>Đường cycloid — chiến lược: phân tích tổng vector OP = OA + AB + BP</sub>
 
 <p align="center"><kbd><img src="assets/cddhjay99fg.png" width="80%"></kbd></p>
 
@@ -316,7 +371,8 @@
 
 <a id="node-emv1htv"></a>
 
-###### Tọa độ vector OA
+###### Cycloid equations — derivation (1/3): vector OA along x-axis
+<sub>Đường cycloid — dẫn xuất (1/3): vector OA dọc trục x</sub>
 
 <p align="center"><kbd><img src="assets/op7ele0ktin.png" width="80%"></kbd></p>
 
@@ -332,7 +388,8 @@
 
 <a id="node-3s1a0ao"></a>
 
-###### Tọa độ vector BP
+###### Cycloid equations — derivation (2/3): vectors AB and BP
+<sub>Đường cycloid — dẫn xuất (2/3): các vector AB và BP</sub>
 
 <p align="center"><kbd><img src="assets/llddpgzdmd.png" width="80%"></kbd></p>
 
@@ -363,7 +420,8 @@
 
 <a id="node-iz08e7n"></a>
 
-###### Tọa độ điểm P theo θ
+###### Cycloid equations — formula: parametric equations of cycloid
+<sub>Đường cycloid — công thức: phương trình tham số của cycloid</sub>
 
 <p align="center"><kbd><img src="assets/n01igwbbal.png" width="80%"></kbd></p>
 
@@ -385,13 +443,14 @@
 > **💡 Deeper notes**
 > - Về mặt ký hiệu hình thức, vector thường được viết ở dạng thành phần ⟨x(θ), y(θ)⟩, tương ứng trực tiếp với điểm tọa độ P(x(θ), y(θ)) trong mặt phẳng Oxy.
 
-**🔗 See also:** [Vector vị trí đường Cycloid](./lec_6_velocity_acceleration_keplers_second_law.md#node-k44c7aj)
+**🔗 See also:** [Velocity and acceleration — example: position vector of a cycloid](./lec_6_velocity_acceleration_keplers_second_law.md#node-k44c7aj)
 
 <br>
 
 <a id="node-hohnagb"></a>
 
-###### Quỹ đạo điểm P gần đáy
+###### Cycloid cusp — motivation: shape of trajectory near bottom contact
+<sub>Điểm lùi cycloid — động lực: dạng quỹ đạo gần điểm tiếp xúc đáy</sub>
 
 <p align="center"><kbd><img src="assets/qnzv0dia6tr.png" width="80%"></kbd></p>
 
@@ -403,7 +462,8 @@
 
 <a id="node-u5s44n4"></a>
 
-###### Xấp xỉ góc nhỏ
+###### Cycloid cusp — limitation: failure of first-order linear approximation
+<sub>Điểm lùi cycloid — hạn chế: xấp xỉ tuyến tính bậc một không đủ</sub>
 
 <p align="center"><kbd><img src="assets/qau4wh7ammj.png" width="80%"></kbd></p>
 
@@ -453,7 +513,8 @@
 
 <a id="node-x71ifut"></a>
 
-###### Khai triển Taylor
+###### Cycloid cusp — tool: recall Taylor series expansion
+<sub>Điểm lùi cycloid — công cụ: nhắc lại khai triển chuỗi Taylor</sub>
 
 <p align="center"><kbd><img src="assets/p3n6xbcyjq.png" width="80%"></kbd></p>
 
@@ -511,7 +572,8 @@
 
 <a id="node-wcsyz4h"></a>
 
-###### Xấp xỉ Taylor sin, cos
+###### Cycloid cusp — approximation (1/3): higher-order Taylor series for sin and cos
+<sub>Điểm lùi cycloid — xấp xỉ (1/3): chuỗi Taylor bậc cao cho sin và cos</sub>
 
 <p align="center"><kbd><img src="assets/evpkb1mrjo.png" width="80%"></kbd></p>
 
@@ -554,7 +616,8 @@
 
 <a id="node-sqvvidq"></a>
 
-###### Xấp xỉ x(θ) và y(θ)
+###### Cycloid cusp — approximation (2/3): approximations for x(θ) and y(θ)
+<sub>Điểm lùi cycloid — xấp xỉ (2/3): các xấp xỉ cho x(θ) và y(θ)</sub>
 
 <p align="center"><kbd><img src="assets/lkopctn4a.png" width="80%"></kbd></p>
 
@@ -589,7 +652,8 @@
 
 <a id="node-4fy5j34"></a>
 
-###### Độ dốc tại điểm tiếp xúc
+###### Cycloid cusp — conclusion (3/3): vertical slope and cusp shape
+<sub>Điểm lùi cycloid — kết luận (3/3): tiếp tuyến thẳng đứng và dạng điểm lùi</sub>
 
 <p align="center"><kbd><img src="assets/fcnavmbg4nu.png" width="80%"></kbd></p>
 
