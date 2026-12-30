@@ -3,11 +3,62 @@
 📊 **Progress:** `26` Notes | `29` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**27 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 27 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Green's theorem** · Định lý Green |
+| 1 | [Green's theorem — motivation: curl and conservative fields](#node-os394gk)<br><sub>Định lý Green — động lực: curl và trường bảo toàn</sub> |
+| 2 | [Green's theorem — motivation: alternative to direct line integrals](#node-xec5fno)<br><sub>Định lý Green — động lực: giải pháp thay thế tích phân đường</sub> |
+| 3 | [Green's theorem — statement](#node-uwq7vq5)<br><sub>Định lý Green — phát biểu</sub> |
+| | **Example — Line integral on a shifted circle** · Ví dụ — Tích phân đường trên đường tròn lệch tâm |
+| 4 | [Example — setup: unit circle centered at (2,0)](#node-rxcmnkg)<br><sub>Ví dụ — thiết lập: đường tròn đơn vị tâm tại (2,0)</sub> |
+| 5 | [Example — vector field and difficulty of direct parametrization](#node-16prbwh)<br><sub>Ví dụ — trường vector và sự phức tạp khi tính trực tiếp</sub> |
+| 6 | [Example — setting up double integral via Green's theorem](#node-o6opbfx)<br><sub>Ví dụ — thiết lập tích phân kép theo định lý Green</sub> |
+| 7 | [Example — computing the curl of the vector field](#node-6eyvcu8)<br><sub>Ví dụ — tính curl của trường vector</sub> |
+| 8 | [Example — rewriting integral in terms of center of mass](#node-t8iykun)<br><sub>Ví dụ — viết lại tích phân theo tọa độ trọng tâm</sub> |
+| 9 | [Example — geometric values of center of mass and area](#node-aht7k8c)<br><sub>Ví dụ — giá trị hình học của trọng tâm và diện tích</sub> |
+| 10 | [Example — final result of the line integral](#node-u250jr0)<br><sub>Ví dụ — kết quả cuối cùng của tích phân đường</sub> |
+| | **Curl and conservative fields** · Curl và trường bảo toàn |
+| 11 | [Conservative fields — implication of zero curl from Green's theorem](#node-xys8png)<br><sub>Trường bảo toàn — hệ quả curl triệt tiêu từ định lý Green</sub> |
+| 12 | [Conservative fields — counterexample with undefined origin point](#node-97c2dnv)<br><sub>Trường bảo toàn — phản ví dụ với điểm gốc tọa độ không xác định</sub> |
+| | **Proof of Green's theorem** · Chứng minh định lý Green |
+| 13 | [Proof of Green's theorem — strategy (1/14): splitting into M and N components](#node-z9qdvrt)<br><sub>Chứng minh định lý Green — chiến lược (1/14): tách thành phần M và N</sub> |
+| 14 | [Proof of Green's theorem — strategy (2/14): region decomposition](#node-froex8r)<br><sub>Chứng minh định lý Green — chiến lược (2/14): phân rã miền tích phân</sub> |
+| 15 | [Proof of Green's theorem — strategy (3/14): boundary cancellation of subregions](#node-th3886j)<br><sub>Chứng minh định lý Green — chiến lược (3/14): triệt tiêu biên của các miền con</sub> |
+| 16 | [Proof of Green's theorem — strategy (4/14): decomposing into simple regions](#node-c6uibov)<br><sub>Chứng minh định lý Green — chiến lược (4/14): phân rã thành các miền đơn giản</sub> |
+| 17 | [Proof of Green's theorem — definition (5/14): vertically simple regions](#node-jf2z07a)<br><sub>Chứng minh định lý Green — định nghĩa (5/14): miền đơn giản theo phương đứng</sub> |
+| 18 | [Proof of Green's theorem — setup (6/14): boundary curves of vertically simple region](#node-yf7wy7o)<br><sub>Chứng minh định lý Green — thiết lập (6/14): các đường biên của miền đơn giản</sub> |
+| 19 | [Proof of Green's theorem — step (7/14): line integral on bottom boundary](#node-uoi20fe)<br><sub>Chứng minh định lý Green — bước (7/14): tích phân đường trên biên dưới</sub> |
+| 20 | [Proof of Green's theorem — step (8/14): line integral on vertical boundaries](#node-ilxeazv)<br><sub>Chứng minh định lý Green — bước (8/14): tích phân đường trên các biên đứng</sub> |
+| 21 | [Proof of Green's theorem — step (9/14): total line integral of M dx](#node-0c2s8gb)<br><sub>Chứng minh định lý Green — bước (9/14): tổng tích phân đường của M dx</sub> |
+| 22 | [Proof of Green's theorem — step (10/14): setting up iterated double integral](#node-85x7k1b)<br><sub>Chứng minh định lý Green — bước (10/14): thiết lập tích phân kép lặp</sub> |
+| 23 | [Proof of Green's theorem — step (11/14): integrating inner derivative via FTC](#node-voqwv6l)<br><sub>Chứng minh định lý Green — bước (11/14): tích phân đạo hàm trong nhờ FTC</sub> |
+| 24 | [Proof of Green's theorem — step (12/14): evaluating inner integral](#node-ahgdgpw)<br><sub>Chứng minh định lý Green — bước (12/14): tính tích phân bên trong</sub> |
+| 25 | [Proof of Green's theorem — step (13/14): matching double and line integrals](#node-fie91hk)<br><sub>Chứng minh định lý Green — bước (13/14): đối chiếu tích phân kép và tích phân đường</sub> |
+| 26 | [Proof of Green's theorem — conclusion (14/14): extension to general regions](#node-r7rjnrd)<br><sub>Chứng minh định lý Green — kết luận (14/14): mở rộng cho miền tổng quát</sub> |
+| | **Application — Planimeter** · Ứng dụng — Planimeter |
+| 27 | [Planimeter — measuring area using line integrals](#node-qa69513)<br><sub>Planimeter — đo diện tích bằng tích phân đường</sub> |
+
+</details>
+
+---
+
 <a id="node-looaf07"></a>
 
 <br>
 
 <a id="node-os394gk"></a>
+
+## Green's theorem — motivation: curl and conservative fields
+<sub>Định lý Green — động lực: curl và trường bảo toàn</sub>
 
 <p align="center"><kbd><img src="assets/9851pbdzyy7.png" width="80%"></kbd></p>
 
@@ -30,6 +81,9 @@
 
 <a id="node-xec5fno"></a>
 
+### Green's theorem — motivation: alternative to direct line integrals
+<sub>Định lý Green — động lực: giải pháp thay thế tích phân đường</sub>
+
 <p align="center"><kbd><img src="assets/metuz7qvo7k.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -41,6 +95,9 @@
 <br>
 
 <a id="node-uwq7vq5"></a>
+
+#### Green's theorem — statement
+<sub>Định lý Green — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/q5wqdj5ynq.png" width="80%"></kbd></p>
 
@@ -79,6 +136,9 @@
 
 <a id="node-rxcmnkg"></a>
 
+##### Example — setup: unit circle centered at (2,0)
+<sub>Ví dụ — thiết lập: đường tròn đơn vị tâm tại (2,0)</sub>
+
 <p align="center"><kbd><img src="assets/vow5vjp15kk.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -91,6 +151,9 @@
 <br>
 
 <a id="node-16prbwh"></a>
+
+###### Example — vector field and difficulty of direct parametrization
+<sub>Ví dụ — trường vector và sự phức tạp khi tính trực tiếp</sub>
 
 <p align="center"><kbd><img src="assets/7807my6aeq3.png" width="80%"></kbd></p>
 
@@ -121,6 +184,9 @@
 
 <a id="node-o6opbfx"></a>
 
+###### Example — setting up double integral via Green's theorem
+<sub>Ví dụ — thiết lập tích phân kép theo định lý Green</sub>
+
 <p align="center"><kbd><img src="assets/xtjmfd5pski.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -142,6 +208,9 @@
 
 <a id="node-6eyvcu8"></a>
 
+###### Example — computing the curl of the vector field
+<sub>Ví dụ — tính curl của trường vector</sub>
+
 <p align="center"><kbd><img src="assets/6kin6z9eogy.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -155,6 +224,9 @@
 <br>
 
 <a id="node-t8iykun"></a>
+
+###### Example — rewriting integral in terms of center of mass
+<sub>Ví dụ — viết lại tích phân theo tọa độ trọng tâm</sub>
 
 <p align="center"><kbd><img src="assets/g43qex2eo8m.png" width="80%"></kbd></p>
 
@@ -187,17 +259,23 @@
 >
 > **Tích phân kép trên vùng R của x . dA = x_bar * Diện tích vùng R**
 
-**🔗 See also:** [linked note](./lec_17_double_integrals_in_polar_coordinates.md#node-8twb2v4) · [linked note](./lec_17_double_integrals_in_polar_coordinates.md#node-8uiv5d5)
+**🔗 See also:** [Applications — coordinates of the center of mass](./lec_17_double_integrals_in_polar_coordinates.md#node-8twb2v4) · [Applications — finding total mass with variable density](./lec_17_double_integrals_in_polar_coordinates.md#node-8uiv5d5)
 
 <br>
 
 <a id="node-aht7k8c"></a>
+
+###### Example — geometric values of center of mass and area
+<sub>Ví dụ — giá trị hình học của trọng tâm và diện tích</sub>
 
 <p align="center"><kbd><img src="assets/5bvy1n9to23.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-u250jr0"></a>
+
+###### Example — final result of the line integral
+<sub>Ví dụ — kết quả cuối cùng của tích phân đường</sub>
 
 <p align="center"><kbd><img src="assets/21i8qf1nq75.png" width="80%"></kbd></p>
 
@@ -219,6 +297,9 @@
 
 <a id="node-xys8png"></a>
 
+###### Conservative fields — implication of zero curl from Green's theorem
+<sub>Trường bảo toàn — hệ quả curl triệt tiêu từ định lý Green</sub>
+
 <p align="center"><kbd><img src="assets/tnismaf0799.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/z3audq98vlf.png" width="80%"></kbd></p>
@@ -232,6 +313,9 @@
 <br>
 
 <a id="node-97c2dnv"></a>
+
+###### Conservative fields — counterexample with undefined origin point
+<sub>Trường bảo toàn — phản ví dụ với điểm gốc tọa độ không xác định</sub>
 
 <p align="center"><kbd><img src="assets/93tksj7yyyl.png" width="80%"></kbd></p>
 
@@ -254,6 +338,9 @@
 <br>
 
 <a id="node-z9qdvrt"></a>
+
+###### Proof of Green's theorem — strategy (1/14): splitting into M and N components
+<sub>Chứng minh định lý Green — chiến lược (1/14): tách thành phần M và N</sub>
 
 <p align="center"><kbd><img src="assets/8y4r2tg7n1w.png" width="80%"></kbd></p>
 
@@ -299,6 +386,9 @@
 
 <a id="node-froex8r"></a>
 
+###### Proof of Green's theorem — strategy (2/14): region decomposition
+<sub>Chứng minh định lý Green — chiến lược (2/14): phân rã miền tích phân</sub>
+
 <p align="center"><kbd><img src="assets/do8u0nswxct.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -309,6 +399,9 @@
 <br>
 
 <a id="node-th3886j"></a>
+
+###### Proof of Green's theorem — strategy (3/14): boundary cancellation of subregions
+<sub>Chứng minh định lý Green — chiến lược (3/14): triệt tiêu biên của các miền con</sub>
 
 <p align="center"><kbd><img src="assets/o8kk96f1iik.png" width="80%"></kbd></p>
 
@@ -338,6 +431,9 @@
 
 <a id="node-c6uibov"></a>
 
+###### Proof of Green's theorem — strategy (4/14): decomposing into simple regions
+<sub>Chứng minh định lý Green — chiến lược (4/14): phân rã thành các miền đơn giản</sub>
+
 <p align="center"><kbd><img src="assets/67rn3mioxrw.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -348,6 +444,9 @@
 
 <a id="node-jf2z07a"></a>
 
+###### Proof of Green's theorem — definition (5/14): vertically simple regions
+<sub>Chứng minh định lý Green — định nghĩa (5/14): miền đơn giản theo phương đứng</sub>
+
 <p align="center"><kbd><img src="assets/5dohu11f9ox.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -357,6 +456,9 @@
 <br>
 
 <a id="node-yf7wy7o"></a>
+
+###### Proof of Green's theorem — setup (6/14): boundary curves of vertically simple region
+<sub>Chứng minh định lý Green — thiết lập (6/14): các đường biên của miền đơn giản</sub>
 
 <p align="center"><kbd><img src="assets/veuhp6fhhi.png" width="80%"></kbd></p>
 
@@ -371,6 +473,9 @@
 <br>
 
 <a id="node-uoi20fe"></a>
+
+###### Proof of Green's theorem — step (7/14): line integral on bottom boundary
+<sub>Chứng minh định lý Green — bước (7/14): tích phân đường trên biên dưới</sub>
 
 <p align="center"><kbd><img src="assets/xn3du1083sd.png" width="80%"></kbd></p>
 
@@ -391,6 +496,9 @@
 <br>
 
 <a id="node-ilxeazv"></a>
+
+###### Proof of Green's theorem — step (8/14): line integral on vertical boundaries
+<sub>Chứng minh định lý Green — bước (8/14): tích phân đường trên các biên đứng</sub>
 
 <p align="center"><kbd><img src="assets/l4r9asay5en.png" width="80%"></kbd></p>
 
@@ -422,6 +530,9 @@
 
 <a id="node-0c2s8gb"></a>
 
+###### Proof of Green's theorem — step (9/14): total line integral of M dx
+<sub>Chứng minh định lý Green — bước (9/14): tổng tích phân đường của M dx</sub>
+
 <p align="center"><kbd><img src="assets/ygo3ujwui8a.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/oe98mqxpd4.png" width="80%"></kbd></p>
@@ -442,11 +553,14 @@
 >
 > tích phân từ a đến b của M(x, f1(x)) dx - tích phân từ a đến b của M(x, f2(x)) dx
 
-**🔗 See also:** [linked note](#node-fie91hk)
+**🔗 See also:** [Proof of Green's theorem — step (13/14): matching double and line integrals](#node-fie91hk)
 
 <br>
 
 <a id="node-85x7k1b"></a>
+
+###### Proof of Green's theorem — step (10/14): setting up iterated double integral
+<sub>Chứng minh định lý Green — bước (10/14): thiết lập tích phân kép lặp</sub>
 
 <p align="center"><kbd><img src="assets/7hzvo3c3eyt.png" width="80%"></kbd></p>
 
@@ -465,6 +579,9 @@
 <br>
 
 <a id="node-voqwv6l"></a>
+
+###### Proof of Green's theorem — step (11/14): integrating inner derivative via FTC
+<sub>Chứng minh định lý Green — bước (11/14): tích phân đạo hàm trong nhờ FTC</sub>
 
 <p align="center"><kbd><img src="assets/0mflsrdt5pc.png" width="80%"></kbd></p>
 
@@ -495,6 +612,9 @@
 
 <a id="node-ahgdgpw"></a>
 
+###### Proof of Green's theorem — step (12/14): evaluating inner integral
+<sub>Chứng minh định lý Green — bước (12/14): tính tích phân bên trong</sub>
+
 <p align="center"><kbd><img src="assets/q3o8zkvwroe.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -503,6 +623,9 @@
 <br>
 
 <a id="node-fie91hk"></a>
+
+###### Proof of Green's theorem — step (13/14): matching double and line integrals
+<sub>Chứng minh định lý Green — bước (13/14): đối chiếu tích phân kép và tích phân đường</sub>
 
 <p align="center"><kbd><img src="assets/rq3l03gunbf.png" width="80%"></kbd></p>
 
@@ -514,11 +637,14 @@
 >
 > Và đây chính là y như vế trái, vậy là ta đã chứng minh xong
 
-**🔗 See also:** [linked note](#node-0c2s8gb)
+**🔗 See also:** [Proof of Green's theorem — step (9/14): total line integral of M dx](#node-0c2s8gb)
 
 <br>
 
 <a id="node-r7rjnrd"></a>
+
+###### Proof of Green's theorem — conclusion (14/14): extension to general regions
+<sub>Chứng minh định lý Green — kết luận (14/14): mở rộng cho miền tổng quát</sub>
 
 <p align="center"><kbd><img src="assets/zu7t0z62unn.png" width="80%"></kbd></p>
 
@@ -552,6 +678,9 @@
 <br>
 
 <a id="node-qa69513"></a>
+
+###### Planimeter — measuring area using line integrals
+<sub>Planimeter — đo diện tích bằng tích phân đường</sub>
 
 <p align="center"><kbd><img src="assets/7y45ucojnse.png" width="80%"></kbd></p>
 
