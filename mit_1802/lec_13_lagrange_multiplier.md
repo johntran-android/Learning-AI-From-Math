@@ -3,13 +3,70 @@
 📊 **Progress:** `33` Notes | `36` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**34 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 34 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Introduction to constrained optimization** · Mở đầu về tối ưu hóa có ràng buộc |
+| 1 | [Introduction — motivation and non-independent variables](#node-x188mgg)<br><sub>Mở đầu — động lực và các biến không độc lập</sub> |
+| 2 | [Introduction — limitation of variable substitution](#node-7i23w03)<br><sub>Mở đầu — hạn chế của phương pháp thế biến</sub> |
+| 3 | [Introduction — failure of standard critical points under constraints](#node-rf4p6n1)<br><sub>Mở đầu — điểm dừng thông thường không thỏa ràng buộc</sub> |
+| | **Geometric condition of Lagrange multipliers** · Điều kiện hình học của nhân tử Lagrange |
+| 4 | [Geometric condition — motivation with closest point on hyperbola](#node-d0sckz1)<br><sub>Điều kiện hình học — động lực từ điểm gần nhất trên hypebol</sub> |
+| 5 | [Geometric condition — simplifying distance function to squared distance](#node-kfg1du8)<br><sub>Điều kiện hình học — đơn giản hóa hàm khoảng cách thành bình phương</sub> |
+| 6 | [Geometric condition — tangency between level curves of f and g](#node-ct7ky2l)<br><sub>Điều kiện hình học — sự tiếp xúc giữa đường đồng mức của f và g</sub> |
+| 7 | [Geometric condition — extremum criterion as tangency of level curves](#node-qvo1h0d)<br><sub>Điều kiện hình học — tiêu chuẩn cực trị là tiếp xúc đường đồng mức</sub> |
+| 8 | [Geometric condition — tangent curves imply parallel normal gradients](#node-h0mt9ko)<br><sub>Điều kiện hình học — tiếp tuyến dẫn đến các gradient pháp tuyến song song</sub> |
+| 9 | [Geometric condition — visualizing parallel gradients on level curves](#node-qx1rfh0)<br><sub>Điều kiện hình học — minh họa trực quan gradient song song trên đường mức</sub> |
+| 10 | [Geometric condition — geometric alignment of gradients at the minimum](#node-ytsildx)<br><sub>Điều kiện hình học — gradient cùng phương tại điểm cực tiểu</sub> |
+| 11 | [Geometric condition — formulation of ∇f = λ∇g with multiplier λ](#node-k8hb1jr)<br><sub>Điều kiện hình học — công thức ∇f = λ∇g với nhân tử λ</sub> |
+| | **Example: Distance to hyperbola** · Ví dụ: Khoảng cách tới hypebol |
+| 12 | [Distance to hyperbola — converting ∇f = λ∇g into scalar equations](#node-0ktj9wl)<br><sub>Khoảng cách tới hypebol — chuyển ∇f = λ∇g thành hệ phương trình vô hướng</sub> |
+| 13 | [Distance to hyperbola — counting equations including the constraint](#node-evuuore)<br><sub>Khoảng cách tới hypebol — đếm số phương trình bao gồm cả ràng buộc</sub> |
+| 14 | [Distance to hyperbola — explicit system of equations for the hyperbola](#node-dppablo)<br><sub>Khoảng cách tới hypebol — hệ phương trình cụ thể cho bài toán hypebol</sub> |
+| 15 | [Distance to hyperbola — questions on gradient orientation and multiplier sign](#node-wz1m4n0)<br><sub>Khoảng cách tới hypebol — giải đáp về hướng gradient và dấu của nhân tử</sub> |
+| 16 | [Distance to hyperbola — general difficulty of solving nonlinear systems](#node-q433w3t)<br><sub>Khoảng cách tới hypebol — khó khăn chung khi giải hệ phi tuyến</sub> |
+| 17 | [Distance to hyperbola — matrix formulation of the linear part](#node-0d4gvz6)<br><sub>Khoảng cách tới hypebol — dạng ma trận cho phần phương trình tuyến tính</sub> |
+| 18 | [Distance to hyperbola — singularity condition det(M) = 0 for solutions](#node-m09xu4i)<br><sub>Khoảng cách tới hypebol — điều kiện ma trận suy biến det(M) = 0 để có nghiệm</sub> |
+| 19 | [Distance to hyperbola — computing determinant to find λ = ±2](#node-44py3ro)<br><sub>Khoảng cách tới hypebol — tính định thức để tìm λ = ±2</sub> |
+| 20 | [Distance to hyperbola — solving for candidate points (±√3, ±√3)](#node-pm2nglp)<br><sub>Khoảng cách tới hypebol — tìm các điểm khả dĩ (±√3, ±√3)</sub> |
+| 21 | [Distance to hyperbola — geometric confirmation of candidate points](#node-gcyxb7a)<br><sub>Khoảng cách tới hypebol — kiểm tra hình học các điểm tìm được</sub> |
+| 22 | [Distance to hyperbola — role of λ as the scaling multiplier](#node-h50gftn)<br><sub>Khoảng cách tới hypebol — vai trò của λ như hệ số tỷ lệ</sub> |
+| | **Justification via directional derivatives** · Biện minh bằng đạo hàm theo hướng |
+| 23 | [Justification — vanishing derivative of f along the constraint curve](#node-06y5vzs)<br><sub>Biện minh — đạo hàm của f triệt tiêu dọc theo đường ràng buộc</sub> |
+| 24 | [Justification — dot product ∇f · û = 0 implies ∇f ⊥ tangent plane](#node-utsfctn)<br><sub>Biện minh — tích vô hướng ∇f · û = 0 nghĩa là ∇f vuông góc tiếp diện</sub> |
+| 25 | [Justification — concluding ∇f is parallel to ∇g](#node-i73th7j)<br><sub>Biện minh — kết luận ∇f song song với ∇g</sub> |
+| | **Classifying extrema and limitations** · Phân loại cực trị và hạn chế |
+| 26 | [Classifying extrema — inability of multipliers to distinguish min from max](#node-xnajpsm)<br><sub>Phân loại cực trị — nhân tử không tự phân biệt được cực đại hay cực tiểu</sub> |
+| 27 | [Classifying extrema — comparing function values and checking asymptotic behavior](#node-z45c9jr)<br><sub>Phân loại cực trị — so sánh giá trị hàm và xét hành vi ở vô cực</sub> |
+| 28 | [Classifying extrema — strategy when the existence of an extremum is guaranteed](#node-82op4qe)<br><sub>Phân loại cực trị — chiến lược khi biết chắc chắn cực trị tồn tại</sub> |
+| | **Example: Minimizing pyramid surface area** · Ví dụ: Cực tiểu hóa diện tích kim tự tháp |
+| 29 | [Pyramid surface area — problem statement with fixed base and volume](#node-480la56)<br><sub>Diện tích kim tự tháp — phát biểu bài toán với đáy và thể tích cố định</sub> |
+| 30 | [Pyramid surface area — fixed height and drawbacks of cross product formulation](#node-zn1fzyw)<br><sub>Diện tích kim tự tháp — chiều cao cố định và bất lợi khi dùng tích có hướng</sub> |
+| 31 | [Pyramid surface area — expressing face areas using base-plane distances](#node-hxbl3i0)<br><sub>Diện tích kim tự tháp — biểu diễn diện tích mặt bên qua khoảng cách mặt đáy</sub> |
+| 32 | [Pyramid surface area — formulating objective function and area constraint](#node-s9pc6c3)<br><sub>Diện tích kim tự tháp — thiết lập hàm mục tiêu và ràng buộc diện tích</sub> |
+| 33 | [Pyramid surface area — setting up Lagrange multiplier equations](#node-loexta6)<br><sub>Diện tích kim tự tháp — thiết lập hệ phương trình nhân tử Lagrange</sub> |
+| 34 | [Pyramid surface area — solution identifying apex projection as incenter](#node-nmf5yko)<br><sub>Diện tích kim tự tháp — nghiệm chỉ ra hình chiếu đỉnh là tâm nội tiếp</sub> |
+
+</details>
+
+---
+
 <a id="node-1tuchzg"></a>
 
 <br>
 
 <a id="node-x188mgg"></a>
 
-## Introduction to Lagrange Multipliers
+## Introduction — motivation and non-independent variables
+<sub>Mở đầu — động lực và các biến không độc lập</sub>
 
 <p align="center"><kbd><img src="assets/n1g8sffat38.png" width="80%"></kbd></p>
 
@@ -41,7 +98,8 @@
 
 <a id="node-7i23w03"></a>
 
-### Lagrange Multipliers
+### Introduction — limitation of variable substitution
+<sub>Mở đầu — hạn chế của phương pháp thế biến</sub>
 
 <p align="center"><kbd><img src="assets/g7ml63gvrss.png" width="80%"></kbd></p>
 
@@ -66,7 +124,8 @@
 
 <a id="node-rf4p6n1"></a>
 
-#### Introduction to Lagrange Multipliers
+#### Introduction — failure of standard critical points under constraints
+<sub>Mở đầu — điểm dừng thông thường không thỏa ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/3tjmo72uxg9.png" width="80%"></kbd></p>
 
@@ -79,7 +138,8 @@
 
 <a id="node-d0sckz1"></a>
 
-##### Lagrange Multipliers Optimization Example
+##### Geometric condition — motivation with closest point on hyperbola
+<sub>Điều kiện hình học — động lực từ điểm gần nhất trên hypebol</sub>
 
 <p align="center"><kbd><img src="assets/5sbyyo021dt.png" width="80%"></kbd></p>
 
@@ -92,7 +152,8 @@
 
 <a id="node-kfg1du8"></a>
 
-###### Minimizing Distance to Hyperbola
+###### Geometric condition — simplifying distance function to squared distance
+<sub>Điều kiện hình học — đơn giản hóa hàm khoảng cách thành bình phương</sub>
 
 <p align="center"><kbd><img src="assets/dojzx7mrxxw.png" width="80%"></kbd></p>
 
@@ -105,7 +166,8 @@
 
 <a id="node-ct7ky2l"></a>
 
-###### Lagrange Multipliers with Two Variables
+###### Geometric condition — tangency between level curves of f and g
+<sub>Điều kiện hình học — sự tiếp xúc giữa đường đồng mức của f và g</sub>
 
 <p align="center"><kbd><img src="assets/wm1iem8j4z.png" width="80%"></kbd></p>
 
@@ -143,7 +205,8 @@
 
 <a id="node-qvo1h0d"></a>
 
-###### Minimizing Distance to Hyperbola
+###### Geometric condition — extremum criterion as tangency of level curves
+<sub>Điều kiện hình học — tiêu chuẩn cực trị là tiếp xúc đường đồng mức</sub>
 
 <p align="center"><kbd><img src="assets/ia02c04g7b.png" width="80%"></kbd></p>
 
@@ -168,7 +231,8 @@
 
 <a id="node-h0mt9ko"></a>
 
-###### Parallel Gradients of Level Curves
+###### Geometric condition — tangent curves imply parallel normal gradients
+<sub>Điều kiện hình học — tiếp tuyến dẫn đến các gradient pháp tuyến song song</sub>
 
 <p align="center"><kbd><img src="assets/f4y22tjs3f.png" width="80%"></kbd></p>
 
@@ -202,13 +266,14 @@
 >
 > **∇F = CONSTANT*∇G**
 
-**🔗 See also:** [linked note](./lec_12_gradient_directional_derivative_tangent_plane.md#node-ttjrg7j) · [Lagrange Multipliers](./lec_15_partial_differentials_equations.md#node-7wnt4tc)
+**🔗 See also:** [Gradient ⊥ level surface — statement](./lec_12_gradient_directional_derivative_tangent_plane.md#node-ttjrg7j) · [Lagrange multipliers — geometric intuition and condition ∇f = λ∇g](./lec_15_partial_differentials_equations.md#node-7wnt4tc)
 
 <br>
 
 <a id="node-qx1rfh0"></a>
 
-###### Gradient and Level Curves
+###### Geometric condition — visualizing parallel gradients on level curves
+<sub>Điều kiện hình học — minh họa trực quan gradient song song trên đường mức</sub>
 
 <p align="center"><kbd><img src="assets/61n3n2q26fh.png" width="80%"></kbd></p>
 
@@ -216,7 +281,8 @@
 
 <a id="node-ytsildx"></a>
 
-###### Lagrange Multipliers Geometric Interpretation
+###### Geometric condition — geometric alignment of gradients at the minimum
+<sub>Điều kiện hình học — gradient cùng phương tại điểm cực tiểu</sub>
 
 <p align="center"><kbd><img src="assets/w154odvefor.png" width="80%"></kbd></p>
 
@@ -228,7 +294,8 @@
 
 <a id="node-k8hb1jr"></a>
 
-###### Lagrange Multipliers and Level Curves
+###### Geometric condition — formulation of ∇f = λ∇g with multiplier λ
+<sub>Điều kiện hình học — công thức ∇f = λ∇g với nhân tử λ</sub>
 
 <p align="center"><kbd><img src="assets/9rxjaveoose.png" width="80%"></kbd></p>
 
@@ -243,7 +310,8 @@
 
 <a id="node-0ktj9wl"></a>
 
-###### Method of Lagrange Multipliers
+###### Distance to hyperbola — converting ∇f = λ∇g into scalar equations
+<sub>Khoảng cách tới hypebol — chuyển ∇f = λ∇g thành hệ phương trình vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/zt7d1uvpo3m.png" width="80%"></kbd></p>
 
@@ -272,7 +340,8 @@
 
 <a id="node-evuuore"></a>
 
-###### Lagrange Multipliers System of Equations
+###### Distance to hyperbola — counting equations including the constraint
+<sub>Khoảng cách tới hypebol — đếm số phương trình bao gồm cả ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/hpyyri7vgqr.png" width="80%"></kbd></p>
 
@@ -284,7 +353,8 @@
 
 <a id="node-dppablo"></a>
 
-###### Lagrange Multipliers Method Example
+###### Distance to hyperbola — explicit system of equations for the hyperbola
+<sub>Khoảng cách tới hypebol — hệ phương trình cụ thể cho bài toán hypebol</sub>
 
 <p align="center"><kbd><img src="assets/dhp81i06k9u.png" width="80%"></kbd></p>
 
@@ -307,7 +377,8 @@
 
 <a id="node-wz1m4n0"></a>
 
-###### Lagrange Multipliers Constrained Optimization
+###### Distance to hyperbola — questions on gradient orientation and multiplier sign
+<sub>Khoảng cách tới hypebol — giải đáp về hướng gradient và dấu của nhân tử</sub>
 
 <p align="center"><kbd><img src="assets/2ei5pmxm5wc.png" width="80%"></kbd></p>
 
@@ -338,7 +409,8 @@
 
 <a id="node-q433w3t"></a>
 
-###### Lagrange Multipliers Optimization Example
+###### Distance to hyperbola — general difficulty of solving nonlinear systems
+<sub>Khoảng cách tới hypebol — khó khăn chung khi giải hệ phi tuyến</sub>
 
 <p align="center"><kbd><img src="assets/8y8yiulc2xd.png" width="80%"></kbd></p>
 
@@ -346,13 +418,14 @@
 > Thế thì theo gs, đối diện với bài toán này, ta không có cách tổng quát
 > để giải. Có khi vấn đề rất dễ mà có khi cũng rất khó
 
-**🔗 See also:** [Lagrange Multipliers](./lec_15_partial_differentials_equations.md#node-7wnt4tc)
+**🔗 See also:** [Lagrange multipliers — geometric intuition and condition ∇f = λ∇g](./lec_15_partial_differentials_equations.md#node-7wnt4tc)
 
 <br>
 
 <a id="node-0d4gvz6"></a>
 
-###### Lagrange Multipliers System of Equations
+###### Distance to hyperbola — matrix formulation of the linear part
+<sub>Khoảng cách tới hypebol — dạng ma trận cho phần phương trình tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/9q1km4d0dw.png" width="80%"></kbd></p>
 
@@ -385,7 +458,8 @@
 
 <a id="node-m09xu4i"></a>
 
-###### Lagrange Multipliers Determinant Condition
+###### Distance to hyperbola — singularity condition det(M) = 0 for solutions
+<sub>Khoảng cách tới hypebol — điều kiện ma trận suy biến det(M) = 0 để có nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/tk6gjry1ame.png" width="80%"></kbd></p>
 
@@ -397,7 +471,8 @@
 
 <a id="node-44py3ro"></a>
 
-###### Determinant of a 2x2 Matrix
+###### Distance to hyperbola — computing determinant to find λ = ±2
+<sub>Khoảng cách tới hypebol — tính định thức để tìm λ = ±2</sub>
 
 <p align="center"><kbd><img src="assets/v2rxuli6k3d.png" width="80%"></kbd></p>
 
@@ -409,7 +484,8 @@
 
 <a id="node-pm2nglp"></a>
 
-###### Lagrange Multipliers Candidate Points
+###### Distance to hyperbola — solving for candidate points (±√3, ±√3)
+<sub>Khoảng cách tới hypebol — tìm các điểm khả dĩ (±√3, ±√3)</sub>
 
 <p align="center"><kbd><img src="assets/nsy8070rczd.png" width="80%"></kbd></p>
 
@@ -421,7 +497,8 @@
 
 <a id="node-gcyxb7a"></a>
 
-###### Lagrange Multipliers with Two Variables
+###### Distance to hyperbola — geometric confirmation of candidate points
+<sub>Khoảng cách tới hypebol — kiểm tra hình học các điểm tìm được</sub>
 
 <p align="center"><kbd><img src="assets/oxwiw1p75jd.png" width="80%"></kbd></p>
 
@@ -439,7 +516,8 @@
 
 <a id="node-h50gftn"></a>
 
-###### Lagrange Multipliers Example
+###### Distance to hyperbola — role of λ as the scaling multiplier
+<sub>Khoảng cách tới hypebol — vai trò của λ như hệ số tỷ lệ</sub>
 
 <p align="center"><kbd><img src="assets/2eahldvfe6a.png" width="80%"></kbd></p>
 
@@ -451,7 +529,8 @@
 
 <a id="node-06y5vzs"></a>
 
-###### Validity of Lagrange Multipliers
+###### Justification — vanishing derivative of f along the constraint curve
+<sub>Biện minh — đạo hàm của f triệt tiêu dọc theo đường ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/pqmj91fmf7.png" width="80%"></kbd></p>
 
@@ -480,7 +559,8 @@
 
 <a id="node-utsfctn"></a>
 
-###### Gradients and Tangent Vectors
+###### Justification — dot product ∇f · û = 0 implies ∇f ⊥ tangent plane
+<sub>Biện minh — tích vô hướng ∇f · û = 0 nghĩa là ∇f vuông góc tiếp diện</sub>
 
 <p align="center"><kbd><img src="assets/k6y2wmipmug.png" width="80%"></kbd></p>
 
@@ -521,7 +601,8 @@
 
 <a id="node-i73th7j"></a>
 
-###### Lagrange Multipliers Geometric Derivation
+###### Justification — concluding ∇f is parallel to ∇g
+<sub>Biện minh — kết luận ∇f song song với ∇g</sub>
 
 <p align="center"><kbd><img src="assets/7mtqrxipihi.png" width="80%"></kbd></p>
 
@@ -540,7 +621,8 @@
 
 <a id="node-xnajpsm"></a>
 
-###### Limitations of Lagrange Multipliers
+###### Classifying extrema — inability of multipliers to distinguish min from max
+<sub>Phân loại cực trị — nhân tử không tự phân biệt được cực đại hay cực tiểu</sub>
 
 <p align="center"><kbd><img src="assets/jut01jo181f.png" width="80%"></kbd></p>
 
@@ -558,7 +640,8 @@
 
 <a id="node-z45c9jr"></a>
 
-###### Lagrange Multipliers Warning
+###### Classifying extrema — comparing function values and checking asymptotic behavior
+<sub>Phân loại cực trị — so sánh giá trị hàm và xét hành vi ở vô cực</sub>
 
 <p align="center"><kbd><img src="assets/jv9vg2z7wgm.png" width="80%"></kbd></p>
 
@@ -582,7 +665,8 @@
 
 <a id="node-82op4qe"></a>
 
-###### Lagrange Multipliers Method
+###### Classifying extrema — strategy when the existence of an extremum is guaranteed
+<sub>Phân loại cực trị — chiến lược khi biết chắc chắn cực trị tồn tại</sub>
 
 <p align="center"><kbd><img src="assets/4a01r7k6src.png" width="80%"></kbd></p>
 
@@ -595,7 +679,8 @@
 
 <a id="node-480la56"></a>
 
-###### Lagrange Multipliers Pyramid Example
+###### Pyramid surface area — problem statement with fixed base and volume
+<sub>Diện tích kim tự tháp — phát biểu bài toán với đáy và thể tích cố định</sub>
 
 <p align="center"><kbd><img src="assets/pyajutpazy.png" width="80%"></kbd></p>
 
@@ -607,7 +692,8 @@
 
 <a id="node-zn1fzyw"></a>
 
-###### Lagrange Multipliers: Minimizing Surface Area
+###### Pyramid surface area — fixed height and drawbacks of cross product formulation
+<sub>Diện tích kim tự tháp — chiều cao cố định và bất lợi khi dùng tích có hướng</sub>
 
 <p align="center"><kbd><img src="assets/zu22kx35yx.png" width="80%"></kbd></p>
 
@@ -638,6 +724,9 @@
 
 <a id="node-hxbl3i0"></a>
 
+###### Pyramid surface area — expressing face areas using base-plane distances
+<sub>Diện tích kim tự tháp — biểu diễn diện tích mặt bên qua khoảng cách mặt đáy</sub>
+
 <p align="center"><kbd><img src="assets/6sqq26zkb8d.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -654,6 +743,9 @@
 <br>
 
 <a id="node-s9pc6c3"></a>
+
+###### Pyramid surface area — formulating objective function and area constraint
+<sub>Diện tích kim tự tháp — thiết lập hàm mục tiêu và ràng buộc diện tích</sub>
 
 <p align="center"><kbd><img src="assets/4qssx0e370h.png" width="80%"></kbd></p>
 
@@ -676,7 +768,8 @@
 
 <a id="node-loexta6"></a>
 
-###### Lagrange Multipliers Optimization Example
+###### Pyramid surface area — setting up Lagrange multiplier equations
+<sub>Diện tích kim tự tháp — thiết lập hệ phương trình nhân tử Lagrange</sub>
 
 <p align="center"><kbd><img src="assets/a3u6g5951ml.png" width="80%"></kbd></p>
 
@@ -693,7 +786,8 @@
 
 <a id="node-nmf5yko"></a>
 
-###### Lagrange Multipliers Optimization Example
+###### Pyramid surface area — solution identifying apex projection as incenter
+<sub>Diện tích kim tự tháp — nghiệm chỉ ra hình chiếu đỉnh là tâm nội tiếp</sub>
 
 <p align="center"><kbd><img src="assets/u90kry1libn.png" width="80%"></kbd></p>
 
