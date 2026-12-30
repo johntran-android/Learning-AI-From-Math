@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1798536325291,
+  "publishedAt": 1798597538957,
   "sections": [
     {
       "title": "📋 Overview",
@@ -23,8 +23,8 @@
     {
       "title": "3. Generalized Linear Regression",
       "path": "cs229_stanford/3_generalized_linear_regression.md",
-      "noteCount": 2,
-      "imageCount": 10
+      "noteCount": 3,
+      "imageCount": 17
     },
     {
       "title": "Ps1",
@@ -33,9 +33,20 @@
       "imageCount": 7
     }
   ],
-  "totalNotes": 18,
-  "totalImages": 73,
+  "totalNotes": 19,
+  "totalImages": 80,
   "videos": [
+    {
+      "id": "9O2CBbR0PUU",
+      "title": "Làm sao suy ra hồi quy softmax từ GLM?",
+      "uploadedAt": 1798595214146,
+      "at": [
+        "Section 3.2.3 Softmax Regression",
+        "3.2 Constructing GLMs",
+        "Chapter 3 Generalized Linear Models",
+        "3. Generalized Linear Regression"
+      ]
+    },
     {
       "id": "Y9o39MwRPgE",
       "title": "Tự học CS229 (3, P2): Làm sao suy ra hồi quy tuyến tính và logistic từ GLM?",
