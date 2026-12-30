@@ -1,6 +1,6 @@
 # 3. Generalized Linear Regression
 
-📊 **Progress:** `2` Notes | `10` Screenshots | `2` AI Reviews
+📊 **Progress:** `3` Notes | `17` Screenshots | `3` AI Reviews
 
 ---
 
@@ -8,13 +8,14 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**4 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | 1 | [Chapter 3 Generalized Linear Models](#node-tr0tn5d) | [▶ Video 1](https://youtu.be/Ix1nGyr6gm4)<br><sub>Tự học CS229 (3, P1): Làm sao đưa phân phối chuẩn và Bernoulli về họ hàm mũ?</sub> |
 | 2 | [3.2 Constructing GLMs](#node-sx55yiu) | [▶ Video 2](https://www.youtube.com/watch?v=Y9o39MwRPgE)<br><sub>Tự học CS229 (3, P2): Làm sao suy ra hồi quy tuyến tính và logistic từ GLM?</sub> |
-| 3 | [Section 3.2.1 Ordinary Least Squares](#node-vvny8h9) |  |
+| 3 | [Section 3.2.3 Softmax Regression](#node-vvny8h9) | [▶ Video 3](https://www.youtube.com/watch?v=9O2CBbR0PUU)<br><sub>Làm sao suy ra hồi quy softmax từ GLM?</sub> |
+| 4 | [Deriving the Softmax Response Function](#node-mk2gavg) |  |
 
 ---
 
@@ -26,7 +27,7 @@
 
 ## Chapter 3 Generalized Linear Models
 
-> ▶ **Video 1/2** bắt đầu ở note này (note 1/3) · [Video 2 ↓](#node-sx55yiu) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/3** bắt đầu ở note này (note 1/4) · [Video 2 ↓](#node-sx55yiu) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/9mf0xwe9mx.png" width="80%"></kbd></p>
 
@@ -362,7 +363,7 @@
 
 ### 3.2 Constructing GLMs
 
-> ▶ **Video 2/2** bắt đầu ở note này (note 2/3) · [↑ Video 1](#node-tr0tn5d) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/3** bắt đầu ở note này (note 2/4) · [↑ Video 1](#node-tr0tn5d) · [Video 3 ↓](#node-vvny8h9) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/b4gc5a4r0v8.png" width="80%"></kbd></p>
 
@@ -554,9 +555,755 @@
 
 <a id="node-vvny8h9"></a>
 
-#### Section 3.2.1 Ordinary Least Squares
+#### Section 3.2.3 Softmax Regression
 
-<p align="center"><kbd><img src="assets/bjcwum1trks.png" width="80%"></kbd></p>
+> ▶ **Video 3/3** bắt đầu ở note này (note 3/4) · [↑ Video 2](#node-sx55yiu) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
+<p align="center"><kbd><img src="assets/i3fxgsvgjn.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/mu1z4gq02qk.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/xrjvh9nhj6g.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/90pz6t3pzz7.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/1q5y43mljci.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/eea2gwnfqj.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/u7vepo3j2yh.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Ôn lại:
+>
+>
+>
+> Y \~ ExponentialFamily(𝛈) có pdf/pmf có dạng:
+>
+>
+>
+> p(y; 𝛈) = b(y) exp(T(y)ᵀ𝛈 - a(𝛈))
+>
+>
+>
+> T(y) là sufficient statistic, nhiều trường hợp T(y) = y
+>
+>
+>
+> 𝛈: natural parameter
+>
+>
+>
+> ---
+>
+>
+>
+> Định nghĩa của GLM:
+>
+>
+>
+> g(E\[T(Y)|𝐱\]) = 𝛉ᵀ𝐱
+>
+>
+>
+> g: link function. g(E\[T(Y)|𝐱\]) = 𝛈 → canonical link
+>
+>
+>
+>
+>
+>
+>
+>
+>
+> ---
+>
+>
+>
+> Y {1,2....k}
+>
+>
+>
+> 𝐘 \~ Multinomial(n=5, k=3, 𝐩=(p1, p2, p3)), p1 + p2 + p3 = 1
+>
+>
+>
+> P(𝐘 = (2,1,2))
+>
+>
+>
+> P(𝐘 = (y1,y2,y3)) = \[n!/(y1!y2!y3!)\] (p1^y1)(p2^y2)(p3^y3)
+>
+>
+>
+> Multinomial(1, k=3, 𝐩=(p1, p2, p3))| Multinoulli
+>
+>
+>
+> P(𝐘 = (1,0,0)) = (p1^1)(p2^0)(p3^0) = p1
+>
+> P(𝐘 = (0,1,0)) = (p1^0)(p2^1)(p3^0) = p2
+>
+> P(𝐘 = (0,0,1)) = (p1^0)(p2^0)(p3^1) = p3
+>
+>
+>
+> P(𝐘 = (y1,y2,y3)) = (p1^y1)(p2^y2)(p3^y3)
+>
+>
+>
+> Y {1,2,3} P(Y=1) = p1, P(Y=2) = p2, P(Y=3) = p3
+>
+>
+>
+> P(Y = 1) = P(𝐘 = (1,0,0)ᵀ) = p1
+>
+> P(Y = 2) = P(𝐘 = (0,1,0)ᵀ) = p2
+>
+> P(Y = 3) = P(𝐘 = (0,0,1)ᵀ) = p3
+>
+>
+>
+> Y, 𝐘 \~ Multinomial(n=1, k, 𝐩 = (p1,p2,p3))
+>
+>
+>
+> Kronecker delta: δij = 𝐈{i=j} = 1 nếu i=j, 0 nếu i≠j,
+>
+>
+>
+> (Y = y) tương đương 𝐘 = (𝐈{y=1},𝐈{y=2},𝐈{y=3})ᵀ
+>
+>
+>
+> P(Y=y) = P(𝐘 = (𝐈{y=1},𝐈{y=2},𝐈{y=3})ᵀ)
+>
+>
+>
+> = p1^𝐈{y=1} p2^𝐈{y=2} p3^𝐈{y=3}
+>
+>
+>
+> P(Y=y) = p1^𝐈{y=1} p2^𝐈{y=2} ..pk^𝐈{y=k}
+>
+>
+>
+> Y, 𝐘 \~ Multinomial(n=1, k, 𝚽 = (φ1(𝐱), φ2(𝐱),...φk(𝐱)))
+>
+>
+>
+> P(Y=y|𝐱) = Πi=1:k φi(𝐱)^𝐈{y=i}
+>
+>
+>
+> = exp log (Πi=1:k φi(𝐱)^𝐈{y=i})
+>
+>
+>
+> = exp Σi=1:k log (φi(𝐱)^𝐈{y=i})
+>
+>
+>
+> = exp {log (φ1(𝐱)^𝐈{y=1}) + log (φ2(𝐱)^𝐈{y=2}) + ...+ log (φk(𝐱)^𝐈{y=k})}
+>
+>
+>
+> Thay 𝐈{y=k} = 1 - 𝐈{y=1} - 𝐈{y=2} - ....𝐈{y=k-1}
+>
+>
+>
+> .. = exp {log (φ1(𝐱)^𝐈{y=1}) + log (φ2(𝐱)^𝐈{y=2}) + ...+ log (φk(𝐱)^\[1 - 𝐈{y=1} - 𝐈{y=2} - ....𝐈{y=k-1}\])}
+>
+>
+>
+> = exp { 𝐈{y=1} log φ1(𝐱) + 𝐈{y=2} log φ2(𝐱) + ...+ \[1 - 𝐈{y=1} - 𝐈{y=2} - ....𝐈{y=k-1}\] log φk(𝐱)}
+>
+>
+>
+> = exp { 𝐈{y=1} log φ1(𝐱) - 𝐈{y=1}log φk(𝐱) + ... + 𝐈{y=k-1} log φk-1(𝐱) -𝐈{y=k-1}log φk(𝐱) + log φk(𝐱) }
+>
+>
+>
+> = exp { 𝐈{y=1} log (φ1(𝐱)/φk(𝐱)) + ... + 𝐈{y=k-1} log (φk-1(𝐱)/φk(𝐱)) + log φk(𝐱) }
+>
+>
+>
+> ⇒ pmf của Y có dạng của exponential family
+>
+>
+>
+> b(y) = 1, T(y) = (𝐈{y=1}, 𝐈{y=2}, ...,𝐈{y=k-1}), a(𝛈) = - log φk(𝐱)
+>
+>
+>
+> 𝛈 = {η1=log (φ1(𝐱)/φk(𝐱)), η2 = log (φ2(𝐱)/φk(𝐱)), ...., ηk-1 = log (φk-1(𝐱)/φk(𝐱))
+>
+>
+>
+> ---
+>
+>
+>
+> g(E\[T(Y)|𝐱\] = 𝛈
+>
+>
+>
+> E\[T(Y)|𝐱\] = (φ1(𝐱), φ2(𝐱),....., φk-1(𝐱))ᵀ
+>
+>
+>
+> 𝛈 = {η1=log (φ1(𝐱)/φk(𝐱)), η2 = log (φ2(𝐱)/φk(𝐱)), ...., ηk-1 = log (φk-1(𝐱)/φk(𝐱))
+>
+>
+>
+> η1=log (φ1(𝐱)/φk(𝐱)) ⇔ exp(η1)= φ1(𝐱)/φk(𝐱) ⇔ φk(𝐱) exp(η1)= φ1(𝐱)
+>
+>
+>
+> η2 = log (φ2(𝐱)/φk(𝐱)) ⇔ exp(η2) = φ2(𝐱)/φk(𝐱) ⇔ φk(𝐱) exp(η2) = φ2(𝐱)
+>
+>
+>
+> ..
+>
+>
+>
+> ηk-1 = log (φk-1(𝐱)/φk(𝐱) ⇔ φk(𝐱) exp(ηk-1) = φk-1(𝐱)
+>
+>
+>
+> ηk = log(φk(𝐱)/φk(𝐱)) (= 0) ⇔ φk(𝐱) exp(ηk) = φk(𝐱)
+>
+>
+>
+> Cộng vế theo vế:
+>
+>
+>
+> φk(𝐱) exp(η1) + φk(𝐱) exp(η2) ...+ φk(𝐱) exp(ηk-1) + φk(𝐱) exp(ηk) = φ1(𝐱) + φ2(𝐱) + .. φk-1(𝐱) + φk(𝐱)
+>
+>
+>
+> ⇔ φk(𝐱)\[exp(η1) + exp(η2) ...+ exp(ηk-1) + exp(ηk)\] = 1
+>
+>
+>
+> ⇔ φk(𝐱)\[Σi=1:k exp(ηi)\] = 1
+>
+>
+>
+> ⇒ φk(𝐱) = 1 / Σi=1:k exp(ηi)
+>
+>
+>
+> Lắp vào các đẳng thức: φk(𝐱) exp(η1)= φ1(𝐱), φk(𝐱) exp(η2) = φ2(𝐱),.....
+>
+>
+>
+> φ1(𝐱) = exp(η1) / Σi=1:k exp(ηi)
+>
+>
+>
+> φ2(𝐱) = exp(η2) / Σi=1:k exp(ηi)
+>
+>
+>
+> ...
+>
+>
+>
+> φk-1(𝐱) = exp(ηk-1) / Σi=1:k exp(ηi)
+>
+>
+>
+> ⇒ E\[T(Y)|𝐱\] = softmax(𝛈) ⇔ softmax⁻¹(E\[T(Y)|𝐱)\] = 𝛈
+>
+>
+>
+> Định nghĩa của GLM:
+>
+>
+>
+> g(E\[T(Y)|𝐱\]) = 𝚯𝐱 = (𝛉1ᵀ𝐱, 𝛉2ᵀ𝐱, ....𝛉k-1ᵀ𝐱)ᵀ
+>
+>
+>
+> g: link function
+>
+>
+>
+> softmax⁻¹(E\[T(Y)|𝐱\]) = 𝛈 → canonical link
+>
+>
+>
+> softmax⁻¹(E\[T(Y)|𝐱\]) = 𝚯𝐱
+>
+>
+>
+> ⇒ 𝛈 = (𝛉1ᵀ𝐱, 𝛉2ᵀ𝐱, ....𝛉k-1ᵀ𝐱)ᵀ
+>
+>
+>
+> η1 = 𝛉1ᵀ𝐱, η2 = 𝛉2ᵀ𝐱, .., η\_k-1 = 𝛉\_k-1ᵀ𝐱
+>
+>
+>
+> ηk = 0
+>
+>
+>
+> φ1(𝐱) = exp(η1) / Σi=1:k exp(ηi)
+>
+>
+>
+> =  exp(𝛉1ᵀ𝐱) / (exp(𝛉1ᵀ𝐱) + exp(𝛉2ᵀ𝐱) + ...+ exp(𝛉\_k-1ᵀ𝐱) + 1)
+>
+>
+>
+> =  exp(𝛉1ᵀ𝐱) / (exp(𝛉1ᵀ𝐱) + exp(𝛉2ᵀ𝐱) + ...+ exp(𝛉\_k-1ᵀ𝐱) + exp(𝛉kᵀ𝐱))
+>
+>
+>
+>  Đặt 𝛉k = 𝟎
+>
+>
+>
+> P(Y=1|𝐱) = φ1(𝐱)  = exp(𝛉1ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱)
+>
+>
+>
+> P(Y=2|𝐱) = φ2(𝐱)  = exp(𝛉2ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱)
+>
+>
+>
+>  ...
+>
+>
+>
+> P(Y=k-1|𝐱) = φk-1(𝐱)  = exp(𝛉k-1ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱)
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+> ---
+>
+> ---
+>
+> ---
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+> Ta qua xây dựng GLM cho bài toán classification mà y có thể có nhiều giá trị rời rạc (multi-class classification)
+>
+>
+>
+> Cũng bắt đầu với gỉa định:
+>
+>
+>
+> 𝐱1, 𝐱2,...là các vector đã biết
+>
+>
+>
+> y1, y2,....là các observed values của random variables Y1, Y2,....độc lập. Với phân phối xác suất của Y|𝐱 được giả định như sau:
+>
+>
+>
+> P(Y=1|𝐱) = φ1(𝐱), ...P(Y=k-1|𝐱) = φ\_k-1(𝐱), P(Y=k|𝐱) = φk(𝐱) = 1-Σi=1:k-1 φi(𝐱)
+>
+>
+>
+> Viết gọn thành:
+>
+>
+>
+> P(Y=y|𝐱) = φ1(𝐱)^𝟏{1=y} ×...× φk-1(𝐱)^𝟏{k-1=y} × φk(𝐱)^(1-Σi=1:k-1 𝟏{i=y})
+>
+>
+>
+> Thử đưa về dạng exponential family: b(y) exp(𝛈ᵀT(y) - a(𝛈))
+>
+>
+>
+> .. = exp log \[φ1(𝐱)^𝟏{1=y} ×...× φk-1(𝐱)^𝟏{k-1=y} × φk(𝐱)^(1-Σi=1:k-1 𝟏{i=y})\]
+>
+>
+>
+> = exp {log φ1(𝐱)^𝟏{1=y} +...+ log φk-1(𝐱)^𝟏{k-1=y} + log φk(𝐱)^(1-Σi=1:k-1 𝟏{i=y})}
+>
+>
+>
+> Xét phần trong exp(.):
+>
+>
+>
+> = 𝟏{1=y} log φ1(𝐱) +...+ 𝟏{k-1=y} log φk-1(𝐱) + (1-Σi=1:k-1 𝟏{i=y}) log φk(𝐱)
+>
+>
+>
+> Đặt T(y) = (𝟏{1=y}, 𝟏{2=y},..)ᵀ
+>
+>
+>
+> = T(y)\_1 log φ1(𝐱) +...+ T(y)\_k-1 log φk-1(𝐱) + (1-Σi=1:k-1 T(y)\_i) log φk(𝐱)
+>
+>
+>
+> = T(y)\_1 log φ1(𝐱) +...+ T(y)\_k-1 log φk-1(𝐱) + log φk(𝐱) - log φk(𝐱) Σi=1:k-1 T(y)\_i
+>
+>
+>
+> = T(y)\_1 log φ1(𝐱) - T(y)\_1 log φk(𝐱) +...+ T(y)\_k-1 log φk-1(𝐱) - T(y)\_k-1 log φk(𝐱) + log φk(𝐱)
+>
+>
+>
+> = T(y)\_1 \[log φ1(𝐱) - log φk(𝐱)\] +...+ T(y)\_k-1 \[log φk-1(𝐱) - log φk(𝐱)\] + log φk(𝐱)
+>
+>
+>
+> = T(y)\_1 log \[φ1(𝐱)/φk(𝐱)\] +...+ T(y)\_k-1 log \[φk-1(𝐱) / φk(𝐱)\] + log φk(𝐱)
+>
+>
+>
+> = T(y)ᵀ𝛈 - a(𝛈)
+>
+>
+>
+> ⇒ P(Y=y|𝐱) = b(y) exp\[T(y)ᵀ𝛈 - a(𝛈)\]
+>
+>
+>
+> với 𝛈 = (log \[φ1(𝐱)/φk(𝐱)\], log \[φ2(𝐱)/φk(𝐱)\],....)ᵀ
+>
+>
+>
+> a(𝛈) = - log φk(𝐱)
+>
+>
+>
+> Do đó distribution của Y thuộc exponential family với 𝛈:
+>
+>
+>
+> 𝛈 = (log \[φ1(𝐱)/φk(𝐱)\],..., log \[φk-1(𝐱)/φk(𝐱)\])ᵀ
+>
+>
+>
+> ηi = log \[φi(𝐱)/φk(𝐱)\] ⇔ exp(ηi) = φi(𝐱)/φk(𝐱) ⇔ exp(ηi) = φi(𝐱)/φk(𝐱)
+>
+>
+>
+> exp(η1) = φ1(𝐱)/φk(𝐱), exp(η2) = φ2(𝐱)/φk(𝐱), ..., exp(ηk-1) = φk-1(𝐱)/φk(𝐱)
+>
+>
+>
+> đặt ηk = log\[φk(𝐱)/φk(𝐱)\] = log(1) = 0 ⇒ exp(ηk) =φk(𝐱)/φk(𝐱)
+>
+>
+>
+> Cộng vế theo vế ta có:
+>
+>
+>
+> ⇒ exp(η1)+..+exp(ηk) = Σi=1:k φi(𝐱)/φk(𝐱)
+>
+>
+>
+> ⇔ φk(𝐱) Σi exp(ηi) = Σi=1:k φi(𝐱)
+>
+>
+>
+> ⇔ φk(𝐱) Σi exp(ηi) = 1
+>
+>
+>
+> ⇔ φk(𝐱) = 1/Σi exp(ηi)
+>
+>
+>
+> Từ đó, exp(ηi) = φi(𝐱)/φk(𝐱) ⇔ exp(ηi) = φi(𝐱)/\[1/Σi exp(ηi)\] ⇔ φi(𝐱) = exp(ηi)/Σi exp(ηi)
+>
+>
+>
+> Như vậy:
+>
+>
+>
+> φi(𝐱) = exp(ηi)/Σi exp(ηi), i = 1,2,...k (đúng với cả i=k, vì exp(ηk)/Σi exp(ηi) = exp(0)/Σi exp(ηi) = 1/Σi exp(ηi))
+>
+>
+>
+>
+>
+> E\[T(Y)|𝐱\] = E\[(T(Y)\_1, ...T(Y)\_k-1)ᵀ\]
+>
+>
+>
+> = E\[(𝟏{1=Y}, 𝟏{2=Y},..)ᵀ\]
+>
+>
+>
+> = (E\[𝟏{1=Y}\], E\[𝟏{2=Y}\],..)ᵀ
+>
+>
+>
+> = (φ1(𝐱), φ2(𝐱),..,φk-1(𝐱))ᵀ
+>
+>
+>
+> = (exp(η1)/Σi exp(ηi), exp(η2)/Σi exp(ηi),..,exp(ηk-1)/Σi exp(ηi))ᵀ
+>
+>
+>
+> ---
+>
+>
+>
+> Thế giờ nếu ta làm theo GLM: g(E\[T(Y)|𝐱\]) = 𝚯ᵀ𝐱 = (𝛉1ᵀ𝐱, 𝛉2ᵀ𝐱,...,𝛉k-1ᵀ𝐱)ᵀ
+>
+>
+>
+> ---
+>
+>
+>
+> Ôn lại:
+>
+>
+>
+> Y|𝐱 \~ Bern(μ(𝐱)) = ExFa(η)
+>
+>
+>
+> logit(μ(𝐱)) = η
+>
+>
+>
+> g\[μ\] = 𝛉ᵀ𝐱
+>
+>
+>
+> dùng logit() cho link function: g(.) = logit(.) ⇒ g(μ) = η ⇒ η = 𝛉ᵀ𝐱
+>
+>
+>
+> và g\[μ\] = logit(μ) = 𝛉ᵀ𝐱 ⇒ μ = sigmoid(𝛉ᵀ𝐱)
+>
+>
+>
+> ---
+>
+>
+>
+> Quay lại đây, ta đã có ở trên:
+>
+>
+>
+> E\[T(Y)|𝐱\] = (φ1(𝐱),...φk-1(𝐱))ᵀ = (exp(η1)/Σi exp(ηi), exp(η2)/Σi exp(ηi),..,exp(ηk-1)/Σi exp(ηi))ᵀ
+>
+>
+>
+> gọi 𝛍(𝐱) là E\[T(Y)|𝐱\] = (φ1(𝐱),...φk-1(𝐱))ᵀ
+>
+>
+>
+> và softmax(𝛈) = (exp(η1)/Σi exp(ηi), exp(η2)/Σi exp(ηi),..,exp(ηk-1)/Σi exp(ηi))ᵀ
+>
+>
+>
+> ta có 𝛍(𝐱) = softmax(𝛈) ⇔ softmax⁻¹(𝛍(𝐱)) = 𝛈 (đây là softmax rút gọn)
+>
+>
+>
+> Theo khung GLM: g(E\[T(Y)|𝐱\]) = g(𝛍(𝐱)) = 𝚯ᵀ𝐱 = (𝛉1ᵀ𝐱, 𝛉2ᵀ𝐱,...,𝛉k-1ᵀ𝐱)ᵀ
+>
+>
+>
+> nên nếu ta chọn g(.) = softmax⁻¹(.) thì ta sẽ có g(𝛍(𝐱)) = 𝛈 = 𝚯ᵀ𝐱
+>
+>
+>
+> (lúc này softmax⁻¹(.) gọi là canonical link function)
+>
+>
+>
+> Và như vậy ta cũng có softmax⁻¹(𝛍(𝐱)) = 𝚯ᵀ𝐱 ⇔ 𝛍(𝐱) = softmax(𝚯ᵀ𝐱)
+>
+>
+>
+> ---
+>
+>
+>
+> Ôn lại multi-nomial:
+>
+>
+>
+> X \~ Bern(p): P(X=x): Xác suất chọn được kết quả x ∈ {0, 1} với P(X=1) = p
+>
+>
+>
+> X \~ Binomial(n, p): Story: Số trial success trong n iid Bern(p) trials.
+>
+>
+>
+> P(X=x): Xác suất sau n lần thử, có được x success
+>
+>
+>
+> P(X=k) = (n choose k) p^k (1-p)^(n-k)
+>
+>
+>
+> ⇒ Bern(p) cũng chính là Binomial(1, p).
+>
+>
+>
+> 𝐗 \~ Multinomial(n, 𝐩=(p1,p2,...pk)):
+>
+>
+>
+> P(𝐗=𝐱): Xác suất sau n lần bốc banh (có hoàn lại) chọn được x1 loại 1, x2 loại 2,....,xk loại k. Σi xi = n, Σi pi = 1.
+>
+>
+>
+> Theo đó Binomial(n, p) cũng là Multinomial(n, 𝐩=(p, 1-p))
+>
+>
+>
+> P(X=x) = P(𝐗 = (x, n-x)ᵀ): Xác suất sau n lần chọn, chọn được x loại success, n-x loại failure.
+>
+>
+>
+> Nếu n=1: P(𝐗=𝐱): Lúc này 𝐱 trở thành one-hot vector. và ví dụ 𝐱 = (0,1,...0) thì P(𝐗=𝐱) trở thành ý nghĩa là xác suất chọn được loại 2 trong k loại. Đây là phân phối Multinoulli.
+>
+>
+>
+> ---
+>
+>
+>
+> PMF của Binomial(n, p):
+>
+>
+>
+> Event X=x = union của mọi event có dạng chuỗi của x Success, n-x Failure
+>
+>
+>
+> Xác suất của một event:
+>
+>
+>
+> P(của một chuỗi cụ thể gồm x Success và n-x Failure)
+>
+>
+>
+> = P(Success)^x P(failure)^(n-x) do tính độc lập của các trial, = p^x (1-p)^(n-x)
+>
+>
+>
+> Các event này disjoint, nên P(X=x) = tổng xác suất của các event này = số lượng event kiểu này × p^x (1-p)^(n-x)
+>
+>
+>
+> với số lượng event kiểu này chính là số cách chọn bộ x vị trí từ n vị trí (vị trí để đặt success trial): n choose x
+>
+>
+>
+> ⇒ P(X=x) = (n choose x) p^x (1-p)^(n-x)
+>
+>
+>
+> ---
+>
+>
+>
+> PMF của Multi-nomial:
+>
+>
+>
+> P(X1 = x1, X2 = x2,..., Xk = xk)
+>
+>
+>
+> Xét event (X1 = x1, X2 = x2,..., Xk = xk), nó cũng là union của các event có dạng chuỗi gồm x1 lần chọn được loại 1, x2 lần chọn được loại 2,....,xk lần chọn được loại k.
+>
+>
+>
+> Xác suất của một chuỗi như vậy, do tính độc lập, cũng thành:
+>
+>
+>
+> (p1^x1)(p2^x2)..(pk^xk)
+>
+>
+>
+> và vì các chuỗi như vậy disjoint, ta cũng có xác suất P(𝐗=𝐱) = tổng xác suất các chuỗi này = số lượng × (p1^x1)(p2^x2)..(pk^xk)
+>
+>
+>
+> Và số lượng là: n!/x1!x2!..xk!
+>
+>
+>
+> (với binomial n choose x chính là n!/x!(n-x)!)
+>
+>
+>
+> Từ đó ta có pmf của Multinoulli: P(𝐗=𝐱) = (p1^x1)(p2^x2)..(pk^xk)
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=9O2CBbR0PUU)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, tự triển khai đầy đủ từng bước biến đổi đại số đưa phân phối Categorical (Multinoulli) về dạng Exponential Family, giải hàm liên kết (link function) ra hàm Softmax và mở rộng kiến thức rất chuẩn xác về Multinomial.
+>
+> **✓ Strengths**
+> - Tự biến đổi chi tiết từ biểu thức lũy thừa chỉ thị sang dạng tự nhiên của họ nghiệm mũ b(y)exp(ηᵀT(y) - a(η)) không bỏ sót bước.
+> - Chứng minh chặt chẽ phép nghịch đảo từ link function η_i sang dạng hàm softmax phân phối xác suất φ_i với việc quy ước η_k = 0.
+> - Phân biệt rất rõ ràng và chuẩn xác mối quan hệ giữa Bernoulli, Binomial, Multinoulli (Categorical) và Multinomial.
+>
+> **💡 Deeper notes**
+> - Trong lý thuyết GLM thuần túy, để ma trận hiệp phương sai của T(y) không bị suy biến và tham số độc lập, người ta dùng k-1 tham số (chọn lớp thứ k làm mốc với θ_k = 0). Tuy nhiên trong thực tế triển khai mạng nơ-ron/thư viện ML hiện đại, người ta thường dùng đủ k bộ trọng số θ_1, ..., θ_k (overparameterized), vì hàm softmax có tính bất biến đối với phép cộng hằng số (translation invariance).
+
+**🔗 See also:** [GLM — three defining components *(Statistical Inference - Casella)*](../statistical_inference_casella/123_logistic_regression.md#node-64gqvcq)
+
+<br>
+
+<a id="node-mk2gavg"></a>
+
+##### Deriving the Softmax Response Function
+
+<p align="center"><kbd><img src="assets/723qvhtlxpc.png" width="80%"></kbd></p>
 
 <br>
 
