@@ -7,7 +7,7 @@
 Giải tích → Đại số tuyến tính → Xác suất → Thống kê → Tối ưu → Machine Learning.<br>
 Mỗi chủ đề là một ghi chú mình tự giải thích lại; nhiều chủ đề có video ngắn trả lời đúng một câu “tại sao”.
 
-**`~12,622 notes` · `~18,592 screenshots` · `19 notebooks`**
+**`~12,623 notes` · `~18,592 screenshots` · `19 notebooks`**
 
 <a href="https://johntran-android.github.io/ml-map/">
 <img src="docs/map-spin.gif" alt="Bản đồ 233 chủ đề nền móng Machine Learning đang xoay, mỗi môn một màu, chủ đề có video mang dấu ▶" width="100%">
@@ -183,9 +183,10 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 ### MIT 18.02
 <!-- key: mit_1802 -->
 <!-- group: Calculus -->
-`549 notes · 615 screenshots · 22 sections`
+`550 notes · 615 screenshots · 22 sections`
 
 > This notebook contains study notes for MIT 18.02 (Multivariable Calculus), covering core topics such as vector algebra, matrices, partial derivatives, Lagrange multipliers, and double integrals.
+> 
 > Vở ghi chép này tổng hợp các kiến thức môn Giải tích đa biến (MIT 18.02), bao gồm các chủ đề cốt lõi như đại số vector, ma trận, đạo hàm riêng, phương pháp nhân tử Lagrange và tích phân kép.
 
 <details open>
@@ -210,7 +211,7 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 | [Lec 15: Partial Differentials Equations](mit_1802/lec_15_partial_differentials_equations.md) | 18 | 19 |
 | [Lec 16: Double Integrals](mit_1802/lec_16_double_integrals.md) | 35 | 37 |
 | [Lec 17: Double Integrals In Polar Coordinates](mit_1802/lec_17_double_integrals_in_polar_coordinates.md) | 21 | 21 |
-| [Lec 18: Change Of Variables](mit_1802/lec_18_change_of_variables.md) | 33 | 36 |
+| [Lec 18: Change Of Variables](mit_1802/lec_18_change_of_variables.md) | 34 | 36 |
 | [Lec 19: Vector Fields](mit_1802/lec_19_vector_fields.md) | 36 | 44 |
 | [Lec 20: Path Independence & Conservative Field](mit_1802/lec_20_path_independence_conservative_field.md) | 38 | 43 |
 | [Lec 21: Gradient Field & Potential Function](mit_1802/lec_21_gradient_field_potential_function.md) | 35 | 35 |
