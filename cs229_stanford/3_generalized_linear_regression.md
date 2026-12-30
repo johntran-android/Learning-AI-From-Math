@@ -14,7 +14,7 @@
 |:-:|:--|:--|
 | 1 | [Chapter 3 Generalized Linear Models](#node-tr0tn5d) | [▶ Video 1](https://youtu.be/Ix1nGyr6gm4)<br><sub>Tự học CS229 (3, P1): Làm sao đưa phân phối chuẩn và Bernoulli về họ hàm mũ?</sub> |
 | 2 | [3.2 Constructing GLMs](#node-sx55yiu) | [▶ Video 2](https://www.youtube.com/watch?v=Y9o39MwRPgE)<br><sub>Tự học CS229 (3, P2): Làm sao suy ra hồi quy tuyến tính và logistic từ GLM?</sub> |
-| 3 | [Section 3.2.3 Softmax Regression](#node-vvny8h9) | [▶ Video 3](https://www.youtube.com/watch?v=9O2CBbR0PUU)<br><sub>Làm sao suy ra hồi quy softmax từ GLM?</sub> |
+| 3 | [Section 3.2.3 Softmax Regression](#node-vvny8h9) | [▶ Video 3](https://www.youtube.com/watch?v=9O2CBbR0PUU)<br><sub>Tự học CS229 (3, P3): Làm sao suy ra hồi quy softmax từ GLM?</sub> |
 | 4 | [Deriving the Softmax Response Function](#node-mk2gavg) |  |
 
 ---
