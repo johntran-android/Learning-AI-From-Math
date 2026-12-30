@@ -3,11 +3,52 @@
 📊 **Progress:** `21` Notes | `21` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**21 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Review and motivation for polar coordinates** · Ôn tập và động lực cho tọa độ cực |
+| 1 | [Motivation — review of Cartesian double integrals](#node-j6ts1cb)<br><sub>Động lực — ôn tập tích phân kép trong tọa độ Descartes</sub> |
+| 2 | [Motivation — why polar coordinates are needed](#node-z42v88e)<br><sub>Động lực — vì sao cần dùng tọa độ cực</sub> |
+| | **Area element in polar coordinates** · Vi phân diện tích trong tọa độ cực |
+| 3 | [Area element — polar coordinate transformation equations](#node-miiyf5z)<br><sub>Vi phân diện tích — các phương trình đổi tọa độ cực</sub> |
+| 4 | [Area element — standard integration order dr dθ](#node-7lobj4f)<br><sub>Vi phân diện tích — thứ tự tích phân chuẩn dr dθ</sub> |
+| 5 | [Area element — determining radial and angular bounds](#node-ucx9vbt)<br><sub>Vi phân diện tích — xác định cận theo bán kính và góc</sub> |
+| 6 | [Area element — why ΔA is not simply Δr Δθ](#node-f84bk49)<br><sub>Vi phân diện tích — vì sao ΔA không đơn thuần là Δr Δθ</sub> |
+| 7 | [Area element — derivation 1: annular sector difference](#node-4zkt543)<br><sub>Vi phân diện tích — chứng minh 1: hiệu diện tích hình vành khuyên</sub> |
+| 8 | [Area element — derivation 2: arc approximation dA = r dr dθ](#node-vdtavqe)<br><sub>Vi phân diện tích — chứng minh 2: xấp xỉ cung cong dA = r dr dθ</sub> |
+| | **Example — volume under a paraboloid** · Ví dụ — thể tích dưới mặt paraboloid |
+| 9 | [Paraboloid example — converting integrand to polar form](#node-01h1cc2)<br><sub>Ví dụ paraboloid — chuyển hàm dưới dấu tích phân sang tọa độ cực</sub> |
+| 10 | [Paraboloid example — evaluating the inner integral](#node-4h4qtnd)<br><sub>Ví dụ paraboloid — tính tích phân bên trong theo r</sub> |
+| 11 | [Paraboloid example — evaluating the outer integral](#node-xeo6e9f)<br><sub>Ví dụ paraboloid — tính tích phân bên ngoài theo θ</sub> |
+| 12 | [Paraboloid example — general procedure for setting polar limits](#node-hh3vgax)<br><sub>Ví dụ paraboloid — quy trình tổng quát để xác định cận cực</sub> |
+| | **Applications of double integrals — area, mass, and average value** · Ứng dụng của tích phân kép — diện tích, khối lượng và giá trị trung bình |
+| 13 | [Applications — double integrals as total accumulation](#node-i3atjgx)<br><sub>Ứng dụng — tích phân kép như phép tính tổng tích lũy</sub> |
+| 14 | [Applications — finding the area of a plane region](#node-o96m4hx)<br><sub>Ứng dụng — tính diện tích của một miền phẳng</sub> |
+| 15 | [Applications — finding total mass with variable density](#node-8uiv5d5)<br><sub>Ứng dụng — tính khối lượng toàn phần với mật độ thay đổi</sub> |
+| 16 | [Applications — average value of a function](#node-qq4otrj)<br><sub>Ứng dụng — giá trị trung bình của hàm số</sub> |
+| 17 | [Applications — weighted average and probability connection](#node-q8bsnyd)<br><sub>Ứng dụng — trung bình có trọng số và liên hệ xác suất</sub> |
+| 18 | [Applications — coordinates of the center of mass](#node-8twb2v4)<br><sub>Ứng dụng — tọa độ của trọng tâm</sub> |
+| | **Applications of double integrals — moment of inertia** · Ứng dụng của tích phân kép — mômen quán tính |
+| 19 | [Moment of inertia — physical motivation and rotational inertia](#node-g7gercg)<br><sub>Mômen quán tính — động lực vật lý và quán tính quay</sub> |
+| 20 | [Moment of inertia — definition and kinetic energy formula](#node-7bz4tlh)<br><sub>Mômen quán tính — định nghĩa và công thức động năng quay</sub> |
+| 21 | [Moment of inertia — conclusion and subsequent examples](#node-5n88svt)<br><sub>Mômen quán tính — kết luận và các ví dụ tiếp theo</sub> |
+
+---
+
 <a id="node-gmfgrsz"></a>
 
 <br>
 
 <a id="node-j6ts1cb"></a>
+
+## Motivation — review of Cartesian double integrals
+<sub>Động lực — ôn tập tích phân kép trong tọa độ Descartes</sub>
 
 <p align="center"><kbd><img src="assets/7564xc9zy3l.png" width="80%"></kbd></p>
 
@@ -28,6 +69,9 @@
 
 <a id="node-z42v88e"></a>
 
+### Motivation — why polar coordinates are needed
+<sub>Động lực — vì sao cần dùng tọa độ cực</sub>
+
 <p align="center"><kbd><img src="assets/sgolm0zrjga.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -44,6 +88,9 @@
 
 <a id="node-miiyf5z"></a>
 
+#### Area element — polar coordinate transformation equations
+<sub>Vi phân diện tích — các phương trình đổi tọa độ cực</sub>
+
 <p align="center"><kbd><img src="assets/35iqvsqxs65.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -54,6 +101,9 @@
 <br>
 
 <a id="node-7lobj4f"></a>
+
+##### Area element — standard integration order dr dθ
+<sub>Vi phân diện tích — thứ tự tích phân chuẩn dr dθ</sub>
 
 <p align="center"><kbd><img src="assets/x0tk0ocz3p.png" width="80%"></kbd></p>
 
@@ -69,6 +119,9 @@
 <br>
 
 <a id="node-ucx9vbt"></a>
+
+###### Area element — determining radial and angular bounds
+<sub>Vi phân diện tích — xác định cận theo bán kính và góc</sub>
 
 <p align="center"><kbd><img src="assets/lhw3nloxnto.png" width="80%"></kbd></p>
 
@@ -91,6 +144,9 @@
 
 <a id="node-f84bk49"></a>
 
+###### Area element — why ΔA is not simply Δr Δθ
+<sub>Vi phân diện tích — vì sao ΔA không đơn thuần là Δr Δθ</sub>
+
 <p align="center"><kbd><img src="assets/fjdnprorou.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -106,7 +162,8 @@
 
 <a id="node-4zkt543"></a>
 
-###### Area Element in Polar Coordinates
+###### Area element — derivation 1: annular sector difference
+<sub>Vi phân diện tích — chứng minh 1: hiệu diện tích hình vành khuyên</sub>
 
 <p align="center"><kbd><img src="assets/1yuts837b2q.png" width="80%"></kbd></p>
 
@@ -166,6 +223,9 @@
 
 <a id="node-vdtavqe"></a>
 
+###### Area element — derivation 2: arc approximation dA = r dr dθ
+<sub>Vi phân diện tích — chứng minh 2: xấp xỉ cung cong dA = r dr dθ</sub>
+
 <p align="center"><kbd><img src="assets/qch8bdshbc.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -198,6 +258,9 @@
 
 <a id="node-01h1cc2"></a>
 
+###### Paraboloid example — converting integrand to polar form
+<sub>Ví dụ paraboloid — chuyển hàm dưới dấu tích phân sang tọa độ cực</sub>
+
 <p align="center"><kbd><img src="assets/r0dmw9l8fqc.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -213,6 +276,9 @@
 
 <a id="node-4h4qtnd"></a>
 
+###### Paraboloid example — evaluating the inner integral
+<sub>Ví dụ paraboloid — tính tích phân bên trong theo r</sub>
+
 <p align="center"><kbd><img src="assets/jeydjodmg4n.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -224,6 +290,9 @@
 
 <a id="node-xeo6e9f"></a>
 
+###### Paraboloid example — evaluating the outer integral
+<sub>Ví dụ paraboloid — tính tích phân bên ngoài theo θ</sub>
+
 <p align="center"><kbd><img src="assets/kywy42ds6.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -233,6 +302,9 @@
 <br>
 
 <a id="node-hh3vgax"></a>
+
+###### Paraboloid example — general procedure for setting polar limits
+<sub>Ví dụ paraboloid — quy trình tổng quát để xác định cận cực</sub>
 
 <p align="center"><kbd><img src="assets/fexb17uulz.png" width="80%"></kbd></p>
 
@@ -248,6 +320,9 @@
 <br>
 
 <a id="node-i3atjgx"></a>
+
+###### Applications — double integrals as total accumulation
+<sub>Ứng dụng — tích phân kép như phép tính tổng tích lũy</sub>
 
 <p align="center"><kbd><img src="assets/xo6mfuzz24n.png" width="80%"></kbd></p>
 
@@ -269,6 +344,9 @@
 <br>
 
 <a id="node-o96m4hx"></a>
+
+###### Applications — finding the area of a plane region
+<sub>Ứng dụng — tính diện tích của một miền phẳng</sub>
 
 <p align="center"><kbd><img src="assets/nmmx7wyghx9.png" width="80%"></kbd></p>
 
@@ -302,6 +380,9 @@
 
 <a id="node-8uiv5d5"></a>
 
+###### Applications — finding total mass with variable density
+<sub>Ứng dụng — tính khối lượng toàn phần với mật độ thay đổi</sub>
+
 <p align="center"><kbd><img src="assets/bhac6xbunzg.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -315,11 +396,14 @@
 > lượng của object. (nếu θ = constant thì nó sẽ là θ*diện tích R
 > còn không  thì nó vẫn giúp ta tính khối lượng của object )
 
-**🔗 See also:** [linked note](./lec_22_greens_theorem.md#node-t8iykun)
+**🔗 See also:** [Example — rewriting integral in terms of center of mass](./lec_22_greens_theorem.md#node-t8iykun)
 
 <br>
 
 <a id="node-qq4otrj"></a>
+
+###### Applications — average value of a function
+<sub>Ứng dụng — giá trị trung bình của hàm số</sub>
 
 <p align="center"><kbd><img src="assets/uwzsx7uzzee.png" width="80%"></kbd></p>
 
@@ -338,6 +422,9 @@
 <br>
 
 <a id="node-q8bsnyd"></a>
+
+###### Applications — weighted average and probability connection
+<sub>Ứng dụng — trung bình có trọng số và liên hệ xác suất</sub>
 
 <p align="center"><kbd><img src="assets/ugaqizwant.png" width="80%"></kbd></p>
 
@@ -370,17 +457,23 @@
 
 <a id="node-8twb2v4"></a>
 
+###### Applications — coordinates of the center of mass
+<sub>Ứng dụng — tọa độ của trọng tâm</sub>
+
 <p align="center"><kbd><img src="assets/kxmi4tg8jr8.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > một ứng dụng nữa là **giúp tính vị
 > trí (tọa độ) của trọng tâm**.
 
-**🔗 See also:** [linked note](./lec_22_greens_theorem.md#node-t8iykun)
+**🔗 See also:** [Example — rewriting integral in terms of center of mass](./lec_22_greens_theorem.md#node-t8iykun)
 
 <br>
 
 <a id="node-g7gercg"></a>
+
+###### Moment of inertia — physical motivation and rotational inertia
+<sub>Mômen quán tính — động lực vật lý và quán tính quay</sub>
 
 <p align="center"><kbd><img src="assets/bpnxmmiwkif.png" width="80%"></kbd></p>
 
@@ -394,6 +487,9 @@
 <br>
 
 <a id="node-7bz4tlh"></a>
+
+###### Moment of inertia — definition and kinetic energy formula
+<sub>Mômen quán tính — định nghĩa và công thức động năng quay</sub>
 
 <p align="center"><kbd><img src="assets/2e51nk8uimw.png" width="80%"></kbd></p>
 
@@ -410,6 +506,9 @@
 <br>
 
 <a id="node-5n88svt"></a>
+
+###### Moment of inertia — conclusion and subsequent examples
+<sub>Mômen quán tính — kết luận và các ví dụ tiếp theo</sub>
 
 <p align="center"><kbd><img src="assets/1iarutu4ans.png" width="80%"></kbd></p>
 
