@@ -3,13 +3,53 @@
 📊 **Progress:** `20` Notes | `23` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**21 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Equation of a plane** · Phương trình mặt phẳng |
+| 1 | [Plane equation — plane through the origin](#node-mqr51fg)<br><sub>Phương trình mặt phẳng — mặt phẳng đi qua gốc tọa độ</sub> |
+| 2 | [Plane equation — plane through a given point P₀](#node-z5e55yx)<br><sub>Phương trình mặt phẳng — mặt phẳng đi qua điểm P₀ cho trước</sub> |
+| 3 | [Plane equation — constant term and equivalent equations](#node-4f391h3)<br><sub>Phương trình mặt phẳng — hệ số tự do và các phương trình tương đương</sub> |
+| 4 | [Plane equation — normal vector via cross product](#node-miy1y9u)<br><sub>Phương trình mặt phẳng — vectơ pháp tuyến từ tích có hướng</sub> |
+| | **Vector parallel to a plane** · Vectơ song song với mặt phẳng |
+| 5 | [Vector and plane — condition for parallelism](#node-s5xh069)<br><sub>Vectơ và mặt phẳng — điều kiện song song</sub> |
+| 6 | [Vector and plane — verification](#node-238o4dd)<br><sub>Vectơ và mặt phẳng — xác nhận kết quả</sub> |
+| | **Linear system as intersection of three planes** · Hệ phương trình tuyến tính là giao của ba mặt phẳng |
+| 7 | [3×3 linear system — system as intersection of three planes](#node-umlz6i6)<br><sub>Hệ tuyến tính 3×3 — hệ phương trình là giao của ba mặt phẳng</sub> |
+| 8 | [3×3 linear system — unique solution as intersection point](#node-13vmyam)<br><sub>Hệ tuyến tính 3×3 — nghiệm duy nhất là điểm giao nhau</sub> |
+| 9 | [3×3 linear system — matrix form Ax = b and inverse solution](#node-srjk2q4)<br><sub>Hệ tuyến tính 3×3 — dạng ma trận Ax = b và nghiệm qua nghịch đảo</sub> |
+| 10 | [3×3 linear system — classification of number of solutions](#node-34xxanc)<br><sub>Hệ tuyến tính 3×3 — phân loại số nghiệm của hệ</sub> |
+| | **Geometric cases and matrix invertibility** · Các trường hợp hình học và tính khả nghịch của ma trận |
+| 11 | [Geometric cases — rank 1 and parallel planes](#node-g3enmnt)<br><sub>Các trường hợp hình học — hạng 1 và các mặt phẳng song song</sub> |
+| 12 | [Geometric cases — visualising configurations of three planes](#node-csbkdtb)<br><sub>Các trường hợp hình học — minh họa cấu hình của ba mặt phẳng</sub> |
+| 13 | [Geometric cases — intersection line lying in third plane](#node-i35ympg)<br><sub>Các trường hợp hình học — giao tuyến nằm trong mặt phẳng thứ ba</sub> |
+| 14 | [Geometric cases — intersection at a single point](#node-jp4bcb1)<br><sub>Các trường hợp hình học — cắt nhau tại một điểm duy nhất</sub> |
+| 15 | [Geometric cases — geometric meaning of constant term](#node-0yp46wt)<br><sub>Các trường hợp hình học — Ý nghĩa hình học của hệ số tự do</sub> |
+| 16 | [Geometric cases — matrix invertibility and determinant condition](#node-hn6ghen)<br><sub>Các trường hợp hình học — tính khả nghịch và điều kiện định thức</sub> |
+| | **Homogeneous system Ax = 0** · Hệ phương trình thuần nhất Ax = 0 |
+| 17 | [Homogeneous system — definition and trivial solution](#node-3gid9zc)<br><sub>Hệ thuần nhất — định nghĩa và nghiệm tầm thường</sub> |
+| 18 | [Homogeneous system — invertible matrix and uniqueness of trivial solution](#node-8mzo5oy)<br><sub>Hệ thuần nhất — ma trận khả nghịch và tính duy nhất của nghiệm</sub> |
+| 19 | [Homogeneous system — coplanar normal vectors when det(A) = 0](#node-s5twekq)<br><sub>Hệ thuần nhất — vectơ pháp tuyến đồng phẳng khi det(A) = 0</sub> |
+| 20 | [Homogeneous system — solution line via cross product N₁ × N₂](#node-o4y52ho)<br><sub>Hệ thuần nhất — đường nghiệm qua tích có hướng N₁ × N₂</sub> |
+| | **General inhomogeneous system Ax = b** · Hệ không thuần nhất tổng quát Ax = b |
+| 21 | [Inhomogeneous system — general case when determinant is zero](#node-8t9fpx0)<br><sub>Hệ không thuần nhất — trường hợp tổng quát khi định thức bằng 0</sub> |
+
+---
+
 <a id="node-7ru2hbe"></a>
 
 <br>
 
 <a id="node-mqr51fg"></a>
 
-## Phương trình mặt phẳng
+## Plane equation — plane through the origin
+<sub>Phương trình mặt phẳng — mặt phẳng đi qua gốc tọa độ</sub>
 
 <p align="center"><kbd><img src="assets/zvy1nm5oyk.png" width="80%"></kbd></p>
 
@@ -32,7 +72,8 @@
 
 <a id="node-z5e55yx"></a>
 
-### Mặt phẳng qua điểm P0
+### Plane equation — plane through a given point P₀
+<sub>Phương trình mặt phẳng — mặt phẳng đi qua điểm P₀ cho trước</sub>
 
 <p align="center"><kbd><img src="assets/vw3b0kider7.png" width="80%"></kbd></p>
 
@@ -59,7 +100,8 @@
 
 <a id="node-4f391h3"></a>
 
-#### Phương trình mặt phẳng
+#### Plane equation — constant term and equivalent equations
+<sub>Phương trình mặt phẳng — hệ số tự do và các phương trình tương đương</sub>
 
 <p align="center"><kbd><img src="assets/4uzqmy9bnah.png" width="80%"></kbd></p>
 
@@ -75,7 +117,8 @@
 
 <a id="node-miy1y9u"></a>
 
-##### Vectơ pháp tuyến mặt phẳng
+##### Plane equation — normal vector via cross product
+<sub>Phương trình mặt phẳng — vectơ pháp tuyến từ tích có hướng</sub>
 
 <p align="center"><kbd><img src="assets/uog37gq9b3.png" width="80%"></kbd></p>
 
@@ -90,13 +133,14 @@
 > plane** span bởi A, B và **độ lớn vector A x B là diện tích hình bình
 > hành tạo bởi A, B**
 
-**🔗 See also:** [Ý nghĩa tích có hướng](./lec_3_matrix_inverse_matrix.md#node-2bhdgpm) · [Gradient and Level Surfaces](./lec_12_gradient_directional_derivative_tangent_plane.md#node-yyn7pto)
+**🔗 See also:** [Cross product — geometric meaning: magnitude and direction](./lec_3_matrix_inverse_matrix.md#node-2bhdgpm) · [Gradient ⊥ level surface — example 1: linear function and planes](./lec_12_gradient_directional_derivative_tangent_plane.md#node-yyn7pto)
 
 <br>
 
 <a id="node-s5xh069"></a>
 
-###### Vector song song mặt phẳng
+###### Vector and plane — condition for parallelism
+<sub>Vectơ và mặt phẳng — điều kiện song song</sub>
 
 <p align="center"><kbd><img src="assets/zcqjjdvqiq.png" width="80%"></kbd></p>
 
@@ -117,6 +161,9 @@
 
 <a id="node-238o4dd"></a>
 
+###### Vector and plane — verification
+<sub>Vectơ và mặt phẳng — xác nhận kết quả</sub>
+
 <p align="center"><kbd><img src="assets/avelnd7x51i.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -126,7 +173,8 @@
 
 <a id="node-umlz6i6"></a>
 
-###### Nghiệm duy nhất hệ phương trình
+###### 3×3 linear system — system as intersection of three planes
+<sub>Hệ tuyến tính 3×3 — hệ phương trình là giao của ba mặt phẳng</sub>
 
 <p align="center"><kbd><img src="assets/9lsq031zvcl.png" width="80%"></kbd></p>
 
@@ -155,7 +203,8 @@
 
 <a id="node-13vmyam"></a>
 
-###### Giao điểm ba mặt phẳng
+###### 3×3 linear system — unique solution as intersection point
+<sub>Hệ tuyến tính 3×3 — nghiệm duy nhất là điểm giao nhau</sub>
 
 <p align="center"><kbd><img src="assets/z37zqow6j9a.png" width="80%"></kbd></p>
 
@@ -168,7 +217,8 @@
 
 <a id="node-srjk2q4"></a>
 
-###### Nghiệm hệ phương trình Ax=b
+###### 3×3 linear system — matrix form Ax = b and inverse solution
+<sub>Hệ tuyến tính 3×3 — dạng ma trận Ax = b và nghiệm qua nghịch đảo</sub>
 
 <p align="center"><kbd><img src="assets/1lmycm71r2c.png" width="80%"></kbd></p>
 
@@ -180,7 +230,8 @@
 
 <a id="node-34xxanc"></a>
 
-###### Số nghiệm hệ tuyến tính
+###### 3×3 linear system — classification of number of solutions
+<sub>Hệ tuyến tính 3×3 — phân loại số nghiệm của hệ</sub>
 
 <p align="center"><kbd><img src="assets/balwu5wib3p.png" width="80%"></kbd></p>
 
@@ -212,7 +263,8 @@
 
 <a id="node-g3enmnt"></a>
 
-###### Hình học nghiệm hệ phương trình
+###### Geometric cases — rank 1 and parallel planes
+<sub>Các trường hợp hình học — hạng 1 và các mặt phẳng song song</sub>
 
 <p align="center"><kbd><img src="assets/fj2ozsnfhd.png" width="80%"></kbd></p>
 
@@ -338,13 +390,17 @@
 
 <a id="node-csbkdtb"></a>
 
+###### Geometric cases — visualising configurations of three planes
+<sub>Các trường hợp hình học — minh họa cấu hình của ba mặt phẳng</sub>
+
 <p align="center"><kbd><img src="assets/92rexcv469l.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-i35ympg"></a>
 
-###### Đường thẳng thuộc mặt phẳng
+###### Geometric cases — intersection line lying in third plane
+<sub>Các trường hợp hình học — giao tuyến nằm trong mặt phẳng thứ ba</sub>
 
 <p align="center"><kbd><img src="assets/zo7ew3aoczp.png" width="80%"></kbd></p>
 
@@ -356,7 +412,8 @@
 
 <a id="node-jp4bcb1"></a>
 
-###### Giao điểm ba mặt phẳng
+###### Geometric cases — intersection at a single point
+<sub>Các trường hợp hình học — cắt nhau tại một điểm duy nhất</sub>
 
 <p align="center"><kbd><img src="assets/jqr9pj5vbdq.png" width="80%"></kbd></p>
 
@@ -367,7 +424,8 @@
 
 <a id="node-0yp46wt"></a>
 
-###### Hình học của phương trình
+###### Geometric cases — geometric meaning of constant term
+<sub>Các trường hợp hình học — Ý nghĩa hình học của hệ số tự do</sub>
 
 <p align="center"><kbd><img src="assets/3hiezach6k5.png" width="80%"></kbd></p>
 
@@ -394,7 +452,8 @@
 
 <a id="node-hn6ghen"></a>
 
-###### Tính khả nghịch ma trận
+###### Geometric cases — matrix invertibility and determinant condition
+<sub>Các trường hợp hình học — tính khả nghịch và điều kiện định thức</sub>
 
 <p align="center"><kbd><img src="assets/lfo8jg0qsfg.png" width="80%"></kbd></p>
 
@@ -442,7 +501,8 @@
 
 <a id="node-3gid9zc"></a>
 
-###### Hệ phương trình thuần nhất
+###### Homogeneous system — definition and trivial solution
+<sub>Hệ thuần nhất — định nghĩa và nghiệm tầm thường</sub>
 
 <p align="center"><kbd><img src="assets/oslm19au6wr.png" width="80%"></kbd></p>
 
@@ -458,7 +518,8 @@
 
 <a id="node-8mzo5oy"></a>
 
-###### Nullspace ma trận khả nghịch
+###### Homogeneous system — invertible matrix and uniqueness of trivial solution
+<sub>Hệ thuần nhất — ma trận khả nghịch và tính duy nhất của nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/bac8evbddpv.png" width="80%"></kbd></p>
 
@@ -491,7 +552,8 @@
 
 <a id="node-s5twekq"></a>
 
-###### Véc-tơ pháp tuyến đồng phẳng
+###### Homogeneous system — coplanar normal vectors when det(A) = 0
+<sub>Hệ thuần nhất — vectơ pháp tuyến đồng phẳng khi det(A) = 0</sub>
 
 <p align="center"><kbd><img src="assets/8h4cjee6wo.png" width="80%"></kbd></p>
 
@@ -527,7 +589,8 @@
 
 <a id="node-o4y52ho"></a>
 
-###### Giao tuyến ba mặt phẳng
+###### Homogeneous system — solution line via cross product N₁ × N₂
+<sub>Hệ thuần nhất — đường nghiệm qua tích có hướng N₁ × N₂</sub>
 
 <p align="center"><kbd><img src="assets/eu45ss5mzh7.png" width="80%"></kbd></p>
 
@@ -548,7 +611,8 @@
 
 <a id="node-8t9fpx0"></a>
 
-###### Trường hợp tổng quát
+###### Inhomogeneous system — general case when determinant is zero
+<sub>Hệ không thuần nhất — trường hợp tổng quát khi định thức bằng 0</sub>
 
 <p align="center"><kbd><img src="assets/l2jtxdlnhge.png" width="80%"></kbd></p>
 
