@@ -3,11 +3,54 @@
 📊 **Progress:** `20` Notes | `21` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**21 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Differentials and implicit differentiation** · Vi phân và đạo hàm ẩn |
+| 1 | [Differentials — motivation: implicit differentiation via differentials](#node-kyannpv)<br><sub>Vi phân — động lực: đạo hàm ẩn qua vi phân</sub> |
+| 2 | [Differentials — example: derivative of arcsin(x)](#node-twu2pj5)<br><sub>Vi phân — ví dụ: đạo hàm của arcsin(x)</sub> |
+| 3 | [Differentials — comparison: single-variable calculus versus multivariable perspective](#node-nvr780f)<br><sub>Vi phân — so sánh: góc nhìn giải tích một biến và nhiều biến</sub> |
+| | **Total differential** · Vi phân toàn phần |
+| 4 | [Total differential — definition: df = f_x dx + f_y dy + f_z dz](#node-ibo13sv)<br><sub>Vi phân toàn phần — định nghĩa: df = f_x dx + f_y dy + f_z dz</sub> |
+| 5 | [Total differential — meaning: differential df versus small change Δf](#node-e6oek6s)<br><sub>Vi phân toàn phần — ý nghĩa: vi phân df so với gia số Δf</sub> |
+| 6 | [Total differential — meaning: rate representation and linear approximation](#node-n0soaua)<br><sub>Vi phân toàn phần — ý nghĩa: biểu diễn biến thiên và xấp xỉ tuyến tính</sub> |
+| | **Chain rule with one independent variable** · Quy tắc chuỗi với một biến độc lập |
+| 7 | [Chain rule (1 var) — motivation: rates of change with respect to t](#node-ofldvs7)<br><sub>Quy tắc chuỗi (1 biến) — động lực: tốc độ thay đổi theo biến t</sub> |
+| 8 | [Chain rule (1 var) — statement: derivative df/dt for functions of t](#node-eph6xa5)<br><sub>Quy tắc chuỗi (1 biến) — phát biểu: đạo hàm df/dt cho các hàm theo t</sub> |
+| 9 | [Chain rule (1 var) — proof (method 1): substitution using total differential](#node-dq03nn4)<br><sub>Quy tắc chuỗi (1 biến) — chứng minh (cách 1): thế qua vi phân toàn phần</sub> |
+| 10 | [Chain rule (1 var) — proof (method 2): limit of difference quotients](#node-w4i69mr)<br><sub>Quy tắc chuỗi (1 biến) — chứng minh (cách 2): giới hạn của tỉ số gia số</sub> |
+| | **Applications of chain rule** · Ứng dụng của quy tắc chuỗi |
+| 11 | [Chain rule apps — example (method 1): computing dw/dt via chain rule](#node-hnur5kj)<br><sub>Ứng dụng chuỗi — ví dụ (cách 1): tính dw/dt bằng quy tắc chuỗi</sub> |
+| 12 | [Chain rule apps — example (method 2): computing dw/dt by direct substitution](#node-ge34gtg)<br><sub>Ứng dụng chuỗi — ví dụ (cách 2): tính dw/dt bằng cách thế trực tiếp</sub> |
+| 13 | [Chain rule apps — corollary: deriving the product rule](#node-kjnmeam)<br><sub>Ứng dụng chuỗi — hệ quả: suy dẫn quy tắc nhân</sub> |
+| 14 | [Chain rule apps — corollary: deriving the quotient rule](#node-izknq75)<br><sub>Ứng dụng chuỗi — hệ quả: suy dẫn quy tắc chia</sub> |
+| | **Chain rule with several independent variables** · Quy tắc chuỗi với nhiều biến độc lập |
+| 15 | [Chain rule (multivar) — motivation: intermediate variables depending on u and v](#node-t1csoow)<br><sub>Quy tắc chuỗi (nhiều biến) — động lực: các biến trung gian phụ thuộc u và v</sub> |
+| 16 | [Chain rule (multivar) — derivation: combining total differentials](#node-zezolbx)<br><sub>Quy tắc chuỗi (nhiều biến) — suy dẫn: kết hợp các vi phân toàn phần</sub> |
+| 17 | [Chain rule (multivar) — statement: formulas and intuition for partial derivatives](#node-vktsevm)<br><sub>Quy tắc chuỗi (nhiều biến) — phát biểu: công thức và trực giác đạo hàm riêng</sub> |
+| 18 | [Chain rule (multivar) — warning: partial derivative symbols cannot be cancelled](#node-dvld3ys)<br><sub>Quy tắc chuỗi (nhiều biến) — lưu ý: không được triệt tiêu kí hiệu đạo hàm riêng</sub> |
+| 19 | [Chain rule (multivar) — meaning: isolated ∂f versus total differential df](#node-3fck20e)<br><sub>Quy tắc chuỗi (nhiều biến) — ý nghĩa: kí hiệu ∂f đứng riêng và vi phân toàn phần df</sub> |
+| | **Chain rule in polar coordinates** · Quy tắc chuỗi trong tọa độ cực |
+| 20 | [Polar coordinates — example: computing partial derivatives with respect to r and θ](#node-g75v7me)<br><sub>Tọa độ cực — ví dụ: tính các đạo hàm riêng theo r và θ</sub> |
+| | **Gradient vector preview** · Giới thiệu vector gradient |
+| 21 | [Gradient vector — definition: ∇f = ⟨f_x, f_y, f_z⟩](#node-6o8x8mv)<br><sub>Vector gradient — định nghĩa: ∇f = ⟨f_x, f_y, f_z⟩</sub> |
+
+---
+
 <a id="node-jg45u4c"></a>
 
 <br>
 
 <a id="node-kyannpv"></a>
+
+## Differentials — motivation: implicit differentiation via differentials
+<sub>Vi phân — động lực: đạo hàm ẩn qua vi phân</sub>
 
 <p align="center"><kbd><img src="assets/ez5pv9rp7lu.png" width="80%"></kbd></p>
 
@@ -38,11 +81,14 @@
 > Tức là từ y = f(x) ⇒ d/dx (y = f(x)) ⇔ dy/dx = df(x)/dx ⇔ **dy/dx =
 > f'(x) hay dy = f'(x)dx là vậy**
 
-**🔗 See also:** [linked note](./lec_14_non_independent_random_variables.md#node-8r52v3n) · [linked note](./lec_20_path_independence_conservative_field.md#node-7hei77e)
+**🔗 See also:** [Example: x² + yz + z³ = 8 — alternative: setting dy = 0 with fixed y](./lec_14_non_independent_random_variables.md#node-8r52v3n) · [FTC proof (2/4): rewriting integrand using the chain rule](./lec_20_path_independence_conservative_field.md#node-7hei77e)
 
 <br>
 
 <a id="node-twu2pj5"></a>
+
+### Differentials — example: derivative of arcsin(x)
+<sub>Vi phân — ví dụ: đạo hàm của arcsin(x)</sub>
 
 <p align="center"><kbd><img src="assets/arxxccb7in6.png" width="80%"></kbd></p>
 
@@ -128,11 +174,15 @@
 
 <a id="node-nvr780f"></a>
 
-#### Như vậy ta hiểu là trong 1801 implicit differentiation là ta apply d/dx vào hai vế, mà ý nghĩa CHÍNH LÀ LẤY ĐẠO HÀM THEO X HAI VẾ.   y = f(x) ⇒ (d/dx) y = (d/dx) f(x) ⇔ \\*dy/dx = f'(x)\\*  Còn 18.02 thì implicit differentiation thể hiện bằng cách  LẤY VI PHÂN HAI VẾ  y = f(x) ⇔ \\*dy = f'(x) dx\\*  Và chúng cùng bản chất, chẳng qua cách thể hiện theo vi phân  sẽ chuẩn bị cho ta bước qua khái niệm VI PHÂN TOÀN PHẦN (TOTAL DIFFERENTIAL)
+#### Differentials — comparison: single-variable calculus versus multivariable perspective
+<sub>Vi phân — so sánh: góc nhìn giải tích một biến và nhiều biến</sub>
 
 <br>
 
 <a id="node-ibo13sv"></a>
+
+##### Total differential — definition: df = f_x dx + f_y dy + f_z dz
+<sub>Vi phân toàn phần — định nghĩa: df = f_x dx + f_y dy + f_z dz</sub>
 
 <p align="center"><kbd><img src="assets/mu9gdfec7os.png" width="80%"></kbd></p>
 
@@ -163,11 +213,14 @@
 >
 > TOTAL DIFFERENTIAL: df = f_x × dx + f_y × dy + f_z × dz
 
-**🔗 See also:** [linked note](./lec_14_non_independent_random_variables.md#node-i4e81w1) · [linked note](./lec_18_change_of_variables.md#node-rqd8oib)
+**🔗 See also:** [Example: x² + yz + z³ = 8 — step 1: total differential of constraint](./lec_14_non_independent_random_variables.md#node-i4e81w1) · [General transformation — linear approximation using partial derivatives](./lec_18_change_of_variables.md#node-rqd8oib)
 
 <br>
 
 <a id="node-e6oek6s"></a>
+
+###### Total differential — meaning: differential df versus small change Δf
+<sub>Vi phân toàn phần — ý nghĩa: vi phân df so với gia số Δf</sub>
 
 <p align="center"><kbd><img src="assets/shgeh4jvnsa.png" width="80%"></kbd></p>
 
@@ -244,6 +297,9 @@
 
 <a id="node-n0soaua"></a>
 
+###### Total differential — meaning: rate representation and linear approximation
+<sub>Vi phân toàn phần — ý nghĩa: biểu diễn biến thiên và xấp xỉ tuyến tính</sub>
+
 <p align="center"><kbd><img src="assets/sug13m1ej1d.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -259,11 +315,14 @@
 > 2/ Là vai trò củ**a place holder** như mới nói để khi **thay bằng các
 > delta thì ta sẽ có công thức xấp xỉ ∆f ≈ f_x∆x + f_y∆y + f_z∆z**
 
-**🔗 See also:** [linked note](./lec_12_gradient_directional_derivative_tangent_plane.md#node-wbj3643)
+**🔗 See also:** [Tangent plane — alternative approach via total differential](./lec_12_gradient_directional_derivative_tangent_plane.md#node-wbj3643)
 
 <br>
 
 <a id="node-ofldvs7"></a>
+
+###### Chain rule (1 var) — motivation: rates of change with respect to t
+<sub>Quy tắc chuỗi (1 biến) — động lực: tốc độ thay đổi theo biến t</sub>
 
 <p align="center"><kbd><img src="assets/60x8ry0321b.png" width="80%"></kbd></p>
 
@@ -282,6 +341,9 @@
 <br>
 
 <a id="node-eph6xa5"></a>
+
+###### Chain rule (1 var) — statement: derivative df/dt for functions of t
+<sub>Quy tắc chuỗi (1 biến) — phát biểu: đạo hàm df/dt cho các hàm theo t</sub>
 
 <p align="center"><kbd><img src="assets/fvd34t7flt.png" width="80%"></kbd></p>
 
@@ -306,6 +368,9 @@
 <br>
 
 <a id="node-dq03nn4"></a>
+
+###### Chain rule (1 var) — proof (method 1): substitution using total differential
+<sub>Quy tắc chuỗi (1 biến) — chứng minh (cách 1): thế qua vi phân toàn phần</sub>
 
 <p align="center"><kbd><img src="assets/943jslqfjqh.png" width="80%"></kbd></p>
 
@@ -362,6 +427,9 @@
 
 <a id="node-w4i69mr"></a>
 
+###### Chain rule (1 var) — proof (method 2): limit of difference quotients
+<sub>Quy tắc chuỗi (1 biến) — chứng minh (cách 2): giới hạn của tỉ số gia số</sub>
+
 <p align="center"><kbd><img src="assets/s2wn3jjkeb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -405,11 +473,14 @@
 >
 > **df/dt ≈ f_x × dx/dt + f_y × dy/dt + f_z × dz/dt**
 
-**🔗 See also:** [linked note](./lec_9_max_min_problems_least_squares.md#node-q20s5wi)
+**🔗 See also:** [Linear approximation — formula for bivariate functions](./lec_9_max_min_problems_least_squares.md#node-q20s5wi)
 
 <br>
 
 <a id="node-hnur5kj"></a>
+
+###### Chain rule apps — example (method 1): computing dw/dt via chain rule
+<sub>Ứng dụng chuỗi — ví dụ (cách 1): tính dw/dt bằng quy tắc chuỗi</sub>
 
 <p align="center"><kbd><img src="assets/8s0iz0zbucl.png" width="80%"></kbd></p>
 
@@ -444,6 +515,9 @@
 
 <a id="node-ge34gtg"></a>
 
+###### Chain rule apps — example (method 2): computing dw/dt by direct substitution
+<sub>Ứng dụng chuỗi — ví dụ (cách 2): tính dw/dt bằng cách thế trực tiếp</sub>
+
 <p align="center"><kbd><img src="assets/y2z5rtjw5p.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -471,6 +545,9 @@
 <br>
 
 <a id="node-kjnmeam"></a>
+
+###### Chain rule apps — corollary: deriving the product rule
+<sub>Ứng dụng chuỗi — hệ quả: suy dẫn quy tắc nhân</sub>
 
 <p align="center"><kbd><img src="assets/v4u0aj5ikvm.png" width="80%"></kbd></p>
 
@@ -509,6 +586,9 @@
 <br>
 
 <a id="node-izknq75"></a>
+
+###### Chain rule apps — corollary: deriving the quotient rule
+<sub>Ứng dụng chuỗi — hệ quả: suy dẫn quy tắc chia</sub>
 
 <p align="center"><kbd><img src="assets/wntucwjkfxp.png" width="80%"></kbd></p>
 
@@ -556,6 +636,9 @@
 
 <a id="node-t1csoow"></a>
 
+###### Chain rule (multivar) — motivation: intermediate variables depending on u and v
+<sub>Quy tắc chuỗi (nhiều biến) — động lực: các biến trung gian phụ thuộc u và v</sub>
+
 <p align="center"><kbd><img src="assets/jmjbqvd8eeq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -577,6 +660,9 @@
 <br>
 
 <a id="node-zezolbx"></a>
+
+###### Chain rule (multivar) — derivation: combining total differentials
+<sub>Quy tắc chuỗi (nhiều biến) — suy dẫn: kết hợp các vi phân toàn phần</sub>
 
 <p align="center"><kbd><img src="assets/27zosn6n71w.png" width="80%"></kbd></p>
 
@@ -641,11 +727,14 @@
 > khoảng hay đổi của f : df với các yếu tố đóng góp: dx, dy thông
 > qua partial derivative**
 
-**🔗 See also:** [linked note](./lec_14_non_independent_random_variables.md#node-8t4x78s)
+**🔗 See also:** [Chain rule method — computation: finding (∂A/∂θ)_a via multivariable chain rule](./lec_14_non_independent_random_variables.md#node-8t4x78s)
 
 <br>
 
 <a id="node-vktsevm"></a>
+
+###### Chain rule (multivar) — statement: formulas and intuition for partial derivatives
+<sub>Quy tắc chuỗi (nhiều biến) — phát biểu: công thức và trực giác đạo hàm riêng</sub>
 
 <p align="center"><kbd><img src="assets/bq1pu2c4o1u.png" width="80%"></kbd></p>
 
@@ -709,6 +798,9 @@
 
 <a id="node-dvld3ys"></a>
 
+###### Chain rule (multivar) — warning: partial derivative symbols cannot be cancelled
+<sub>Quy tắc chuỗi (nhiều biến) — lưu ý: không được triệt tiêu kí hiệu đạo hàm riêng</sub>
+
 <p align="center"><kbd><img src="assets/mm01a6ywt6f.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -740,6 +832,9 @@
 
 <a id="node-3fck20e"></a>
 
+###### Chain rule (multivar) — meaning: isolated ∂f versus total differential df
+<sub>Quy tắc chuỗi (nhiều biến) — ý nghĩa: kí hiệu ∂f đứng riêng và vi phân toàn phần df</sub>
+
 <p align="center"><kbd><img src="assets/hotedqnee5.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -768,6 +863,9 @@
 <br>
 
 <a id="node-g75v7me"></a>
+
+###### Polar coordinates — example: computing partial derivatives with respect to r and θ
+<sub>Tọa độ cực — ví dụ: tính các đạo hàm riêng theo r và θ</sub>
 
 <p align="center"><kbd><img src="assets/27m88w92koa.png" width="80%"></kbd></p>
 
@@ -798,7 +896,8 @@
 
 <a id="node-6o8x8mv"></a>
 
-###### Gradient Vector and Polar Coordinates
+###### Gradient vector — definition: ∇f = ⟨f_x, f_y, f_z⟩
+<sub>Vector gradient — định nghĩa: ∇f = ⟨f_x, f_y, f_z⟩</sub>
 
 <p align="center"><kbd><img src="assets/3qa8zs8b67k.png" width="80%"></kbd></p>
 
