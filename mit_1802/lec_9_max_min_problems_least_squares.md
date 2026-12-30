@@ -3,11 +3,54 @@
 📊 **Progress:** `21` Notes | `28` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**23 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Linear approximation and tangent plane** · Xấp xỉ tuyến tính và mặt phẳng tiếp diện |
+| 1 | [Linear approximation — formula for bivariate functions](#node-q20s5wi)<br><sub>Xấp xỉ tuyến tính — công thức cho hàm hai biến</sub> |
+| 2 | [Linear approximation — geometric meaning of partial derivative](#node-8zbmwg3)<br><sub>Xấp xỉ tuyến tính — Ý nghĩa hình học của đạo hàm riêng</sub> |
+| 3 | [Linear approximation — justification using tangent line slopes](#node-vds8v0a)<br><sub>Xấp xỉ tuyến tính — biện minh bằng độ dốc tiếp tuyến</sub> |
+| 4 | [Linear approximation — equations of the two tangent lines](#node-61urdxt)<br><sub>Xấp xỉ tuyến tính — phương trình của hai đường tiếp tuyến</sub> |
+| 5 | [Linear approximation — deriving the tangent plane equation](#node-exxpd4e)<br><sub>Xấp xỉ tuyến tính — thiết lập phương trình mặt phẳng tiếp diện</sub> |
+| 6 | [Linear approximation — geometric interpretation of approximation](#node-11x8o3h)<br><sub>Xấp xỉ tuyến tính — Ý nghĩa hình học của phép xấp xỉ</sub> |
+| 7 | [Linear approximation — tangent plane illustration](#node-b40h0pw)<br><sub>Xấp xỉ tuyến tính — minh họa mặt phẳng tiếp diện</sub> |
+| 8 | [Linear approximation — board summary](#node-h4cgh1l)<br><sub>Xấp xỉ tuyến tính — tổng kết trên bảng</sub> |
+| | **Critical points and local extrema** · Điểm tới hạn và cực trị địa phương |
+| 9 | [Critical points — motivation: multivariable optimization](#node-nfrs8y3)<br><sub>Điểm tới hạn — động lực: tối ưu hóa hàm nhiều biến</sub> |
+| 10 | [Critical points — first-order condition: horizontal tangent plane](#node-e1purmr)<br><sub>Điểm tới hạn — điều kiện cấp một: tiếp diện nằm ngang</sub> |
+| 11 | [Critical points — definition and insufficiency for extrema](#node-ag7d52x)<br><sub>Điểm tới hạn — định nghĩa và tính chưa đủ để là cực trị</sub> |
+| 12 | [Critical points — saddle points and classification overview](#node-nm21wxd)<br><sub>Điểm tới hạn — điểm yên ngựa và tổng quan cách phân loại</sub> |
+| | **Extrema by completing the square** · Cực trị bằng bình phương hoàn chỉnh |
+| 13 | [Completing square — method: algebraic classification of extrema](#node-im1hjzl)<br><sub>Bình phương hoàn chỉnh — phương pháp: phân loại đại số cực trị</sub> |
+| 14 | [Completing square — example: verifying a global minimum](#node-51s6vti)<br><sub>Bình phương hoàn chỉnh — ví dụ: xác định điểm cực tiểu toàn cục</sub> |
+| | **Method of least squares** · Phương pháp bình phương bé nhất |
+| 15 | [Least squares — problem setup: best fitting line](#node-s7nkwfi)<br><sub>Bình phương bé nhất — đặt bài toán: tìm đường khớp tốt nhất</sub> |
+| 16 | [Least squares — motivation for minimizing sum of squared errors](#node-fps3qax)<br><sub>Bình phương bé nhất — động lực tối thiểu hóa tổng bình phương sai số</sub> |
+| 17 | [Least squares — objective function D(a, b)](#node-kz2qv2m)<br><sub>Bình phương bé nhất — hàm mục tiêu D(a, b)</sub> |
+| 18 | [Least squares — deriving partial derivatives of D](#node-pqf0pv3)<br><sub>Bình phương bé nhất — tính các đạo hàm riêng của D</sub> |
+| 19 | [Least squares — simplifying into linear equations in a and b](#node-c3vgtor)<br><sub>Bình phương bé nhất — rút gọn thành hệ tuyến tính theo a và b</sub> |
+| 20 | [Least squares — system of normal equations](#node-kguyqhl)<br><sub>Bình phương bé nhất — hệ phương trình chuẩn tắc</sub> |
+| | **Nonlinear fitting with least squares** · Khớp mô hình phi tuyến bằng bình phương bé nhất |
+| 21 | [Nonlinear fitting — motivation: exponential data trends](#node-y4t6o9k)<br><sub>Khớp phi tuyến — động lực: dữ liệu mang xu hướng hàm mũ</sub> |
+| 22 | [Nonlinear fitting — method: logarithmic transformation](#node-lc17la9)<br><sub>Khớp phi tuyến — phương pháp: tuyến tính hóa bằng logarit</sub> |
+| 23 | [Nonlinear fitting — extension: quadratic polynomial fitting](#node-9smtjki)<br><sub>Khớp phi tuyến — mở rộng: khớp đa thức bậc hai</sub> |
+
+---
+
 <a id="node-7vcu50t"></a>
 
 <br>
 
 <a id="node-q20s5wi"></a>
+
+## Linear approximation — formula for bivariate functions
+<sub>Xấp xỉ tuyến tính — công thức cho hàm hai biến</sub>
 
 <p align="center"><kbd><img src="assets/26qnu23efgv.png" width="80%"></kbd></p>
 
@@ -60,11 +103,14 @@
 > Thế thì khi thay đổi cả x, y ta **xấp xỉ** khoảng thay đổi của f bằng **tổng
 > hai khoảng thay đổi** do y và do x
 
-**🔗 See also:** [linked note](./lec_11_differentials_chain_rule.md#node-w4i69mr)
+**🔗 See also:** [Chain rule (1 var) — proof (method 2): limit of difference quotients](./lec_11_differentials_chain_rule.md#node-w4i69mr)
 
 <br>
 
 <a id="node-8zbmwg3"></a>
+
+### Linear approximation — geometric meaning of partial derivative
+<sub>Xấp xỉ tuyến tính — Ý nghĩa hình học của đạo hàm riêng</sub>
 
 <p align="center"><kbd><img src="assets/6dlmase8u9t.png" width="80%"></kbd></p>
 
@@ -87,6 +133,9 @@
 
 <a id="node-vds8v0a"></a>
 
+#### Linear approximation — justification using tangent line slopes
+<sub>Xấp xỉ tuyến tính — biện minh bằng độ dốc tiếp tuyến</sub>
+
 <p align="center"><kbd><img src="assets/k9ymofu84b.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -100,6 +149,9 @@
 <br>
 
 <a id="node-61urdxt"></a>
+
+##### Linear approximation — equations of the two tangent lines
+<sub>Xấp xỉ tuyến tính — phương trình của hai đường tiếp tuyến</sub>
 
 <p align="center"><kbd><img src="assets/cds198sr4kr.png" width="80%"></kbd></p>
 
@@ -123,6 +175,9 @@
 <br>
 
 <a id="node-exxpd4e"></a>
+
+###### Linear approximation — deriving the tangent plane equation
+<sub>Xấp xỉ tuyến tính — thiết lập phương trình mặt phẳng tiếp diện</sub>
 
 <p align="center"><kbd><img src="assets/9hwcf2j6nt.png" width="80%"></kbd></p>
 
@@ -148,6 +203,9 @@
 
 <a id="node-11x8o3h"></a>
 
+###### Linear approximation — geometric interpretation of approximation
+<sub>Xấp xỉ tuyến tính — Ý nghĩa hình học của phép xấp xỉ</sub>
+
 <p align="center"><kbd><img src="assets/u3h0m3dfotl.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -169,17 +227,26 @@
 
 <a id="node-b40h0pw"></a>
 
+###### Linear approximation — tangent plane illustration
+<sub>Xấp xỉ tuyến tính — minh họa mặt phẳng tiếp diện</sub>
+
 <p align="center"><kbd><img src="assets/ay3kijwz32w.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-h4cgh1l"></a>
 
+###### Linear approximation — board summary
+<sub>Xấp xỉ tuyến tính — tổng kết trên bảng</sub>
+
 <p align="center"><kbd><img src="assets/c61uy9gcluf.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-nfrs8y3"></a>
+
+###### Critical points — motivation: multivariable optimization
+<sub>Điểm tới hạn — động lực: tối ưu hóa hàm nhiều biến</sub>
 
 <p align="center"><kbd><img src="assets/06xovfoyd5l2.png" width="80%"></kbd></p>
 
@@ -190,6 +257,9 @@
 <br>
 
 <a id="node-e1purmr"></a>
+
+###### Critical points — first-order condition: horizontal tangent plane
+<sub>Điểm tới hạn — điều kiện cấp một: tiếp diện nằm ngang</sub>
 
 <p align="center"><kbd><img src="assets/byi0l2nrwk.png" width="80%"></kbd></p>
 
@@ -208,6 +278,9 @@
 
 <a id="node-ag7d52x"></a>
 
+###### Critical points — definition and insufficiency for extrema
+<sub>Điểm tới hạn — định nghĩa và tính chưa đủ để là cực trị</sub>
+
 <p align="center"><kbd><img src="assets/i7t2zm5rm0l.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -223,6 +296,9 @@
 <br>
 
 <a id="node-nm21wxd"></a>
+
+###### Critical points — saddle points and classification overview
+<sub>Điểm tới hạn — điểm yên ngựa và tổng quan cách phân loại</sub>
 
 <p align="center"><kbd><img src="assets/doftjvsjraw.png" width="80%"></kbd></p>
 
@@ -240,6 +316,9 @@
 
 <a id="node-im1hjzl"></a>
 
+###### Completing square — method: algebraic classification of extrema
+<sub>Bình phương hoàn chỉnh — phương pháp: phân loại đại số cực trị</sub>
+
 <p align="center"><kbd><img src="assets/nx0dj0rwywe.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -250,6 +329,9 @@
 <br>
 
 <a id="node-51s6vti"></a>
+
+###### Completing square — example: verifying a global minimum
+<sub>Bình phương hoàn chỉnh — ví dụ: xác định điểm cực tiểu toàn cục</sub>
 
 <p align="center"><kbd><img src="assets/87k7mmvcvr2.png" width="80%"></kbd></p>
 
@@ -266,6 +348,9 @@
 
 <a id="node-s7nkwfi"></a>
 
+###### Least squares — problem setup: best fitting line
+<sub>Bình phương bé nhất — đặt bài toán: tìm đường khớp tốt nhất</sub>
+
 <p align="center"><kbd><img src="assets/cpzt57rsb2f.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -275,6 +360,9 @@
 <br>
 
 <a id="node-fps3qax"></a>
+
+###### Least squares — motivation for minimizing sum of squared errors
+<sub>Bình phương bé nhất — động lực tối thiểu hóa tổng bình phương sai số</sub>
 
 <p align="center"><kbd><img src="assets/3hbyd2hunrc.png" width="80%"></kbd></p>
 
@@ -297,6 +385,9 @@
 
 <a id="node-kz2qv2m"></a>
 
+###### Least squares — objective function D(a, b)
+<sub>Bình phương bé nhất — hàm mục tiêu D(a, b)</sub>
+
 <p align="center"><kbd><img src="assets/3a5ywwhi5ly.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -307,6 +398,9 @@
 <br>
 
 <a id="node-pqf0pv3"></a>
+
+###### Least squares — deriving partial derivatives of D
+<sub>Bình phương bé nhất — tính các đạo hàm riêng của D</sub>
 
 <p align="center"><kbd><img src="assets/a6swo5l4ex8.png" width="80%"></kbd></p>
 
@@ -323,6 +417,9 @@
 
 <a id="node-c3vgtor"></a>
 
+###### Least squares — simplifying into linear equations in a and b
+<sub>Bình phương bé nhất — rút gọn thành hệ tuyến tính theo a và b</sub>
+
 <p align="center"><kbd><img src="assets/3lxwmh5a5lb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -332,6 +429,9 @@
 <br>
 
 <a id="node-kguyqhl"></a>
+
+###### Least squares — system of normal equations
+<sub>Bình phương bé nhất — hệ phương trình chuẩn tắc</sub>
 
 <p align="center"><kbd><img src="assets/auyjtmo0vu4.png" width="80%"></kbd></p>
 
@@ -343,6 +443,9 @@
 <br>
 
 <a id="node-y4t6o9k"></a>
+
+###### Nonlinear fitting — motivation: exponential data trends
+<sub>Khớp phi tuyến — động lực: dữ liệu mang xu hướng hàm mũ</sub>
 
 <p align="center"><kbd><img src="assets/62lhtq24rrc.png" width="80%"></kbd></p>
 
@@ -364,6 +467,9 @@
 
 <a id="node-lc17la9"></a>
 
+###### Nonlinear fitting — method: logarithmic transformation
+<sub>Khớp phi tuyến — phương pháp: tuyến tính hóa bằng logarit</sub>
+
 <p align="center"><kbd><img src="assets/0at6z3uw82ji.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -379,6 +485,9 @@
 <br>
 
 <a id="node-9smtjki"></a>
+
+###### Nonlinear fitting — extension: quadratic polynomial fitting
+<sub>Khớp phi tuyến — mở rộng: khớp đa thức bậc hai</sub>
 
 <p align="center"><kbd><img src="assets/f4m4wnlimgi.png" width="80%"></kbd></p>
 
