@@ -3,11 +3,65 @@
 📊 **Progress:** `30` Notes | `37` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**30 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 30 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Gradient vector and the chain rule** · Vector gradient và quy tắc chuỗi |
+| 1 | [Gradient and chain rule — review of multivariable chain rule](#node-sz7vv07)<br><sub>Gradient và quy tắc chuỗi — nhắc lại quy tắc chuỗi nhiều biến</sub> |
+| 2 | [Gradient and chain rule — definition of the gradient vector](#node-49gybpg)<br><sub>Gradient và quy tắc chuỗi — định nghĩa vector gradient</sub> |
+| 3 | [Gradient and chain rule — gradient evaluated at a specific point](#node-051hysy)<br><sub>Gradient và quy tắc chuỗi — gradient được tính tại một điểm cụ thể</sub> |
+| 4 | [Gradient and chain rule — chain rule as dot product with velocity](#node-ufklfip)<br><sub>Gradient và quy tắc chuỗi — quy tắc chuỗi dạng tích vô hướng với vận tốc</sub> |
+| | **Theorem — Gradient perpendicular to level surfaces** · Định lý — Gradient vuông góc với mặt mức |
+| 5 | [Gradient ⊥ level surface — statement](#node-ttjrg7j)<br><sub>Gradient ⊥ mặt mức — phát biểu</sub> |
+| 6 | [Gradient ⊥ level surface — example 1: linear function and planes](#node-yyn7pto)<br><sub>Gradient ⊥ mặt mức — ví dụ 1: hàm tuyến tính và mặt phẳng</sub> |
+| 7 | [Gradient ⊥ level surface — example 2: level curves of circles](#node-7940qhh)<br><sub>Gradient ⊥ mặt mức — ví dụ 2: đường mức hình tròn</sub> |
+| 8 | [Gradient ⊥ level surface — visualisation on contour plot](#node-uj2w24t)<br><sub>Gradient ⊥ mặt mức — minh họa hình học trên đường mức</sub> |
+| 9 | [Gradient ⊥ level surface — proof (1/5): trajectory on level surface](#node-2y7tc9e)<br><sub>Gradient ⊥ mặt mức — chứng minh (1/5): quỹ đạo trên mặt mức</sub> |
+| 10 | [Gradient ⊥ level surface — proof (2/5): velocity vector is tangent](#node-qu05v5d)<br><sub>Gradient ⊥ mặt mức — chứng minh (2/5): vector vận tốc tiếp tuyến</sub> |
+| 11 | [Gradient ⊥ level surface — proof (3/5): dot product equals zero](#node-9iub6cv)<br><sub>Gradient ⊥ mặt mức — chứng minh (3/5): tích vô hướng bằng 0</sub> |
+| 12 | [Gradient ⊥ level surface — proof (4/5): generality across all curves](#node-uclspkp)<br><sub>Gradient ⊥ mặt mức — chứng minh (4/5): tính đúng đắn cho mọi đường cong</sub> |
+| 13 | [Gradient ⊥ level surface — proof (5/5): orthogonality to tangent plane](#node-nkfr68m)<br><sub>Gradient ⊥ mặt mức — chứng minh (5/5): tính trực giao với tiếp diện</sub> |
+| 14 | [Gradient ⊥ level surface — illustration on hyperboloid](#node-5qauol0)<br><sub>Gradient ⊥ mặt mức — hình ảnh minh họa trên hyperboloid</sub> |
+| | **Tangent plane to a level surface** · Mặt phẳng tiếp diện của mặt mức |
+| 15 | [Tangent plane — example: normal vector at a point](#node-ferhvoz)<br><sub>Mặt phẳng tiếp diện — ví dụ: vector pháp tuyến tại một điểm</sub> |
+| 16 | [Tangent plane — example: determining plane constant term](#node-nectfjx)<br><sub>Mặt phẳng tiếp diện — ví dụ: xác định hệ số tự do của mặt phẳng</sub> |
+| 17 | [Tangent plane — alternative approach via total differential](#node-wbj3643)<br><sub>Mặt phẳng tiếp diện — cách tiếp cận qua vi phân toàn phần</sub> |
+| | **Directional derivatives** · Đạo hàm theo hướng |
+| 18 | [Directional derivative — motivation: rates along coordinate axes](#node-atn51k2)<br><sub>Đạo hàm theo hướng — động lực: tốc độ biến thiên theo các trục</sub> |
+| 19 | [Directional derivative — generalisation to arbitrary directions](#node-i5mj6vk)<br><sub>Đạo hàm theo hướng — tổng quát hóa cho phương bất kỳ</sub> |
+| 20 | [Directional derivative — specifying direction by unit vector](#node-r6bszh5)<br><sub>Đạo hàm theo hướng — xác định hướng bằng vector đơn vị</sub> |
+| 21 | [Directional derivative — arc length parameterisation and rate dw/ds](#node-wvla97e)<br><sub>Đạo hàm theo hướng — tham số hóa theo độ dài cung và dw/ds</sub> |
+| 22 | [Directional derivative — concept clarification](#node-nnklbpz)<br><sub>Đạo hàm theo hướng — làm rõ khái niệm</sub> |
+| 23 | [Directional derivative — definition](#node-wrcm1r1)<br><sub>Đạo hàm theo hướng — định nghĩa</sub> |
+| 24 | [Directional derivative — geometric meaning by slicing graph](#node-0ian82g)<br><sub>Đạo hàm theo hướng — Ý nghĩa hình học bằng thiết diện cắt</sub> |
+| | **Properties of directional derivatives and gradient** · Tính chất đạo hàm theo hướng và gradient |
+| 25 | [Directional derivative & gradient — formula via chain rule](#node-eocx74p)<br><sub>Đạo hàm theo hướng & gradient — công thức tính qua quy tắc chuỗi</sub> |
+| 26 | [Directional derivative & gradient — verification along standard axes](#node-aukckoq)<br><sub>Đạo hàm theo hướng & gradient — kiểm chứng dọc theo các trục cơ sở</sub> |
+| 27 | [Directional derivative & gradient — direction of fastest increase](#node-1mx55uf)<br><sub>Đạo hàm theo hướng & gradient — hướng tăng nhanh nhất</sub> |
+| 28 | [Directional derivative & gradient — maximum value is gradient length](#node-dg183ua)<br><sub>Đạo hàm theo hướng & gradient — giá trị cực đại bằng độ dài gradient</sub> |
+| 29 | [Directional derivative & gradient — direction of fastest decrease](#node-55lstho)<br><sub>Đạo hàm theo hướng & gradient — hướng giảm nhanh nhất</sub> |
+| 30 | [Directional derivative & gradient — zero rate along level curve tangent](#node-o6n0cg0)<br><sub>Đạo hàm theo hướng & gradient — biến thiên bằng 0 dọc tiếp tuyến đường mức</sub> |
+
+</details>
+
+---
+
 <a id="node-5ybol2s"></a>
 
 <br>
 
 <a id="node-sz7vv07"></a>
+
+## Gradient and chain rule — review of multivariable chain rule
+<sub>Gradient và quy tắc chuỗi — nhắc lại quy tắc chuỗi nhiều biến</sub>
 
 <p align="center"><kbd><img src="assets/fw6jvfx2xho.png" width="80%"></kbd></p>
 
@@ -27,6 +81,9 @@
 <br>
 
 <a id="node-49gybpg"></a>
+
+### Gradient and chain rule — definition of the gradient vector
+<sub>Gradient và quy tắc chuỗi — định nghĩa vector gradient</sub>
 
 <p align="center"><kbd><img src="assets/ft019nd170h.png" width="80%"></kbd></p>
 
@@ -55,11 +112,14 @@
 > partial derivative sẽ tùy thuộc vào / phụ thuộc vào một điểm (x, y, z) cụ
 > thể
 
-**🔗 See also:** [Directional Derivative and Gradient](#node-eocx74p)
+**🔗 See also:** [Directional derivative & gradient — formula via chain rule](#node-eocx74p)
 
 <br>
 
 <a id="node-051hysy"></a>
+
+#### Gradient and chain rule — gradient evaluated at a specific point
+<sub>Gradient và quy tắc chuỗi — gradient được tính tại một điểm cụ thể</sub>
 
 <p align="center"><kbd><img src="assets/3799n8af2go.png" width="80%"></kbd></p>
 
@@ -70,6 +130,9 @@
 <br>
 
 <a id="node-ufklfip"></a>
+
+##### Gradient and chain rule — chain rule as dot product with velocity
+<sub>Gradient và quy tắc chuỗi — quy tắc chuỗi dạng tích vô hướng với vận tốc</sub>
 
 <p align="center"><kbd><img src="assets/fh20nrm11e8.png" width="80%"></kbd></p>
 
@@ -98,6 +161,9 @@
 
 <a id="node-ttjrg7j"></a>
 
+###### Gradient ⊥ level surface — statement
+<sub>Gradient ⊥ mặt mức — phát biểu</sub>
+
 <p align="center"><kbd><img src="assets/2rjczon62uo.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/p47qf68xmr.png" width="80%"></kbd></p>
@@ -116,13 +182,14 @@
 > Theorem: GRADIENT VECTOR tại một điểm nào đó sẽ VUÔNG
 > GÓC VỚI LEVEL SURFACE
 
-**🔗 See also:** [Parallel Gradients of Level Curves](./lec_13_lagrange_multiplier.md#node-h0mt9ko) · [Tangent Plane and Normal Vector](./lec_15_partial_differentials_equations.md#node-oqny49o)
+**🔗 See also:** [Geometric condition — tangent curves imply parallel normal gradients](./lec_13_lagrange_multiplier.md#node-h0mt9ko) · [Partial derivatives and gradients — geometric properties of the gradient vector](./lec_15_partial_differentials_equations.md#node-oqny49o)
 
 <br>
 
 <a id="node-yyn7pto"></a>
 
-###### Gradient and Level Surfaces
+###### Gradient ⊥ level surface — example 1: linear function and planes
+<sub>Gradient ⊥ mặt mức — ví dụ 1: hàm tuyến tính và mặt phẳng</sub>
 
 <p align="center"><kbd><img src="assets/gtr9loqas9f.png" width="80%"></kbd></p>
 
@@ -149,13 +216,14 @@
 > đương nhiên là vector vuông góc với plane** nên điều này đã cho
 > thấy **gradient vector vuông góc với plane - là level surface**
 
-**🔗 See also:** [Vectơ pháp tuyến mặt phẳng](./lec_4_square_system_equation_of_plane.md#node-miy1y9u)
+**🔗 See also:** [Plane equation — normal vector via cross product](./lec_4_square_system_equation_of_plane.md#node-miy1y9u)
 
 <br>
 
 <a id="node-7940qhh"></a>
 
-###### Gradient and Level Curves
+###### Gradient ⊥ level surface — example 2: level curves of circles
+<sub>Gradient ⊥ mặt mức — ví dụ 2: đường mức hình tròn</sub>
 
 <p align="center"><kbd><img src="assets/nf9xffin5g.png" width="80%"></kbd></p>
 
@@ -194,7 +262,8 @@
 
 <a id="node-uj2w24t"></a>
 
-###### Gradient and Level Curves
+###### Gradient ⊥ level surface — visualisation on contour plot
+<sub>Gradient ⊥ mặt mức — minh họa hình học trên đường mức</sub>
 
 <p align="center"><kbd><img src="assets/20t90blkpu8.png" width="80%"></kbd></p>
 
@@ -208,6 +277,9 @@
 
 <a id="node-2y7tc9e"></a>
 
+###### Gradient ⊥ level surface — proof (1/5): trajectory on level surface
+<sub>Gradient ⊥ mặt mức — chứng minh (1/5): quỹ đạo trên mặt mức</sub>
+
 <p align="center"><kbd><img src="assets/etm04sfguva.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -216,11 +288,14 @@
 > đạo, một tập hợp điểm các vị trí của object di chuyển thể hiện bởi
 > **position vector r(t)**
 
-**🔗 See also:** [Vector vị trí đường Cycloid](./lec_6_velocity_acceleration_keplers_second_law.md#node-k44c7aj)
+**🔗 See also:** [Velocity and acceleration — example: position vector of a cycloid](./lec_6_velocity_acceleration_keplers_second_law.md#node-k44c7aj)
 
 <br>
 
 <a id="node-qu05v5d"></a>
+
+###### Gradient ⊥ level surface — proof (2/5): velocity vector is tangent
+<sub>Gradient ⊥ mặt mức — chứng minh (2/5): vector vận tốc tiếp tuyến</sub>
 
 <p align="center"><kbd><img src="assets/p9wrdz5ffj9.png" width="80%"></kbd></p>
 
@@ -240,7 +315,8 @@
 
 <a id="node-9iub6cv"></a>
 
-###### Multivariable Chain Rule and Gradient
+###### Gradient ⊥ level surface — proof (3/5): dot product equals zero
+<sub>Gradient ⊥ mặt mức — chứng minh (3/5): tích vô hướng bằng 0</sub>
 
 <p align="center"><kbd><img src="assets/dn1zhwsms5j.png" width="80%"></kbd></p>
 
@@ -280,7 +356,8 @@
 
 <a id="node-uclspkp"></a>
 
-###### Gradient Perpendicular to Level Surface
+###### Gradient ⊥ level surface — proof (4/5): generality across all curves
+<sub>Gradient ⊥ mặt mức — chứng minh (4/5): tính đúng đắn cho mọi đường cong</sub>
 
 <p align="center"><kbd><img src="assets/vuf6e21fgnr.png" width="80%"></kbd></p>
 
@@ -337,6 +414,9 @@
 
 <a id="node-nkfr68m"></a>
 
+###### Gradient ⊥ level surface — proof (5/5): orthogonality to tangent plane
+<sub>Gradient ⊥ mặt mức — chứng minh (5/5): tính trực giao với tiếp diện</sub>
+
 <p align="center"><kbd><img src="assets/lctrlhcfjkn.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/b0avfn4q8ua.png" width="80%"></kbd></p>
@@ -359,6 +439,9 @@
 
 <a id="node-5qauol0"></a>
 
+###### Gradient ⊥ level surface — illustration on hyperboloid
+<sub>Gradient ⊥ mặt mức — hình ảnh minh họa trên hyperboloid</sub>
+
 <p align="center"><kbd><img src="assets/3l4fdsxuucp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -370,7 +453,8 @@
 
 <a id="node-ferhvoz"></a>
 
-###### Tangent Plane to a Surface
+###### Tangent plane — example: normal vector at a point
+<sub>Mặt phẳng tiếp diện — ví dụ: vector pháp tuyến tại một điểm</sub>
 
 <p align="center"><kbd><img src="assets/759oqzda4xb.png" width="80%"></kbd></p>
 
@@ -420,6 +504,9 @@
 
 <a id="node-nectfjx"></a>
 
+###### Tangent plane — example: determining plane constant term
+<sub>Mặt phẳng tiếp diện — ví dụ: xác định hệ số tự do của mặt phẳng</sub>
+
 <p align="center"><kbd><img src="assets/jdd7u3vajue.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -436,6 +523,9 @@
 <br>
 
 <a id="node-wbj3643"></a>
+
+###### Tangent plane — alternative approach via total differential
+<sub>Mặt phẳng tiếp diện — cách tiếp cận qua vi phân toàn phần</sub>
 
 <p align="center"><kbd><img src="assets/ub7asef066t.png" width="80%"></kbd></p>
 
@@ -595,11 +685,14 @@
 >
 > LINEAR APPROXIMATION
 
-**🔗 See also:** [linked note](./lec_11_differentials_chain_rule.md#node-n0soaua)
+**🔗 See also:** [Total differential — meaning: rate representation and linear approximation](./lec_11_differentials_chain_rule.md#node-n0soaua)
 
 <br>
 
 <a id="node-atn51k2"></a>
+
+###### Directional derivative — motivation: rates along coordinate axes
+<sub>Đạo hàm theo hướng — động lực: tốc độ biến thiên theo các trục</sub>
 
 <p align="center"><kbd><img src="assets/fplixxdzjf.png" width="80%"></kbd></p>
 
@@ -628,6 +721,9 @@
 
 <a id="node-i5mj6vk"></a>
 
+###### Directional derivative — generalisation to arbitrary directions
+<sub>Đạo hàm theo hướng — tổng quát hóa cho phương bất kỳ</sub>
+
 <p align="center"><kbd><img src="assets/pm0h65flq1m.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -644,6 +740,9 @@
 
 <a id="node-r6bszh5"></a>
 
+###### Directional derivative — specifying direction by unit vector
+<sub>Đạo hàm theo hướng — xác định hướng bằng vector đơn vị</sub>
+
 <p align="center"><kbd><img src="assets/kvrtzvdcbwi.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -654,6 +753,9 @@
 <br>
 
 <a id="node-wvla97e"></a>
+
+###### Directional derivative — arc length parameterisation and rate dw/ds
+<sub>Đạo hàm theo hướng — tham số hóa theo độ dài cung và dw/ds</sub>
 
 <p align="center"><kbd><img src="assets/g4u7kmmuisu.png" width="80%"></kbd></p>
 
@@ -681,6 +783,9 @@
 
 <a id="node-nnklbpz"></a>
 
+###### Directional derivative — concept clarification
+<sub>Đạo hàm theo hướng — làm rõ khái niệm</sub>
+
 <p align="center"><kbd><img src="assets/k4bu8f9u1j.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -689,6 +794,9 @@
 <br>
 
 <a id="node-wrcm1r1"></a>
+
+###### Directional derivative — definition
+<sub>Đạo hàm theo hướng — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/gf7177ti6ev.png" width="80%"></kbd></p>
 
@@ -699,6 +807,9 @@
 <br>
 
 <a id="node-0ian82g"></a>
+
+###### Directional derivative — geometric meaning by slicing graph
+<sub>Đạo hàm theo hướng — Ý nghĩa hình học bằng thiết diện cắt</sub>
 
 <p align="center"><kbd><img src="assets/jks5boo2ao.png" width="80%"></kbd></p>
 
@@ -727,7 +838,8 @@
 
 <a id="node-eocx74p"></a>
 
-###### Directional Derivative and Gradient
+###### Directional derivative & gradient — formula via chain rule
+<sub>Đạo hàm theo hướng & gradient — công thức tính qua quy tắc chuỗi</sub>
 
 <p align="center"><kbd><img src="assets/fyxmgs0y20e.png" width="80%"></kbd></p>
 
@@ -738,13 +850,14 @@
 >
 > và dr/ds = u nên **dw/ds = ∇w . u^**
 
-**🔗 See also:** [linked note](#node-49gybpg)
+**🔗 See also:** [Gradient and chain rule — definition of the gradient vector](#node-49gybpg)
 
 <br>
 
 <a id="node-aukckoq"></a>
 
-###### Directional Derivative Example
+###### Directional derivative & gradient — verification along standard axes
+<sub>Đạo hàm theo hướng & gradient — kiểm chứng dọc theo các trục cơ sở</sub>
 
 <p align="center"><kbd><img src="assets/y6t1sii8d2.png" width="80%"></kbd></p>
 
@@ -761,7 +874,8 @@
 
 <a id="node-1mx55uf"></a>
 
-###### Directional Derivative and Gradient Formula
+###### Directional derivative & gradient — direction of fastest increase
+<sub>Đạo hàm theo hướng & gradient — hướng tăng nhanh nhất</sub>
 
 <p align="center"><kbd><img src="assets/f2yfx4lemgo.png" width="80%"></kbd></p>
 
@@ -810,6 +924,9 @@
 
 <a id="node-dg183ua"></a>
 
+###### Directional derivative & gradient — maximum value is gradient length
+<sub>Đạo hàm theo hướng & gradient — giá trị cực đại bằng độ dài gradient</sub>
+
 <p align="center"><kbd><img src="assets/cx2wetgv11d.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -819,6 +936,9 @@
 <br>
 
 <a id="node-55lstho"></a>
+
+###### Directional derivative & gradient — direction of fastest decrease
+<sub>Đạo hàm theo hướng & gradient — hướng giảm nhanh nhất</sub>
 
 <p align="center"><kbd><img src="assets/0o9aba9gwtd.png" width="80%"></kbd></p>
 
@@ -830,7 +950,8 @@
 
 <a id="node-o6n0cg0"></a>
 
-###### Gradient and Tangent to Level Curves
+###### Directional derivative & gradient — zero rate along level curve tangent
+<sub>Đạo hàm theo hướng & gradient — biến thiên bằng 0 dọc tiếp tuyến đường mức</sub>
 
 <p align="center"><kbd><img src="assets/fxdteaj0k7s.png" width="80%"></kbd></p>
 
