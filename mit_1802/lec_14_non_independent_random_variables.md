@@ -3,11 +3,71 @@
 📊 **Progress:** `32` Notes | `35` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**33 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 33 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Implicit differentiation with constraints** · Đạo hàm riêng ẩn với ràng buộc |
+| 1 | [Implicit differentiation — motivation: non-independent variables](#node-m0ki7e9)<br><sub>Đạo hàm riêng ẩn — động lực: các biến không độc lập</sub> |
+| 2 | [Implicit differentiation — definition: partial derivatives of dependent variables](#node-21claqa)<br><sub>Đạo hàm riêng ẩn — định nghĩa: đạo hàm riêng của biến phụ thuộc</sub> |
+| 3 | [Implicit differentiation — problem: difficulty of explicit solving](#node-64biovq)<br><sub>Đạo hàm riêng ẩn — bài toán: khó khăn khi giải hàm tường minh</sub> |
+| | **Example: finding partial derivatives via total differential** · Ví dụ: tìm đạo hàm riêng qua vi phân toàn phần |
+| 4 | [Example: x² + yz + z³ = 8 — step 1: total differential of constraint](#node-i4e81w1)<br><sub>Ví dụ: x² + yz + z³ = 8 — bước 1: vi phân toàn phần của ràng buộc</sub> |
+| 5 | [Example: x² + yz + z³ = 8 — step 2: setting dg = 0 for constant constraint](#node-4b41r2p)<br><sub>Ví dụ: x² + yz + z³ = 8 — bước 2: đặt dg = 0 do ràng buộc hằng số</sub> |
+| 6 | [Example: x² + yz + z³ = 8 — step 3: evaluating dg at point (2,3,1)](#node-864hmiy)<br><sub>Ví dụ: x² + yz + z³ = 8 — bước 3: tính dg tại điểm (2,3,1)</sub> |
+| 7 | [Example: x² + yz + z³ = 8 — step 4: expressing dz to find z_x and z_y](#node-0vb7cqg)<br><sub>Ví dụ: x² + yz + z³ = 8 — bước 4: biểu diễn dz để tìm z_x và z_y</sub> |
+| 8 | [Example: x² + yz + z³ = 8 — alternative: setting dy = 0 with fixed y](#node-8r52v3n)<br><sub>Ví dụ: x² + yz + z³ = 8 — cách khác: cho dy = 0 khi giữ cố định y</sub> |
+| 9 | [Example: x² + yz + z³ = 8 — explanation: coefficients of differential equation](#node-rzb4rka)<br><sub>Ví dụ: x² + yz + z³ = 8 — giải thích: hệ số của phương trình vi phân</sub> |
+| | **General formula for implicit partial differentiation** · Công thức tổng quát cho đạo hàm riêng ẩn |
+| 10 | [General implicit differentiation — statement: setting dg = 0](#node-dqyq4vy)<br><sub>Đạo hàm riêng ẩn tổng quát — phát biểu: đặt dg = 0</sub> |
+| 11 | [General implicit differentiation — method 1: solving dz in terms of dx and dy](#node-232bqjh)<br><sub>Đạo hàm riêng ẩn tổng quát — cách 1: giải dz theo dx và dy</sub> |
+| 12 | [General implicit differentiation — method 2: holding y constant (dy = 0)](#node-ebgpofc)<br><sub>Đạo hàm riêng ẩn tổng quát — cách 2: giữ y cố định (dy = 0)</sub> |
+| | **Subscript notation for held-constant variables** · Ký hiệu chỉ số dưới cho biến được giữ cố định |
+| 13 | [Subscript notation — paradox: f_x versus f_u under coordinate change](#node-itpgnts)<br><sub>Ký hiệu chỉ số dưới — nghịch lý: f_x so với f_u khi đổi biến</sub> |
+| 14 | [Subscript notation — explanation: role of which variable is held fixed](#node-1mkjwsy)<br><sub>Ký hiệu chỉ số dưới — giải thích: vai trò của biến được giữ cố định</sub> |
+| 15 | [Subscript notation — geometric meaning: coordinate directions](#node-7lwnreu)<br><sub>Ký hiệu chỉ số dưới — ý nghĩa hình học: các hướng toạ độ</sub> |
+| 16 | [Subscript notation — definition: (∂f/∂x)_y and (∂f/∂u)_v](#node-qvlx32h)<br><sub>Ký hiệu chỉ số dưới — định nghĩa: (∂f/∂x)_y và (∂f/∂u)_v</sub> |
+| 17 | [Subscript notation — resolution: equality when holding the same variable constant](#node-lztgcis)<br><sub>Ký hiệu chỉ số dưới — giải quyết: đạo hàm bằng nhau khi cùng giữ cố định</sub> |
+| | **Right triangle example: interpretations of rate of change** · Ví dụ tam giác vuông: các cách hiểu về tốc độ thay đổi |
+| 18 | [Right triangle setup — definition: area formula A = (1/2)ab sin(θ)](#node-dj1kl98)<br><sub>Thiết lập tam giác vuông — định nghĩa: công thức diện tích A = (1/2)ab sin(θ)</sub> |
+| 19 | [Right triangle setup — constraint: right triangle condition a = b cos(θ)](#node-e63xmwh)<br><sub>Thiết lập tam giác vuông — ràng buộc: điều kiện tam giác vuông a = b cos(θ)</sub> |
+| 20 | [Right triangle setup — case 1: independent variables holding a and b fixed](#node-5u343wg)<br><sub>Thiết lập tam giác vuông — trường hợp 1: biến độc lập giữ a và b cố định</sub> |
+| 21 | [Right triangle setup — case 1 calculation: (∂A/∂θ)_{a,b}](#node-zqwttbo)<br><sub>Thiết lập tam giác vuông — tính toán trường hợp 1: (∂A/∂θ)_{a,b}</sub> |
+| 22 | [Right triangle setup — cases 2 and 3: holding only a or only b fixed](#node-qksxx3e)<br><sub>Thiết lập tam giác vuông — trường hợp 2 và 3: chỉ giữ a hoặc b cố định</sub> |
+| 23 | [Right triangle setup — case 2: rate of change (∂A/∂θ)_a](#node-8qt0rw3)<br><sub>Thiết lập tam giác vuông — trường hợp 2: tốc độ thay đổi (∂A/∂θ)_a</sub> |
+| 24 | [Right triangle setup — case 3: rate of change (∂A/∂θ)_b](#node-cxtmyjt)<br><sub>Thiết lập tam giác vuông — trường hợp 3: tốc độ thay đổi (∂A/∂θ)_b</sub> |
+| | **Right triangle example: method of direct substitution** · Ví dụ tam giác vuông: phương pháp thế trực tiếp |
+| 25 | [Substitution method — idea: solving for b and substituting into area](#node-x8ga51k)<br><sub>Phương pháp thế — ý tưởng: giải b và thế vào công thức diện tích</sub> |
+| 26 | [Substitution method — step 1: expressing area as single-variable function A(θ)](#node-brnbi0f)<br><sub>Phương pháp thế — bước 1: biểu diễn diện tích thành hàm một biến A(θ)</sub> |
+| 27 | [Substitution method — step 2: differentiating A(θ) to find (∂A/∂θ)_a](#node-6cezv6l)<br><sub>Phương pháp thế — bước 2: đạo hàm A(θ) để tìm (∂A/∂θ)_a</sub> |
+| | **Right triangle example: method of differentials** · Ví dụ tam giác vuông: phương pháp vi phân |
+| 28 | [Differentials method — step 1: setting da = 0 and differentiating constraint](#node-251rn94)<br><sub>Phương pháp vi phân — bước 1: đặt da = 0 và vi phân ràng buộc</sub> |
+| 29 | [Differentials method — step 2: solving for db in terms of dθ](#node-twgx1jh)<br><sub>Phương pháp vi phân — bước 2: giải db theo dθ</sub> |
+| 30 | [Differentials method — step 3: taking total differential dA](#node-wnozh52)<br><sub>Phương pháp vi phân — bước 3: lấy vi phân toàn phần dA</sub> |
+| 31 | [Differentials method — step 4: identifying coefficient of dθ for (∂A/∂θ)_a](#node-mre5ua5)<br><sub>Phương pháp vi phân — bước 4: xác định hệ số của dθ cho (∂A/∂θ)_a</sub> |
+| 32 | [Differentials method — summary: systematic procedure using differentials](#node-az3uv8c)<br><sub>Phương pháp vi phân — tóm tắt: quy trình có hệ thống dùng vi phân</sub> |
+| | **Right triangle example: method of chain rule** · Ví dụ tam giác vuông: phương pháp quy tắc chuỗi |
+| 33 | [Chain rule method — computation: finding (∂A/∂θ)_a via multivariable chain rule](#node-8t4x78s)<br><sub>Phương pháp quy tắc chuỗi — tính toán: tìm (∂A/∂θ)_a qua quy tắc chuỗi</sub> |
+
+</details>
+
+---
+
 <a id="node-dvkq9jw"></a>
 
 <br>
 
 <a id="node-m0ki7e9"></a>
+
+## Implicit differentiation — motivation: non-independent variables
+<sub>Đạo hàm riêng ẩn — động lực: các biến không độc lập</sub>
 
 <p align="center"><kbd><img src="assets/dsyphacc9dp.png" width="80%"></kbd></p>
 
@@ -35,6 +95,9 @@
 
 <a id="node-21claqa"></a>
 
+### Implicit differentiation — definition: partial derivatives of dependent variables
+<sub>Đạo hàm riêng ẩn — định nghĩa: đạo hàm riêng của biến phụ thuộc</sub>
+
 <p align="center"><kbd><img src="assets/19apj9aeksk.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -52,6 +115,9 @@
 
 <a id="node-64biovq"></a>
 
+#### Implicit differentiation — problem: difficulty of explicit solving
+<sub>Đạo hàm riêng ẩn — bài toán: khó khăn khi giải hàm tường minh</sub>
+
 <p align="center"><kbd><img src="assets/vy4r1sgs8kd.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -61,6 +127,9 @@
 <br>
 
 <a id="node-i4e81w1"></a>
+
+##### Example: x² + yz + z³ = 8 — step 1: total differential of constraint
+<sub>Ví dụ: x² + yz + z³ = 8 — bước 1: vi phân toàn phần của ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/17cgcdlxt6p.png" width="80%"></kbd></p>
 
@@ -85,11 +154,14 @@
 >
 > = 2x × dx + z × dy + (y+3z²) × dz
 
-**🔗 See also:** [linked note](./lec_11_differentials_chain_rule.md#node-ibo13sv)
+**🔗 See also:** [Total differential — definition: df = f_x dx + f_y dy + f_z dz](./lec_11_differentials_chain_rule.md#node-ibo13sv)
 
 <br>
 
 <a id="node-4b41r2p"></a>
+
+###### Example: x² + yz + z³ = 8 — step 2: setting dg = 0 for constant constraint
+<sub>Ví dụ: x² + yz + z³ = 8 — bước 2: đặt dg = 0 do ràng buộc hằng số</sub>
 
 <p align="center"><kbd><img src="assets/fyp6z0lu1ef.png" width="80%"></kbd></p>
 
@@ -100,6 +172,9 @@
 <br>
 
 <a id="node-864hmiy"></a>
+
+###### Example: x² + yz + z³ = 8 — step 3: evaluating dg at point (2,3,1)
+<sub>Ví dụ: x² + yz + z³ = 8 — bước 3: tính dg tại điểm (2,3,1)</sub>
 
 <p align="center"><kbd><img src="assets/y6m6tvoqs7h.png" width="80%"></kbd></p>
 
@@ -126,6 +201,9 @@
 
 <a id="node-0vb7cqg"></a>
 
+###### Example: x² + yz + z³ = 8 — step 4: expressing dz to find z_x and z_y
+<sub>Ví dụ: x² + yz + z³ = 8 — bước 4: biểu diễn dz để tìm z_x và z_y</sub>
+
 <p align="center"><kbd><img src="assets/9r3f7go689o.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -145,6 +223,9 @@
 
 <a id="node-8r52v3n"></a>
 
+###### Example: x² + yz + z³ = 8 — alternative: setting dy = 0 with fixed y
+<sub>Ví dụ: x² + yz + z³ = 8 — cách khác: cho dy = 0 khi giữ cố định y</sub>
+
 <p align="center"><kbd><img src="assets/34ha9s46qs7.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -162,11 +243,14 @@
 >
 > Tương tự với x
 
-**🔗 See also:** [linked note](./lec_11_differentials_chain_rule.md#node-kyannpv)
+**🔗 See also:** [Differentials — motivation: implicit differentiation via differentials](./lec_11_differentials_chain_rule.md#node-kyannpv)
 
 <br>
 
 <a id="node-rzb4rka"></a>
+
+###### Example: x² + yz + z³ = 8 — explanation: coefficients of differential equation
+<sub>Ví dụ: x² + yz + z³ = 8 — giải thích: hệ số của phương trình vi phân</sub>
 
 <p align="center"><kbd><img src="assets/kd2dens4dwf.png" width="80%"></kbd></p>
 
@@ -179,6 +263,9 @@
 
 <a id="node-dqyq4vy"></a>
 
+###### General implicit differentiation — statement: setting dg = 0
+<sub>Đạo hàm riêng ẩn tổng quát — phát biểu: đặt dg = 0</sub>
+
 <p align="center"><kbd><img src="assets/vol4lz6ad0g.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -188,6 +275,9 @@
 <br>
 
 <a id="node-232bqjh"></a>
+
+###### General implicit differentiation — method 1: solving dz in terms of dx and dy
+<sub>Đạo hàm riêng ẩn tổng quát — cách 1: giải dz theo dx và dy</sub>
 
 <p align="center"><kbd><img src="assets/0k6wp3t4wr2.png" width="80%"></kbd></p>
 
@@ -204,6 +294,9 @@
 
 <a id="node-ebgpofc"></a>
 
+###### General implicit differentiation — method 2: holding y constant (dy = 0)
+<sub>Đạo hàm riêng ẩn tổng quát — cách 2: giữ y cố định (dy = 0)</sub>
+
 <p align="center"><kbd><img src="assets/b1wq18nyy3f.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -214,6 +307,9 @@
 <br>
 
 <a id="node-itpgnts"></a>
+
+###### Subscript notation — paradox: f_x versus f_u under coordinate change
+<sub>Ký hiệu chỉ số dưới — nghịch lý: f_x so với f_u khi đổi biến</sub>
 
 <p align="center"><kbd><img src="assets/4ih23rd452g.png" width="80%"></kbd></p>
 
@@ -236,6 +332,9 @@
 <br>
 
 <a id="node-1mkjwsy"></a>
+
+###### Subscript notation — explanation: role of which variable is held fixed
+<sub>Ký hiệu chỉ số dưới — giải thích: vai trò của biến được giữ cố định</sub>
 
 <p align="center"><kbd><img src="assets/gy3gytnfvd.png" width="80%"></kbd></p>
 
@@ -264,11 +363,17 @@
 
 <a id="node-7lwnreu"></a>
 
+###### Subscript notation — geometric meaning: coordinate directions
+<sub>Ký hiệu chỉ số dưới — ý nghĩa hình học: các hướng toạ độ</sub>
+
 <p align="center"><kbd><img src="assets/fmvxwfnspvg.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-qvlx32h"></a>
+
+###### Subscript notation — definition: (∂f/∂x)_y and (∂f/∂u)_v
+<sub>Ký hiệu chỉ số dưới — định nghĩa: (∂f/∂x)_y và (∂f/∂u)_v</sub>
 
 <p align="center"><kbd><img src="assets/9gjm0au9knq.png" width="80%"></kbd></p>
 
@@ -279,6 +384,9 @@
 <br>
 
 <a id="node-lztgcis"></a>
+
+###### Subscript notation — resolution: equality when holding the same variable constant
+<sub>Ký hiệu chỉ số dưới — giải quyết: đạo hàm bằng nhau khi cùng giữ cố định</sub>
 
 <p align="center"><kbd><img src="assets/qb7vxyi2l3a.png" width="80%"></kbd></p>
 
@@ -297,6 +405,9 @@
 
 <a id="node-dj1kl98"></a>
 
+###### Right triangle setup — definition: area formula A = (1/2)ab sin(θ)
+<sub>Thiết lập tam giác vuông — định nghĩa: công thức diện tích A = (1/2)ab sin(θ)</sub>
+
 <p align="center"><kbd><img src="assets/y4vhp0ys12.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -312,6 +423,9 @@
 
 <a id="node-e63xmwh"></a>
 
+###### Right triangle setup — constraint: right triangle condition a = b cos(θ)
+<sub>Thiết lập tam giác vuông — ràng buộc: điều kiện tam giác vuông a = b cos(θ)</sub>
+
 <p align="center"><kbd><img src="assets/kkqf1n8nkd.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -325,6 +439,9 @@
 <br>
 
 <a id="node-5u343wg"></a>
+
+###### Right triangle setup — case 1: independent variables holding a and b fixed
+<sub>Thiết lập tam giác vuông — trường hợp 1: biến độc lập giữ a và b cố định</sub>
 
 <p align="center"><kbd><img src="assets/f5uk2jfiazc.png" width="80%"></kbd></p>
 
@@ -344,6 +461,9 @@
 
 <a id="node-zqwttbo"></a>
 
+###### Right triangle setup — case 1 calculation: (∂A/∂θ)_{a,b}
+<sub>Thiết lập tam giác vuông — tính toán trường hợp 1: (∂A/∂θ)_{a,b}</sub>
+
 <p align="center"><kbd><img src="assets/rfkdwwbiicj.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -352,6 +472,9 @@
 <br>
 
 <a id="node-qksxx3e"></a>
+
+###### Right triangle setup — cases 2 and 3: holding only a or only b fixed
+<sub>Thiết lập tam giác vuông — trường hợp 2 và 3: chỉ giữ a hoặc b cố định</sub>
 
 <p align="center"><kbd><img src="assets/ylx2ralu6us.png" width="80%"></kbd></p>
 
@@ -363,6 +486,9 @@
 <br>
 
 <a id="node-8qt0rw3"></a>
+
+###### Right triangle setup — case 2: rate of change (∂A/∂θ)_a
+<sub>Thiết lập tam giác vuông — trường hợp 2: tốc độ thay đổi (∂A/∂θ)_a</sub>
 
 <p align="center"><kbd><img src="assets/kdr2o2z1akq.png" width="80%"></kbd></p>
 
@@ -385,6 +511,9 @@
 
 <a id="node-cxtmyjt"></a>
 
+###### Right triangle setup — case 3: rate of change (∂A/∂θ)_b
+<sub>Thiết lập tam giác vuông — trường hợp 3: tốc độ thay đổi (∂A/∂θ)_b</sub>
+
 <p align="center"><kbd><img src="assets/6cuc5upjat5.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -395,6 +524,9 @@
 <br>
 
 <a id="node-x8ga51k"></a>
+
+###### Substitution method — idea: solving for b and substituting into area
+<sub>Phương pháp thế — ý tưởng: giải b và thế vào công thức diện tích</sub>
 
 <p align="center"><kbd><img src="assets/kes5frd4tm.png" width="80%"></kbd></p>
 
@@ -412,6 +544,9 @@
 
 <a id="node-brnbi0f"></a>
 
+###### Substitution method — step 1: expressing area as single-variable function A(θ)
+<sub>Phương pháp thế — bước 1: biểu diễn diện tích thành hàm một biến A(θ)</sub>
+
 <p align="center"><kbd><img src="assets/u5u9ispogis.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -421,6 +556,9 @@
 <br>
 
 <a id="node-6cezv6l"></a>
+
+###### Substitution method — step 2: differentiating A(θ) to find (∂A/∂θ)_a
+<sub>Phương pháp thế — bước 2: đạo hàm A(θ) để tìm (∂A/∂θ)_a</sub>
 
 <p align="center"><kbd><img src="assets/9uuzr6duwwc.png" width="80%"></kbd></p>
 
@@ -443,6 +581,9 @@
 <br>
 
 <a id="node-251rn94"></a>
+
+###### Differentials method — step 1: setting da = 0 and differentiating constraint
+<sub>Phương pháp vi phân — bước 1: đặt da = 0 và vi phân ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/ijxxquoa3rg.png" width="80%"></kbd></p>
 
@@ -484,6 +625,9 @@
 
 <a id="node-twgx1jh"></a>
 
+###### Differentials method — step 2: solving for db in terms of dθ
+<sub>Phương pháp vi phân — bước 2: giải db theo dθ</sub>
+
 <p align="center"><kbd><img src="assets/lzd5fmdelcq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -500,6 +644,9 @@
 <br>
 
 <a id="node-wnozh52"></a>
+
+###### Differentials method — step 3: taking total differential dA
+<sub>Phương pháp vi phân — bước 3: lấy vi phân toàn phần dA</sub>
 
 <p align="center"><kbd><img src="assets/iks9rs66a0s.png" width="80%"></kbd></p>
 
@@ -523,6 +670,9 @@
 
 <a id="node-mre5ua5"></a>
 
+###### Differentials method — step 4: identifying coefficient of dθ for (∂A/∂θ)_a
+<sub>Phương pháp vi phân — bước 4: xác định hệ số của dθ cho (∂A/∂θ)_a</sub>
+
 <p align="center"><kbd><img src="assets/dqhfuel22le.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/qejmtcckdtl.png" width="80%"></kbd></p>
@@ -534,6 +684,9 @@
 <br>
 
 <a id="node-az3uv8c"></a>
+
+###### Differentials method — summary: systematic procedure using differentials
+<sub>Phương pháp vi phân — tóm tắt: quy trình có hệ thống dùng vi phân</sub>
 
 <p align="center"><kbd><img src="assets/x4r0lh2z2ol.png" width="80%"></kbd></p>
 
@@ -559,6 +712,9 @@
 <br>
 
 <a id="node-8t4x78s"></a>
+
+###### Chain rule method — computation: finding (∂A/∂θ)_a via multivariable chain rule
+<sub>Phương pháp quy tắc chuỗi — tính toán: tìm (∂A/∂θ)_a qua quy tắc chuỗi</sub>
 
 <p align="center"><kbd><img src="assets/5lohumgrofw.png" width="80%"></kbd></p>
 
@@ -619,7 +775,7 @@
 > Thay A_θ, A_b, partial b / partial θ)_a vào thì ta cũng sẽ 
 > có kết quả như method 2
 
-**🔗 See also:** [linked note](./lec_11_differentials_chain_rule.md#node-zezolbx)
+**🔗 See also:** [Chain rule (multivar) — derivation: combining total differentials](./lec_11_differentials_chain_rule.md#node-zezolbx)
 
 <br>
 
