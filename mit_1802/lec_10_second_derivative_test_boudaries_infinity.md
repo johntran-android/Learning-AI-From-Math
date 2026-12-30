@@ -3,11 +3,53 @@
 📊 **Progress:** `23` Notes | `24` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**23 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Extrema, boundaries, and infinity** · Cực trị, biên và vô cùng |
+| 1 | [Extrema and boundaries — motivation: classifying critical points](#node-qjle8e7)<br><sub>Cực trị và biên — động lực: phân loại các điểm tới hạn</sub> |
+| 2 | [Extrema and boundaries — warning: global extrema outside critical points](#node-j5n7r2j)<br><sub>Cực trị và biên — lưu ý: cực trị toàn cục không nhất thiết là điểm tới hạn</sub> |
+| 3 | [Extrema and boundaries — method: checking boundaries and infinity](#node-m1napyv)<br><sub>Cực trị và biên — phương pháp: kiểm tra biên và vô cùng</sub> |
+| | **Quadratic forms and classification of critical points** · Dạng toàn phương và phân loại điểm tới hạn |
+| 4 | [Quadratic forms — motivation: analogy with single-variable calculus](#node-ftgndlu)<br><sub>Dạng toàn phương — động lực: tương tự giải tích một biến</sub> |
+| 5 | [Quadratic forms — critical point of homogeneous quadratic polynomial](#node-p62phhz)<br><sub>Dạng toàn phương — điểm tới hạn của đa thức bậc hai thuần nhất</sub> |
+| 6 | [Quadratic forms — example: completing the square for x² + 2xy + 3y²](#node-7vl2xkd)<br><sub>Dạng toàn phương — ví dụ: hằng đẳng thức cho x² + 2xy + 3y²</sub> |
+| 7 | [Quadratic forms — completing the square in general case](#node-kuz4xhw)<br><sub>Dạng toàn phương — phân tích hằng đẳng thức trường hợp tổng quát</sub> |
+| 8 | [Quadratic forms — factoring into sum or difference of squares](#node-ewn3k70)<br><sub>Dạng toàn phương — biến đổi thành tổng hoặc hiệu hai bình phương</sub> |
+| 9 | [Quadratic forms — geometric meaning of sum vs difference of squares](#node-nmyh2db)<br><sub>Dạng toàn phương — ý nghĩa hình học của tổng và hiệu bình phương</sub> |
+| 10 | [Quadratic forms — cases 4ac b² and degenerate case 4ac = b²](#node-xlt99uu)<br><sub>Dạng toàn phương — trường hợp 4ac b² và trường hợp suy biến 4ac = b²</sub> |
+| 11 | [Quadratic forms — case 4ac b²: minimum and maximum](#node-60qvev6)<br><sub>Dạng toàn phương — trường hợp 4ac b²: cực tiểu và cực đại</sub> |
+| 12 | [Quadratic forms — connection between coefficients and second derivatives](#node-gc0kzof)<br><sub>Dạng toàn phương — liên hệ giữa hệ số và đạo hàm cấp hai</sub> |
+| 13 | [Quadratic forms — discriminant interpretation when b² - 4ac 0](#node-cgmft3r)<br><sub>Dạng toàn phương — giải thích qua biệt thức khi b² - 4ac 0</sub> |
+| 14 | [Quadratic forms — discriminant interpretation when b² - 4ac 0](#node-82cpuh7)<br><sub>Dạng toàn phương — giải thích qua biệt thức khi b² - 4ac 0</sub> |
+| | **Second derivative test** · Quy tắc đạo hàm cấp hai |
+| 15 | [Second derivative test — notation: higher-order partial derivatives](#node-3cp78am)<br><sub>Quy tắc đạo hàm cấp hai — ký hiệu: các đạo hàm riêng cấp hai</sub> |
+| 16 | [Second derivative test — definition: evaluating A, B, and C](#node-wuqksem)<br><sub>Quy tắc đạo hàm cấp hai — định nghĩa: tính giá trị A, B và C</sub> |
+| 17 | [Second derivative test — statement: classification by AC - B² and A](#node-tfnkqof)<br><sub>Quy tắc đạo hàm cấp hai — phát biểu: phân loại theo AC - B² và A</sub> |
+| 18 | [Second derivative test — verification on quadratic forms](#node-krw8vwa)<br><sub>Quy tắc đạo hàm cấp hai — kiểm chứng trên dạng toàn phương</sub> |
+| 19 | [Second derivative test — justification: taylor series and quadratic approximation](#node-td68exb)<br><sub>Quy tắc đạo hàm cấp hai — giải thích: chuỗi Taylor và xấp xỉ bậc hai</sub> |
+| 20 | [Second derivative test — inconclusive case: degenerate critical points](#node-nrnffsp)<br><sub>Quy tắc đạo hàm cấp hai — trường hợp bất định: điểm tới hạn suy biến</sub> |
+| | **Example — local and global extrema** · Ví dụ — cực trị địa phương và toàn cục |
+| 21 | [Example — step 1: finding critical points](#node-gswplrt)<br><sub>Ví dụ — bước 1: tìm các điểm tới hạn</sub> |
+| 22 | [Example — step 2: classifying critical point as local minimum](#node-csl4vnv)<br><sub>Ví dụ — bước 2: phân loại điểm tới hạn là cực tiểu địa phương</sub> |
+| 23 | [Example — step 3: checking boundaries and infinity for global maximum](#node-0euyww0)<br><sub>Ví dụ — bước 3: kiểm tra biên và vô cùng để tìm cực đại toàn cục</sub> |
+
+---
+
 <a id="node-keenq5j"></a>
 
 <br>
 
 <a id="node-qjle8e7"></a>
+
+## Extrema and boundaries — motivation: classifying critical points
+<sub>Cực trị và biên — động lực: phân loại các điểm tới hạn</sub>
 
 <p align="center"><kbd><img src="assets/ebr9qstku19.png" width="80%"></kbd></p>
 
@@ -21,6 +63,9 @@
 
 <a id="node-j5n7r2j"></a>
 
+### Extrema and boundaries — warning: global extrema outside critical points
+<sub>Cực trị và biên — lưu ý: cực trị toàn cục không nhất thiết là điểm tới hạn</sub>
+
 <p align="center"><kbd><img src="assets/djrgjqb2m08.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -31,6 +76,9 @@
 <br>
 
 <a id="node-m1napyv"></a>
+
+#### Extrema and boundaries — method: checking boundaries and infinity
+<sub>Cực trị và biên — phương pháp: kiểm tra biên và vô cùng</sub>
 
 <p align="center"><kbd><img src="assets/tmrs573lec.png" width="80%"></kbd></p>
 
@@ -47,6 +95,9 @@
 <br>
 
 <a id="node-ftgndlu"></a>
+
+##### Quadratic forms — motivation: analogy with single-variable calculus
+<sub>Dạng toàn phương — động lực: tương tự giải tích một biến</sub>
 
 <p align="center"><kbd><img src="assets/91o7bhdd9ts.png" width="80%"></kbd></p>
 
@@ -67,6 +118,9 @@
 <br>
 
 <a id="node-p62phhz"></a>
+
+###### Quadratic forms — critical point of homogeneous quadratic polynomial
+<sub>Dạng toàn phương — điểm tới hạn của đa thức bậc hai thuần nhất</sub>
 
 <p align="center"><kbd><img src="assets/vj4j93ox9um.png" width="80%"></kbd></p>
 
@@ -95,6 +149,9 @@
 
 <a id="node-7vl2xkd"></a>
 
+###### Quadratic forms — example: completing the square for x² + 2xy + 3y²
+<sub>Dạng toàn phương — ví dụ: hằng đẳng thức cho x² + 2xy + 3y²</sub>
+
 <p align="center"><kbd><img src="assets/zmimj0i0xi.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -110,6 +167,9 @@
 <br>
 
 <a id="node-kuz4xhw"></a>
+
+###### Quadratic forms — completing the square in general case
+<sub>Dạng toàn phương — phân tích hằng đẳng thức trường hợp tổng quát</sub>
 
 <p align="center"><kbd><img src="assets/z0zqra41e7.png" width="80%"></kbd></p>
 
@@ -139,6 +199,9 @@
 
 <a id="node-ewn3k70"></a>
 
+###### Quadratic forms — factoring into sum or difference of squares
+<sub>Dạng toàn phương — biến đổi thành tổng hoặc hiệu hai bình phương</sub>
+
 <p align="center"><kbd><img src="assets/57ihyg0glek.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -156,6 +219,9 @@
 <br>
 
 <a id="node-nmyh2db"></a>
+
+###### Quadratic forms — geometric meaning of sum vs difference of squares
+<sub>Dạng toàn phương — ý nghĩa hình học của tổng và hiệu bình phương</sub>
 
 <p align="center"><kbd><img src="assets/hhd9eaci4jo.png" width="80%"></kbd></p>
 
@@ -182,6 +248,9 @@
 <br>
 
 <a id="node-xlt99uu"></a>
+
+###### Quadratic forms — cases 4ac b² and degenerate case 4ac = b²
+<sub>Dạng toàn phương — trường hợp 4ac b² và trường hợp suy biến 4ac = b²</sub>
 
 <p align="center"><kbd><img src="assets/c5h4ubkxftv.png" width="80%"></kbd></p>
 
@@ -219,6 +288,9 @@
 
 <a id="node-60qvev6"></a>
 
+###### Quadratic forms — case 4ac b²: minimum and maximum
+<sub>Dạng toàn phương — trường hợp 4ac b²: cực tiểu và cực đại</sub>
+
 <p align="center"><kbd><img src="assets/v7lhbfhjtx.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -240,6 +312,9 @@
 
 <a id="node-gc0kzof"></a>
 
+###### Quadratic forms — connection between coefficients and second derivatives
+<sub>Dạng toàn phương — liên hệ giữa hệ số và đạo hàm cấp hai</sub>
+
 <p align="center"><kbd><img src="assets/phmuuc4wmn.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -255,6 +330,9 @@
 <br>
 
 <a id="node-cgmft3r"></a>
+
+###### Quadratic forms — discriminant interpretation when b² - 4ac 0
+<sub>Dạng toàn phương — giải thích qua biệt thức khi b² - 4ac 0</sub>
 
 <p align="center"><kbd><img src="assets/x7npnklujq.png" width="80%"></kbd></p>
 
@@ -307,6 +385,9 @@
 
 <a id="node-82cpuh7"></a>
 
+###### Quadratic forms — discriminant interpretation when b² - 4ac 0
+<sub>Dạng toàn phương — giải thích qua biệt thức khi b² - 4ac 0</sub>
+
 <p align="center"><kbd><img src="assets/qfpm1qvcme9.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -325,6 +406,9 @@
 <br>
 
 <a id="node-3cp78am"></a>
+
+###### Second derivative test — notation: higher-order partial derivatives
+<sub>Quy tắc đạo hàm cấp hai — ký hiệu: các đạo hàm riêng cấp hai</sub>
 
 <p align="center"><kbd><img src="assets/leuyi17os3.png" width="80%"></kbd></p>
 
@@ -373,6 +457,9 @@
 
 <a id="node-wuqksem"></a>
 
+###### Second derivative test — definition: evaluating A, B, and C
+<sub>Quy tắc đạo hàm cấp hai — định nghĩa: tính giá trị A, B và C</sub>
+
 <p align="center"><kbd><img src="assets/t7n96e75s6.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -393,6 +480,9 @@
 <br>
 
 <a id="node-tfnkqof"></a>
+
+###### Second derivative test — statement: classification by AC - B² and A
+<sub>Quy tắc đạo hàm cấp hai — phát biểu: phân loại theo AC - B² và A</sub>
 
 <p align="center"><kbd><img src="assets/e56wzixtlr.png" width="80%"></kbd></p>
 
@@ -437,6 +527,9 @@
 <br>
 
 <a id="node-krw8vwa"></a>
+
+###### Second derivative test — verification on quadratic forms
+<sub>Quy tắc đạo hàm cấp hai — kiểm chứng trên dạng toàn phương</sub>
 
 <p align="center"><kbd><img src="assets/dejtdtvlc0q.png" width="80%"></kbd></p>
 
@@ -489,6 +582,9 @@
 <br>
 
 <a id="node-td68exb"></a>
+
+###### Second derivative test — justification: taylor series and quadratic approximation
+<sub>Quy tắc đạo hàm cấp hai — giải thích: chuỗi Taylor và xấp xỉ bậc hai</sub>
 
 <p align="center"><kbd><img src="assets/xf1t4w2elsq.png" width="80%"></kbd></p>
 
@@ -565,6 +661,9 @@
 
 <a id="node-nrnffsp"></a>
 
+###### Second derivative test — inconclusive case: degenerate critical points
+<sub>Quy tắc đạo hàm cấp hai — trường hợp bất định: điểm tới hạn suy biến</sub>
+
 <p align="center"><kbd><img src="assets/utughoccace.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -580,6 +679,9 @@
 <br>
 
 <a id="node-gswplrt"></a>
+
+###### Example — step 1: finding critical points
+<sub>Ví dụ — bước 1: tìm các điểm tới hạn</sub>
 
 <p align="center"><kbd><img src="assets/hqo5r6c27y.png" width="80%"></kbd></p>
 
@@ -597,6 +699,9 @@
 
 <a id="node-csl4vnv"></a>
 
+###### Example — step 2: classifying critical point as local minimum
+<sub>Ví dụ — bước 2: phân loại điểm tới hạn là cực tiểu địa phương</sub>
+
 <p align="center"><kbd><img src="assets/dfkibn76v9h.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -607,6 +712,9 @@
 <br>
 
 <a id="node-0euyww0"></a>
+
+###### Example — step 3: checking boundaries and infinity for global maximum
+<sub>Ví dụ — bước 3: kiểm tra biên và vô cùng để tìm cực đại toàn cục</sub>
 
 <p align="center"><kbd><img src="assets/sexgxsessr.png" width="80%"></kbd></p>
 
