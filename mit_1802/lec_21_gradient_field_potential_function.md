@@ -3,11 +3,74 @@
 📊 **Progress:** `35` Notes | `35` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**35 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 35 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Review — Gradient fields and fundamental theorem** · Ôn tập — Trường gradient và định lý cơ bản |
+| 1 | [Review — fundamental theorem for line integrals](#node-40v4107)<br><sub>Ôn tập — định lý cơ bản cho tích phân đường</sub> |
+| 2 | [Review — lecture goals: testing gradient fields and finding potentials](#node-11evp4s)<br><sub>Ôn tập — mục tiêu bài giảng: kiểm tra trường gradient và tìm hàm thế</sub> |
+| | **Component test for gradient fields** · Phép thử thành phần cho trường gradient |
+| 3 | [Component test — derivation of M_y = N_x](#node-jdogawy)<br><sub>Phép thử thành phần — dẫn xuất điều kiện M_y = N_x</sub> |
+| 4 | [Component test — criterion for gradient fields](#node-hljsj30)<br><sub>Phép thử thành phần — tiêu chuẩn nhận biết trường gradient</sub> |
+| | **Example — Non-gradient field F = -y, x** · Ví dụ — Trường không gradient F = -y, x |
+| 5 | [Example F = -y, x — recall failure of path independence](#node-i7611du)<br><sub>Ví dụ F = -y, x — nhắc lại tính không độc lập đường đi</sub> |
+| 6 | [Example F = -y, x — verifying M_y ≠ N_x](#node-ps3cfk7)<br><sub>Ví dụ F = -y, x — kiểm tra M_y ≠ N_x</sub> |
+| | **Example — Parameter for gradient field** · Ví dụ — Tìm tham số cho trường gradient |
+| 7 | [Example: parameter a — problem statement](#node-15435pq)<br><sub>Ví dụ: tham số a — đặt bài toán</sub> |
+| 8 | [Example: parameter a — solving M_y = N_x everywhere](#node-92yimns)<br><sub>Ví dụ: tham số a — giải điều kiện M_y = N_x ở mọi nơi</sub> |
+| | **Finding potential: Method 1 (line integral)** · Tìm hàm thế: Phương pháp 1 (tích phân đường) |
+| 9 | [Method 1: line integral — motivation and concept](#node-epz6g89)<br><sub>Phương pháp 1: tích phân đường — động lực và ý tưởng</sub> |
+| 10 | [Method 1: line integral — path from origin to (x1, y1)](#node-p0est4q)<br><sub>Phương pháp 1: tích phân đường — tuyến đường từ gốc đến (x1, y1)</sub> |
+| 11 | [Method 1: line integral — formula via fundamental theorem](#node-2fjdffy)<br><sub>Phương pháp 1: tích phân đường — công thức qua định lý cơ bản</sub> |
+| 12 | [Method 1: line integral — choosing axis-parallel path](#node-56tixfw)<br><sub>Phương pháp 1: tích phân đường — chọn đường song song với các trục</sub> |
+| 13 | [Method 1: line integral — example setup and path splitting](#node-hyisgd9)<br><sub>Phương pháp 1: tích phân đường — thiết lập ví dụ và tách đường</sub> |
+| 14 | [Method 1: line integral — segment C1 along x-axis](#node-3h5wmh5)<br><sub>Phương pháp 1: tích phân đường — đoạn C1 dọc theo trục x</sub> |
+| 15 | [Method 1: line integral — segment C2 parallel to y-axis](#node-plsc1eo)<br><sub>Phương pháp 1: tích phân đường — đoạn C2 song song trục y</sub> |
+| 16 | [Method 1: line integral — combining segments for potential function](#node-pktq568)<br><sub>Phương pháp 1: tích phân đường — tổng hợp các đoạn tìm hàm thế</sub> |
+| 17 | [Method 1: line integral — arbitrary constant and path choices](#node-69zwcd7)<br><sub>Phương pháp 1: tích phân đường — hằng số tùy ý và lựa chọn đường đi</sub> |
+| | **Finding potential: Method 2 (antiderivatives)** · Tìm hàm thế: Phương pháp 2 (nguyên hàm) |
+| 18 | [Method 2: antiderivatives — integrating f_x with respect to x](#node-817l4cx)<br><sub>Phương pháp 2: nguyên hàm — lấy nguyên hàm f_x theo biến x</sub> |
+| 19 | [Method 2: antiderivatives — differentiating with respect to y](#node-178q7li)<br><sub>Phương pháp 2: nguyên hàm — đạo hàm riêng theo y</sub> |
+| 20 | [Method 2: antiderivatives — solving for g(y)](#node-xxjl95j)<br><sub>Phương pháp 2: nguyên hàm — giải tìm hàm g(y)</sub> |
+| 21 | [Method 2: antiderivatives — assembling final potential function](#node-wlc06ca)<br><sub>Phương pháp 2: nguyên hàm — ghép nối ra hàm thế cuối cùng</sub> |
+| 22 | [Method 2: antiderivatives — advantage and standard workflow](#node-j30qbv8)<br><sub>Phương pháp 2: nguyên hàm — ưu điểm và quy trình chuẩn</sub> |
+| 23 | [Method 2: antiderivatives — consistency check and higher dimensions](#node-a43wnzg)<br><sub>Phương pháp 2: nguyên hàm — kiểm tra tính nhất quán và không gian nhiều chiều</sub> |
+| | **Equivalent conditions for gradient fields** · Các điều kiện tương đương cho trường gradient |
+| 24 | [Equivalence conditions — closed loop notation ∮](#node-clopirl)<br><sub>Điều kiện tương đương — ký hiệu tích phân kín ∮</sub> |
+| 25 | [Equivalence conditions — simply-connected domain requirement](#node-atklgt4)<br><sub>Điều kiện tương đương — yêu cầu miền đơn liên</sub> |
+| | **Curl in two dimensions** · Toán tử curl trong hai chiều |
+| 26 | [Curl in 2D — definition curl(F) = N_x - M_y](#node-qkg8rvs)<br><sub>Curl 2D — định nghĩa curl(F) = N_x - M_y</sub> |
+| 27 | [Curl in 2D — gradient field condition curl(F) = 0](#node-jlagfa9)<br><sub>Curl 2D — điều kiện trường gradient curl(F) = 0</sub> |
+| 28 | [Curl in 2D — conservative force fields criterion](#node-cltztem)<br><sub>Curl 2D — tiêu chuẩn trường lực bảo toàn</sub> |
+| 29 | [Curl in 2D — caveat on domain of definition](#node-7olnycc)<br><sub>Curl 2D — lưu ý về miền xác định</sub> |
+| | **Physical interpretation and examples of curl** · Ý nghĩa vật lý và ví dụ của curl |
+| 30 | [Curl interpretation — vorticity in velocity fields](#node-9fcvn6q)<br><sub>Ý nghĩa của curl — độ xoáy trong trường vận tốc</sub> |
+| 31 | [Curl interpretation — constant field F = a, b](#node-d1q2n8u)<br><sub>Ý nghĩa của curl — trường hằng F = a, b</sub> |
+| 32 | [Curl interpretation — radial field F = x, y](#node-2vdfr6a)<br><sub>Ý nghĩa của curl — trường xuyên tâm F = x, y</sub> |
+| 33 | [Curl interpretation — pure rotation field F = -y, x](#node-j5seyvd)<br><sub>Ý nghĩa của curl — trường quay thuần túy F = -y, x</sub> |
+| 34 | [Curl interpretation — local rotation rate and sign](#node-72jqbty)<br><sub>Ý nghĩa của curl — tốc độ và chiều quay cục bộ</sub> |
+| 35 | [Curl interpretation — torque and angular acceleration in force fields](#node-zs4yi69)<br><sub>Ý nghĩa của curl — momen xoắn và gia tốc góc trong trường lực</sub> |
+
+</details>
+
+---
+
 <a id="node-9ts9cna"></a>
 
 <br>
 
 <a id="node-40v4107"></a>
+
+## Review — fundamental theorem for line integrals
+<sub>Ôn tập — định lý cơ bản cho tích phân đường</sub>
 
 <p align="center"><kbd><img src="assets/w4o684unm7n.png" width="80%"></kbd></p>
 
@@ -22,6 +85,9 @@
 <br>
 
 <a id="node-11evp4s"></a>
+
+### Review — lecture goals: testing gradient fields and finding potentials
+<sub>Ôn tập — mục tiêu bài giảng: kiểm tra trường gradient và tìm hàm thế</sub>
 
 <p align="center"><kbd><img src="assets/oykpmaf5onp.png" width="80%"></kbd></p>
 
@@ -38,6 +104,9 @@
 <br>
 
 <a id="node-jdogawy"></a>
+
+#### Component test — derivation of M_y = N_x
+<sub>Phép thử thành phần — dẫn xuất điều kiện M_y = N_x</sub>
 
 <p align="center"><kbd><img src="assets/lmirt0lp9rg.png" width="80%"></kbd></p>
 
@@ -69,6 +138,9 @@
 
 <a id="node-hljsj30"></a>
 
+##### Component test — criterion for gradient fields
+<sub>Phép thử thành phần — tiêu chuẩn nhận biết trường gradient</sub>
+
 <p align="center"><kbd><img src="assets/dhsjumls6gr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -81,6 +153,9 @@
 
 <a id="node-i7611du"></a>
 
+###### Example F = -y, x — recall failure of path independence
+<sub>Ví dụ F = -y, x — nhắc lại tính không độc lập đường đi</sub>
+
 <p align="center"><kbd><img src="assets/e4tjqoedyj7.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -92,6 +167,9 @@
 <br>
 
 <a id="node-ps3cfk7"></a>
+
+###### Example F = -y, x — verifying M_y ≠ N_x
+<sub>Ví dụ F = -y, x — kiểm tra M_y ≠ N_x</sub>
 
 <p align="center"><kbd><img src="assets/xvnt2dcagsg.png" width="80%"></kbd></p>
 
@@ -108,6 +186,9 @@
 
 <a id="node-15435pq"></a>
 
+###### Example: parameter a — problem statement
+<sub>Ví dụ: tham số a — đặt bài toán</sub>
+
 <p align="center"><kbd><img src="assets/ne3k6gv16cb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -117,6 +198,9 @@
 <br>
 
 <a id="node-92yimns"></a>
+
+###### Example: parameter a — solving M_y = N_x everywhere
+<sub>Ví dụ: tham số a — giải điều kiện M_y = N_x ở mọi nơi</sub>
 
 <p align="center"><kbd><img src="assets/6lpn0ycy2hf.png" width="80%"></kbd></p>
 
@@ -138,6 +222,9 @@
 <br>
 
 <a id="node-epz6g89"></a>
+
+###### Method 1: line integral — motivation and concept
+<sub>Phương pháp 1: tích phân đường — động lực và ý tưởng</sub>
 
 <p align="center"><kbd><img src="assets/6jl6z5clpr5.png" width="80%"></kbd></p>
 
@@ -164,6 +251,9 @@
 
 <a id="node-p0est4q"></a>
 
+###### Method 1: line integral — path from origin to (x1, y1)
+<sub>Phương pháp 1: tích phân đường — tuyến đường từ gốc đến (x1, y1)</sub>
+
 <p align="center"><kbd><img src="assets/csi62m52ho7.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -173,6 +263,9 @@
 <br>
 
 <a id="node-2fjdffy"></a>
+
+###### Method 1: line integral — formula via fundamental theorem
+<sub>Phương pháp 1: tích phân đường — công thức qua định lý cơ bản</sub>
 
 <p align="center"><kbd><img src="assets/04ljq31hvvux.png" width="80%"></kbd></p>
 
@@ -193,6 +286,9 @@
 
 <a id="node-56tixfw"></a>
 
+###### Method 1: line integral — choosing axis-parallel path
+<sub>Phương pháp 1: tích phân đường — chọn đường song song với các trục</sub>
+
 <p align="center"><kbd><img src="assets/aqgeo3u7d1.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -208,6 +304,9 @@
 <br>
 
 <a id="node-hyisgd9"></a>
+
+###### Method 1: line integral — example setup and path splitting
+<sub>Phương pháp 1: tích phân đường — thiết lập ví dụ và tách đường</sub>
 
 <p align="center"><kbd><img src="assets/yt640zlke4.png" width="80%"></kbd></p>
 
@@ -229,6 +328,9 @@
 
 <a id="node-3h5wmh5"></a>
 
+###### Method 1: line integral — segment C1 along x-axis
+<sub>Phương pháp 1: tích phân đường — đoạn C1 dọc theo trục x</sub>
+
 <p align="center"><kbd><img src="assets/it7rllw8ujo.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -240,6 +342,9 @@
 
 <a id="node-plsc1eo"></a>
 
+###### Method 1: line integral — segment C2 parallel to y-axis
+<sub>Phương pháp 1: tích phân đường — đoạn C2 song song trục y</sub>
+
 <p align="center"><kbd><img src="assets/h2tc45oyuta.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -250,6 +355,9 @@
 <br>
 
 <a id="node-pktq568"></a>
+
+###### Method 1: line integral — combining segments for potential function
+<sub>Phương pháp 1: tích phân đường — tổng hợp các đoạn tìm hàm thế</sub>
 
 <p align="center"><kbd><img src="assets/jlub61aspvo.png" width="80%"></kbd></p>
 
@@ -269,6 +377,9 @@
 
 <a id="node-69zwcd7"></a>
 
+###### Method 1: line integral — arbitrary constant and path choices
+<sub>Phương pháp 1: tích phân đường — hằng số tùy ý và lựa chọn đường đi</sub>
+
 <p align="center"><kbd><img src="assets/d08gskbfotm.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -284,6 +395,9 @@
 <br>
 
 <a id="node-817l4cx"></a>
+
+###### Method 2: antiderivatives — integrating f_x with respect to x
+<sub>Phương pháp 2: nguyên hàm — lấy nguyên hàm f_x theo biến x</sub>
 
 <p align="center"><kbd><img src="assets/mk4eqdp26m.png" width="80%"></kbd></p>
 
@@ -315,6 +429,9 @@
 
 <a id="node-178q7li"></a>
 
+###### Method 2: antiderivatives — differentiating with respect to y
+<sub>Phương pháp 2: nguyên hàm — đạo hàm riêng theo y</sub>
+
 <p align="center"><kbd><img src="assets/emlw806dvje.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -324,6 +441,9 @@
 <br>
 
 <a id="node-xxjl95j"></a>
+
+###### Method 2: antiderivatives — solving for g(y)
+<sub>Phương pháp 2: nguyên hàm — giải tìm hàm g(y)</sub>
 
 <p align="center"><kbd><img src="assets/f1unl6ra44a.png" width="80%"></kbd></p>
 
@@ -336,6 +456,9 @@
 <br>
 
 <a id="node-wlc06ca"></a>
+
+###### Method 2: antiderivatives — assembling final potential function
+<sub>Phương pháp 2: nguyên hàm — ghép nối ra hàm thế cuối cùng</sub>
 
 <p align="center"><kbd><img src="assets/jqf6rktcstk.png" width="80%"></kbd></p>
 
@@ -352,6 +475,9 @@
 <br>
 
 <a id="node-j30qbv8"></a>
+
+###### Method 2: antiderivatives — advantage and standard workflow
+<sub>Phương pháp 2: nguyên hàm — ưu điểm và quy trình chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/674ky25yb1.png" width="80%"></kbd></p>
 
@@ -377,6 +503,9 @@
 
 <a id="node-a43wnzg"></a>
 
+###### Method 2: antiderivatives — consistency check and higher dimensions
+<sub>Phương pháp 2: nguyên hàm — kiểm tra tính nhất quán và không gian nhiều chiều</sub>
+
 <p align="center"><kbd><img src="assets/j8lc6smuarh.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -392,6 +521,9 @@
 <br>
 
 <a id="node-clopirl"></a>
+
+###### Equivalence conditions — closed loop notation ∮
+<sub>Điều kiện tương đương — ký hiệu tích phân kín ∮</sub>
 
 <p align="center"><kbd><img src="assets/6km96l7sgas.png" width="80%"></kbd></p>
 
@@ -409,6 +541,9 @@
 <br>
 
 <a id="node-atklgt4"></a>
+
+###### Equivalence conditions — simply-connected domain requirement
+<sub>Điều kiện tương đương — yêu cầu miền đơn liên</sub>
 
 <p align="center"><kbd><img src="assets/gn1gbxtnva.png" width="80%"></kbd></p>
 
@@ -430,6 +565,9 @@
 
 <a id="node-qkg8rvs"></a>
 
+###### Curl in 2D — definition curl(F) = N_x - M_y
+<sub>Curl 2D — định nghĩa curl(F) = N_x - M_y</sub>
+
 <p align="center"><kbd><img src="assets/vcrs0cy3pq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -440,6 +578,9 @@
 
 <a id="node-jlagfa9"></a>
 
+###### Curl in 2D — gradient field condition curl(F) = 0
+<sub>Curl 2D — điều kiện trường gradient curl(F) = 0</sub>
+
 <p align="center"><kbd><img src="assets/vuiiobptsp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -449,6 +590,9 @@
 <br>
 
 <a id="node-cltztem"></a>
+
+###### Curl in 2D — conservative force fields criterion
+<sub>Curl 2D — tiêu chuẩn trường lực bảo toàn</sub>
 
 <p align="center"><kbd><img src="assets/07h82iklal3v.png" width="80%"></kbd></p>
 
@@ -461,6 +605,9 @@
 <br>
 
 <a id="node-7olnycc"></a>
+
+###### Curl in 2D — caveat on domain of definition
+<sub>Curl 2D — lưu ý về miền xác định</sub>
 
 <p align="center"><kbd><img src="assets/t854n5escfr.png" width="80%"></kbd></p>
 
@@ -482,6 +629,9 @@
 
 <a id="node-9fcvn6q"></a>
 
+###### Curl interpretation — vorticity in velocity fields
+<sub>Ý nghĩa của curl — độ xoáy trong trường vận tốc</sub>
+
 <p align="center"><kbd><img src="assets/ai60c0oxuq6.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -492,6 +642,9 @@
 <br>
 
 <a id="node-d1q2n8u"></a>
+
+###### Curl interpretation — constant field F = a, b
+<sub>Ý nghĩa của curl — trường hằng F = a, b</sub>
 
 <p align="center"><kbd><img src="assets/iesb0verol.png" width="80%"></kbd></p>
 
@@ -504,6 +657,9 @@
 <br>
 
 <a id="node-2vdfr6a"></a>
+
+###### Curl interpretation — radial field F = x, y
+<sub>Ý nghĩa của curl — trường xuyên tâm F = x, y</sub>
 
 <p align="center"><kbd><img src="assets/9w8lilke74.png" width="80%"></kbd></p>
 
@@ -521,6 +677,9 @@
 
 <a id="node-j5seyvd"></a>
 
+###### Curl interpretation — pure rotation field F = -y, x
+<sub>Ý nghĩa của curl — trường quay thuần túy F = -y, x</sub>
+
 <p align="center"><kbd><img src="assets/fpo0rt2iz5d.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -530,6 +689,9 @@
 <br>
 
 <a id="node-72jqbty"></a>
+
+###### Curl interpretation — local rotation rate and sign
+<sub>Ý nghĩa của curl — tốc độ và chiều quay cục bộ</sub>
 
 <p align="center"><kbd><img src="assets/155xay8zj3a.png" width="80%"></kbd></p>
 
@@ -556,6 +718,9 @@
 <br>
 
 <a id="node-zs4yi69"></a>
+
+###### Curl interpretation — torque and angular acceleration in force fields
+<sub>Ý nghĩa của curl — momen xoắn và gia tốc góc trong trường lực</sub>
 
 <p align="center"><kbd><img src="assets/at4tcdupbkc.png" width="80%"></kbd></p>
 
