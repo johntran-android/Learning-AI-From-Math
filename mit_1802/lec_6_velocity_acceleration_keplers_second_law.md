@@ -3,13 +3,62 @@
 📊 **Progress:** `27` Notes | `28` Screenshots | `6` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**27 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 27 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Velocity and acceleration vectors** · Vectơ vận tốc và vectơ gia tốc |
+| 1 | [Velocity and acceleration — review: parametric equations of motion](#node-n7dleyg)<br><sub>Vận tốc và gia tốc — ôn tập: phương trình tham số chuyển động</sub> |
+| 2 | [Velocity and acceleration — example: position vector of a cycloid](#node-k44c7aj)<br><sub>Vận tốc và gia tốc — ví dụ: vectơ vị trí đường cycloid</sub> |
+| 3 | [Velocity and acceleration — definition: velocity vector](#node-ba19hnw)<br><sub>Vận tốc và gia tốc — định nghĩa: vectơ vận tốc</sub> |
+| 4 | [Velocity and acceleration — example: velocity and speed of a cycloid](#node-7ditub8)<br><sub>Vận tốc và gia tốc — ví dụ: vận tốc và tốc độ đường cycloid</sub> |
+| 5 | [Velocity and acceleration — definition: acceleration vector and cycloid example](#node-ptjmxrk)<br><sub>Vận tốc và gia tốc — định nghĩa: vectơ gia tốc và ví dụ cycloid</sub> |
+| 6 | [Velocity and acceleration — distinction: \|dr/dt\| versus d\|r\|/dt](#node-z71bpl3)<br><sub>Vận tốc và gia tốc — phân biệt: \|dr/dt\| và d\|r\|/dt</sub> |
+| | **Arc length** · Độ dài cung |
+| 7 | [Arc length — definition: distance along a trajectory](#node-arp4gzs)<br><sub>Độ dài cung — định nghĩa: quãng đường dọc theo quỹ đạo</sub> |
+| 8 | [Arc length — formula: arc length as integral of speed](#node-ju712yc)<br><sub>Độ dài cung — công thức: độ dài cung qua tích phân tốc độ</sub> |
+| 9 | [Arc length — example: length of one arch of a cycloid](#node-kj066qa)<br><sub>Độ dài cung — ví dụ: chiều dài một vòm cycloid</sub> |
+| | **Unit tangent vector** · Vectơ tiếp tuyến đơn vị |
+| 10 | [Unit tangent vector — definition: T = v / \|v\|](#node-j5tfh2m)<br><sub>Vectơ tiếp tuyến đơn vị — định nghĩa: T = v / \|v\|</sub> |
+| 11 | [Unit tangent vector — derivation: T = dr/ds via chain rule](#node-9x37r4c)<br><sub>Vectơ tiếp tuyến đơn vị — dẫn xuất: T = dr/ds bằng quy tắc chuỗi</sub> |
+| 12 | [Unit tangent vector — velocity decomposition: v = (ds/dt) T](#node-iln4hbr)<br><sub>Vectơ tiếp tuyến đơn vị — phân tích vận tốc: v = (ds/dt) T</sub> |
+| 13 | [Unit tangent vector — geometric meaning (1/3): δr ≈ T Δs](#node-a21qgk8)<br><sub>Vectơ tiếp tuyến đơn vị — ý nghĩa hình học (1/3): δr ≈ T Δs</sub> |
+| 14 | [Unit tangent vector — geometric meaning (2/3): limit dr/dt = T ds/dt](#node-15l0mnj)<br><sub>Vectơ tiếp tuyến đơn vị — ý nghĩa hình học (2/3): giới hạn dr/dt = T ds/dt</sub> |
+| 15 | [Unit tangent vector — geometric meaning (3/3): direction of Δr approaches T](#node-li283qw)<br><sub>Vectơ tiếp tuyến đơn vị — ý nghĩa hình học (3/3): hướng của Δr tiệm cận T</sub> |
+| | **Kepler's second law — swept area rate** · Định luật II Kepler — tốc độ quét diện tích |
+| 16 | [Kepler's second law — statement](#node-sb2i39q)<br><sub>Định luật II Kepler — phát biểu</sub> |
+| 17 | [Kepler's second law — physical meaning and speed along orbit](#node-0bym4wx)<br><sub>Định luật II Kepler — ý nghĩa vật lý và tốc độ trên quỹ đạo</sub> |
+| 18 | [Kepler's second law — proof (1/4): orbital position and displacement Δr](#node-rniddz0)<br><sub>Định luật II Kepler — chứng minh (1/4): vị trí quỹ đạo và độ dời Δr</sub> |
+| 19 | [Kepler's second law — proof (2/4): swept area via cross product](#node-iyu3te5)<br><sub>Định luật II Kepler — chứng minh (2/4): diện tích quét qua tích có hướng</sub> |
+| 20 | [Kepler's second law — proof (3/4): linear approximation Δr ≈ v Δt](#node-uchr2ns)<br><sub>Định luật II Kepler — chứng minh (3/4): xấp xỉ tuyến tính Δr ≈ v Δt</sub> |
+| 21 | [Kepler's second law — proof (4/4): swept area rate \|r × v\| is constant](#node-ryzkk5n)<br><sub>Định luật II Kepler — chứng minh (4/4): tốc độ quét diện tích \|r × v\| là hằng số</sub> |
+| | **Kepler's second law and central force** · Định luật II Kepler và lực hướng tâm |
+| 22 | [Central force derivation — step 1: vector r × v is constant](#node-n5bnq0w)<br><sub>Dẫn xuất lực hướng tâm — bước 1: vectơ r × v là hằng số</sub> |
+| 23 | [Central force derivation — step 2: time derivative d(r × v)/dt = 0](#node-x2l9yca)<br><sub>Dẫn xuất lực hướng tâm — bước 2: đạo hàm theo thời gian d(r × v)/dt = 0</sub> |
+| 24 | [Central force derivation — step 3: product rule for cross product](#node-ema8a65)<br><sub>Dẫn xuất lực hướng tâm — bước 3: quy tắc nhân cho tích có hướng</sub> |
+| 25 | [Central force derivation — step 4: substitution with v and a](#node-raatkqf)<br><sub>Dẫn xuất lực hướng tâm — bước 4: thay thế với v và a</sub> |
+| 26 | [Central force derivation — step 5: r × a = 0 implies a is parallel to r](#node-cgjrvw3)<br><sub>Dẫn xuất lực hướng tâm — bước 5: r × a = 0 suy ra a cùng phương r</sub> |
+| 27 | [Central force derivation — conclusion: acceleration along gravitational central force](#node-1ulvgt8)<br><sub>Dẫn xuất lực hướng tâm — kết luận: gia tốc hướng theo lực hấp dẫn trung tâm</sub> |
+
+</details>
+
+---
+
 <a id="node-4ofczey"></a>
 
 <br>
 
 <a id="node-n7dleyg"></a>
 
-## Phương trình tham số chuyển động
+## Velocity and acceleration — review: parametric equations of motion
+<sub>Vận tốc và gia tốc — ôn tập: phương trình tham số chuyển động</sub>
 
 <p align="center"><kbd><img src="assets/w9adyx3hrnk.png" width="80%"></kbd></p>
 
@@ -26,7 +75,8 @@
 
 <a id="node-k44c7aj"></a>
 
-### Vector vị trí đường Cycloid
+### Velocity and acceleration — example: position vector of a cycloid
+<sub>Vận tốc và gia tốc — ví dụ: vectơ vị trí đường cycloid</sub>
 
 <p align="center"><kbd><img src="assets/2h3hwk4orka.png" width="80%"></kbd></p>
 
@@ -60,13 +110,14 @@
 > **💡 Deeper notes**
 > - Đối với bánh xe lăn không trượt bán kính R = 1, tốc độ tịnh tiến của tâm bánh xe v và tốc độ góc ω bằng nhau (v = ωR = 1), nên cả quãng đường lăn s và góc quay θ đều bằng t.
 
-**🔗 See also:** [linked note](./lec_12_gradient_directional_derivative_tangent_plane.md#node-2y7tc9e) · [Tọa độ điểm P theo θ](./lec_5_parametric_equations_for_lines_and_curves.md#node-iz08e7n)
+**🔗 See also:** [Gradient ⊥ level surface — proof (1/5): trajectory on level surface](./lec_12_gradient_directional_derivative_tangent_plane.md#node-2y7tc9e) · [Cycloid equations — formula: parametric equations of cycloid](./lec_5_parametric_equations_for_lines_and_curves.md#node-iz08e7n)
 
 <br>
 
 <a id="node-ba19hnw"></a>
 
-#### Vector vận tốc
+#### Velocity and acceleration — definition: velocity vector
+<sub>Vận tốc và gia tốc — định nghĩa: vectơ vận tốc</sub>
 
 <p align="center"><kbd><img src="assets/fazvw5huvtl.png" width="80%"></kbd></p>
 
@@ -92,13 +143,14 @@
 > **💡 Deeper notes**
 > - Độ lớn của vector vận tốc |v| = sqrt((dx/dt)^2 + (dy/dt)^2 + (dz/dt)^2) chính là tốc độ (speed), và vector vận tốc luôn có phương tiếp tuyến với quỹ đạo chuyển động tại mọi thời điểm.
 
-**🔗 See also:** [Xấp xỉ tuyến tính độ dời](#node-uchr2ns)
+**🔗 See also:** [Kepler's second law — proof (3/4): linear approximation Δr ≈ v Δt](#node-uchr2ns)
 
 <br>
 
 <a id="node-7ditub8"></a>
 
-##### Vận tốc đường Cycloid
+##### Velocity and acceleration — example: velocity and speed of a cycloid
+<sub>Vận tốc và gia tốc — ví dụ: vận tốc và tốc độ đường cycloid</sub>
 
 <p align="center"><kbd><img src="assets/s0pnqjgvl5j.png" width="80%"></kbd></p>
 
@@ -145,7 +197,8 @@
 
 <a id="node-ptjmxrk"></a>
 
-###### Vector gia tốc
+###### Velocity and acceleration — definition: acceleration vector and cycloid example
+<sub>Vận tốc và gia tốc — định nghĩa: vectơ gia tốc và ví dụ cycloid</sub>
 
 <p align="center"><kbd><img src="assets/qgeo0p9dyu.png" width="80%"></kbd></p>
 
@@ -183,7 +236,8 @@
 
 <a id="node-z71bpl3"></a>
 
-###### Độ lớn vector vận tốc
+###### Velocity and acceleration — distinction: |dr/dt| versus d|r|/dt
+<sub>Vận tốc và gia tốc — phân biệt: |dr/dt| và d|r|/dt</sub>
 
 <p align="center"><kbd><img src="assets/meusqx7poco.png" width="80%"></kbd></p>
 
@@ -218,7 +272,8 @@
 
 <a id="node-arp4gzs"></a>
 
-###### Khái niệm Arc length
+###### Arc length — definition: distance along a trajectory
+<sub>Độ dài cung — định nghĩa: quãng đường dọc theo quỹ đạo</sub>
 
 <p align="center"><kbd><img src="assets/vjf76dsn1ed.png" width="80%"></kbd></p>
 
@@ -230,7 +285,8 @@
 
 <a id="node-ju712yc"></a>
 
-###### Tính quãng đường từ vận tốc
+###### Arc length — formula: arc length as integral of speed
+<sub>Độ dài cung — công thức: độ dài cung qua tích phân tốc độ</sub>
 
 <p align="center"><kbd><img src="assets/se4coaqmidp.png" width="80%"></kbd></p>
 
@@ -246,7 +302,8 @@
 
 <a id="node-kj066qa"></a>
 
-###### Độ dài cung cycloid
+###### Arc length — example: length of one arch of a cycloid
+<sub>Độ dài cung — ví dụ: chiều dài một vòm cycloid</sub>
 
 <p align="center"><kbd><img src="assets/3e2l0qb2yf2.png" width="80%"></kbd></p>
 
@@ -258,7 +315,8 @@
 
 <a id="node-j5tfh2m"></a>
 
-###### Vector tiếp tuyến đơn vị
+###### Unit tangent vector — definition: T = v / |v|
+<sub>Vectơ tiếp tuyến đơn vị — định nghĩa: T = v / |v|</sub>
 
 <p align="center"><kbd><img src="assets/n00oxfyw91.png" width="80%"></kbd></p>
 
@@ -290,7 +348,8 @@
 
 <a id="node-9x37r4c"></a>
 
-###### Vector đơn vị tiếp tuyến
+###### Unit tangent vector — derivation: T = dr/ds via chain rule
+<sub>Vectơ tiếp tuyến đơn vị — dẫn xuất: T = dr/ds bằng quy tắc chuỗi</sub>
 
 <p align="center"><kbd><img src="assets/fn26tz3sdl.png" width="80%"></kbd></p>
 
@@ -311,7 +370,8 @@
 
 <a id="node-iln4hbr"></a>
 
-###### Vector vận tốc
+###### Unit tangent vector — velocity decomposition: v = (ds/dt) T
+<sub>Vectơ tiếp tuyến đơn vị — phân tích vận tốc: v = (ds/dt) T</sub>
 
 <p align="center"><kbd><img src="assets/ry8u08elb6.png" width="80%"></kbd></p>
 
@@ -324,7 +384,8 @@
 
 <a id="node-a21qgk8"></a>
 
-###### Vector tiếp tuyến đơn vị T
+###### Unit tangent vector — geometric meaning (1/3): δr ≈ T Δs
+<sub>Vectơ tiếp tuyến đơn vị — ý nghĩa hình học (1/3): δr ≈ T Δs</sub>
 
 <p align="center"><kbd><img src="assets/zwfgyxwcm7l.png" width="80%"></kbd></p>
 
@@ -358,7 +419,8 @@
 
 <a id="node-15l0mnj"></a>
 
-###### Véc-tơ vận tốc
+###### Unit tangent vector — geometric meaning (2/3): limit dr/dt = T ds/dt
+<sub>Vectơ tiếp tuyến đơn vị — ý nghĩa hình học (2/3): giới hạn dr/dt = T ds/dt</sub>
 
 <p align="center"><kbd><img src="assets/cmll51ag7aj.png" width="80%"></kbd></p>
 
@@ -370,7 +432,8 @@
 
 <a id="node-li283qw"></a>
 
-###### Hướng tiếp tuyến của độ dời
+###### Unit tangent vector — geometric meaning (3/3): direction of Δr approaches T
+<sub>Vectơ tiếp tuyến đơn vị — ý nghĩa hình học (3/3): hướng của Δr tiệm cận T</sub>
 
 <p align="center"><kbd><img src="assets/rtfdqtx3ibs.png" width="80%"></kbd></p>
 
@@ -384,6 +447,9 @@
 
 <a id="node-sb2i39q"></a>
 
+###### Kepler's second law — statement
+<sub>Định luật II Kepler — phát biểu</sub>
+
 <p align="center"><kbd><img src="assets/r42in6139in.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -395,7 +461,8 @@
 
 <a id="node-0bym4wx"></a>
 
-###### Định luật 2 Kepler
+###### Kepler's second law — physical meaning and speed along orbit
+<sub>Định luật II Kepler — ý nghĩa vật lý và tốc độ trên quỹ đạo</sub>
 
 <p align="center"><kbd><img src="assets/j04ae74soc9.png" width="80%"></kbd></p>
 
@@ -412,7 +479,8 @@
 
 <a id="node-rniddz0"></a>
 
-###### Định luật Kepler thứ hai
+###### Kepler's second law — proof (1/4): orbital position and displacement Δr
+<sub>Định luật II Kepler — chứng minh (1/4): vị trí quỹ đạo và độ dời Δr</sub>
 
 <p align="center"><kbd><img src="assets/1e11urom36l.png" width="80%"></kbd></p>
 
@@ -425,7 +493,8 @@
 
 <a id="node-iyu3te5"></a>
 
-###### Công thức diện tích quét
+###### Kepler's second law — proof (2/4): swept area via cross product
+<sub>Định luật II Kepler — chứng minh (2/4): diện tích quét qua tích có hướng</sub>
 
 <p align="center"><kbd><img src="assets/cre1qh6vdc.png" width="80%"></kbd></p>
 
@@ -445,7 +514,8 @@
 
 <a id="node-uchr2ns"></a>
 
-###### Xấp xỉ tuyến tính độ dời
+###### Kepler's second law — proof (3/4): linear approximation Δr ≈ v Δt
+<sub>Định luật II Kepler — chứng minh (3/4): xấp xỉ tuyến tính Δr ≈ v Δt</sub>
 
 <p align="center"><kbd><img src="assets/ohtrlws6by.png" width="80%"></kbd></p>
 
@@ -462,13 +532,14 @@
 >
 > Δr / Δt ≈ v ⇔ **Δr ≈ v * Δt**
 
-**🔗 See also:** [Vector vận tốc](#node-ba19hnw)
+**🔗 See also:** [Velocity and acceleration — definition: velocity vector](#node-ba19hnw)
 
 <br>
 
 <a id="node-ryzkk5n"></a>
 
-###### Định luật 2 Kepler
+###### Kepler's second law — proof (4/4): swept area rate |r × v| is constant
+<sub>Định luật II Kepler — chứng minh (4/4): tốc độ quét diện tích |r × v| là hằng số</sub>
 
 <p align="center"><kbd><img src="assets/qa9nzodo4a.png" width="80%"></kbd></p>
 
@@ -491,7 +562,8 @@
 
 <a id="node-n5bnq0w"></a>
 
-###### Vectơ r x v không đổi
+###### Central force derivation — step 1: vector r × v is constant
+<sub>Dẫn xuất lực hướng tâm — bước 1: vectơ r × v là hằng số</sub>
 
 <p align="center"><kbd><img src="assets/anzgbk6e2rb.png" width="80%"></kbd></p>
 
@@ -514,7 +586,8 @@
 
 <a id="node-x2l9yca"></a>
 
-###### Định luật 2 Kepler
+###### Central force derivation — step 2: time derivative d(r × v)/dt = 0
+<sub>Dẫn xuất lực hướng tâm — bước 2: đạo hàm theo thời gian d(r × v)/dt = 0</sub>
 
 <p align="center"><kbd><img src="assets/7jxdumzdc6f.png" width="80%"></kbd></p>
 
@@ -526,7 +599,8 @@
 
 <a id="node-ema8a65"></a>
 
-###### Quy tắc nhân đạo hàm vector
+###### Central force derivation — step 3: product rule for cross product
+<sub>Dẫn xuất lực hướng tâm — bước 3: quy tắc nhân cho tích có hướng</sub>
 
 <p align="center"><kbd><img src="assets/fi2evef3r89.png" width="80%"></kbd></p>
 
@@ -548,7 +622,8 @@
 
 <a id="node-raatkqf"></a>
 
-###### Định luật Kepler thứ hai
+###### Central force derivation — step 4: substitution with v and a
+<sub>Dẫn xuất lực hướng tâm — bước 4: thay thế với v và a</sub>
 
 <p align="center"><kbd><img src="assets/gsc4p6iqam7.png" width="80%"></kbd></p>
 
@@ -560,7 +635,8 @@
 
 <a id="node-cgjrvw3"></a>
 
-###### Tích có hướng vector cùng phương
+###### Central force derivation — step 5: r × a = 0 implies a is parallel to r
+<sub>Dẫn xuất lực hướng tâm — bước 5: r × a = 0 suy ra a cùng phương r</sub>
 
 <p align="center"><kbd><img src="assets/eq1u774lndq.png" width="80%"></kbd></p>
 
@@ -579,7 +655,8 @@
 
 <a id="node-1ulvgt8"></a>
 
-###### Phương của lực hấp dẫn
+###### Central force derivation — conclusion: acceleration along gravitational central force
+<sub>Dẫn xuất lực hướng tâm — kết luận: gia tốc hướng theo lực hấp dẫn trung tâm</sub>
 
 <p align="center"><kbd><img src="assets/m47ckfl9cib.png" width="80%"></kbd></p>
 
