@@ -1,6 +1,6 @@
 # 3. Generalized Linear Regression
 
-📊 **Progress:** `3` Notes | `17` Screenshots | `3` AI Reviews
+📊 **Progress:** `4` Notes | `17` Screenshots | `4` AI Reviews
 
 ---
 
@@ -8,13 +8,13 @@
 
 ### 🗺️ Bản đồ mục này
 
-**4 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**4 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | 1 | [Chapter 3 Generalized Linear Models](#node-tr0tn5d) | [▶ Video 1](https://youtu.be/Ix1nGyr6gm4)<br><sub>Tự học CS229 (3, P1): Làm sao đưa phân phối chuẩn và Bernoulli về họ hàm mũ?</sub> |
 | 2 | [3.2 Constructing GLMs](#node-sx55yiu) | [▶ Video 2](https://www.youtube.com/watch?v=Y9o39MwRPgE)<br><sub>Tự học CS229 (3, P2): Làm sao suy ra hồi quy tuyến tính và logistic từ GLM?</sub> |
-| 3 | [Section 3.2.3 Softmax Regression](#node-vvny8h9) | [▶ Video 3](https://www.youtube.com/watch?v=9O2CBbR0PUU)<br><sub>Tự học CS229 (3, P3): Làm sao suy ra hồi quy softmax từ GLM?</sub> |
+| 3 | [Section 3.2.1 Ordinary Least Squares](#node-vvny8h9) | [▶ Video 3](https://www.youtube.com/watch?v=9O2CBbR0PUU) · [▶ Video 4](https://www.youtube.com/watch?v=q8S0m34G3FU)<br><sub>Tự học CS229 (3, P3): Làm sao suy ra hồi quy softmax từ GLM?</sub><br><sub>Làm sao xây dựng hàm log-likelihood cho hồi quy softmax?</sub> |
 | 4 | [Deriving the Softmax Response Function](#node-mk2gavg) |  |
 
 ---
@@ -27,7 +27,7 @@
 
 ## Chapter 3 Generalized Linear Models
 
-> ▶ **Video 1/3** bắt đầu ở note này (note 1/4) · [Video 2 ↓](#node-sx55yiu) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/4** bắt đầu ở note này (note 1/4) · [Video 2 ↓](#node-sx55yiu) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/9mf0xwe9mx.png" width="80%"></kbd></p>
 
@@ -363,7 +363,7 @@
 
 ### 3.2 Constructing GLMs
 
-> ▶ **Video 2/3** bắt đầu ở note này (note 2/4) · [↑ Video 1](#node-tr0tn5d) · [Video 3 ↓](#node-vvny8h9) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/4** bắt đầu ở note này (note 2/4) · [↑ Video 1](#node-tr0tn5d) · [Video 3 ↓](#node-vvny8h9) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/b4gc5a4r0v8.png" width="80%"></kbd></p>
 
@@ -555,9 +555,9 @@
 
 <a id="node-vvny8h9"></a>
 
-#### Section 3.2.3 Softmax Regression
+#### Section 3.2.1 Ordinary Least Squares
 
-> ▶ **Video 3/3** bắt đầu ở note này (note 3/4) · [↑ Video 2](#node-sx55yiu) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 3–4/4** bắt đầu ở note này (note 3/4) · [↑ Video 2](#node-sx55yiu) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/i3fxgsvgjn.png" width="80%"></kbd></p>
 
@@ -868,11 +868,11 @@
 >
 >
 >
-> P(Y=1|𝐱) = φ1(𝐱)  = exp(𝛉1ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱)
+> P(Y=1|𝐱) = φ1(𝐱) = exp(𝛉1ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱)
 >
 >
 >
-> P(Y=2|𝐱) = φ2(𝐱)  = exp(𝛉2ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱)
+> P(Y=2|𝐱) = φ2(𝐱) = exp(𝛉2ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱)
 >
 >
 >
@@ -880,13 +880,57 @@
 >
 >
 >
-> P(Y=k-1|𝐱) = φk-1(𝐱)  = exp(𝛉k-1ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱)
+> P(Y=k-1|𝐱) = φk-1(𝐱) = exp(𝛉k-1ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱)
 >
 >
 >
+> Xây dựng GLM cho bài toán multiclass classification
 >
 >
 >
+> GLM:
+>
+>
+>
+> g(E\[T(Y)|𝐱\]) = 𝚯𝐱
+>
+>
+>
+> Y phân phối gì: Multinomial(n=1, k, 𝐩=(φ1(𝐱), φ2(𝐱),...φk(𝐱))
+>
+>
+>
+> Thể hiện (express) pmf dưới dạng Exponential Family(eta): p(y; 𝛉) = b(y)exp\[T(y)ᵀ𝛈 - a(𝛈)\]
+>
+>
+>
+> 𝚽 = E\[T(Y)|𝐱\] = \[φ1(𝐱), φ2(𝐱),..., φk-1(𝐱)\] = softmax(𝛈)
+>
+>
+>
+> ⇔ softmax⁻¹(𝚽) = 𝛈
+>
+>
+>
+> g(𝚽) = 𝚯𝐱. 
+>
+>
+>
+> g: link function, nếu chọn g = softmax⁻¹ ⇒ softmax⁻¹(𝚽) = 𝛈 = 𝚯𝐱
+>
+>
+>
+> GLM: softmax⁻¹(𝚽) = 𝚯𝐱 ⇔ 𝚽 = softmax(𝚯𝐱)
+>
+>
+>
+> P(Y=1|𝐱) = exp(𝛉1ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱)
+>
+> P(Y=2|𝐱) = exp(𝛉1ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱)
+>
+> ...
+>
+> P(Y=k|𝐱) = 1 - Σi=1:k-1 exp(𝛉iᵀ𝐱) / Σj=1:k exp(𝛉jᵀ𝐱)
 >
 >
 >
@@ -1280,7 +1324,9 @@
 >
 > Từ đó ta có pmf của Multinoulli: P(𝐗=𝐱) = (p1^x1)(p2^x2)..(pk^xk)
 
-📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=9O2CBbR0PUU)
+📹 Video 1: [Tự học CS229 (3, P3): Làm sao suy ra hồi quy softmax từ GLM?](https://www.youtube.com/watch?v=9O2CBbR0PUU)
+
+📹 Video 2: [Làm sao xây dựng hàm log-likelihood cho hồi quy softmax?](https://www.youtube.com/watch?v=q8S0m34G3FU)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -1304,6 +1350,138 @@
 ##### Deriving the Softmax Response Function
 
 <p align="center"><kbd><img src="assets/723qvhtlxpc.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Likelihood, log likelihood:
+>
+>
+>
+> Giả định về phân phối của dữ liệu.
+>
+>
+>
+> Dữ liệu (𝐱1, y1), (𝐱2, y2),....,(𝐱n, yn)
+>
+>
+>
+> Giả định 𝐱1, 𝐱2,...., 𝐱n là các vector đã biết
+>
+>
+>
+> y1,y2,....yn là các observed values của các random variables Y1, Y2,...Yn, độc lập (conditional independent)
+>
+>
+>
+> Yi \~ Multinouilli(k, 𝐩=(φ1(𝐱i), φ2(𝐱i),..., φk(𝐱i))
+>
+>
+>
+> φ1(𝐱) = exp(𝛉1ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱), φ2(𝐱) = exp(𝛉2ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱),...,
+>
+>
+>
+> φk-1(𝐱) = exp(𝛉k-1ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱)
+>
+>
+>
+> φk(𝐱) = 1 - Σi=1:k-1 φi(𝐱)
+>
+>
+>
+> PMF của Y: P(Y=y|𝐱) = Πi=1:k φi(𝐱)^𝐈{y=i}
+>
+>
+>
+> ⇒  PMF của Y1: P(Y1=y1|𝐱1) = Πi=1:k φi(𝐱1)^𝐈{y1=i}
+>
+> PMF của Y2: P(Y2=y2|𝐱2) = Πi=1:k φi(𝐱2)^𝐈{y2=i}
+>
+> ...
+>
+> PMF của Yn: P(Yn=yn|𝐱n) = Πi=1:k φi(𝐱n)^𝐈{yn=i}
+>
+>
+>
+> Joint pmf của Y1,Y2,...Yn.
+>
+>
+>
+> Joint pmf của Y1, Y2,...Yn: P(Y1=y1, Y2=y2, ....,Yn=yn|𝐱1, 𝐱2,....𝐱n)
+>
+>
+>
+> vì Y1|𝐱1 Y2|𝐱2,...Yn|𝐱n độc lập
+>
+>
+>
+> P(Y1=y1, Y2=y2, ....,Yn=yn|𝐱1, 𝐱2,....𝐱n) = P(Y1=y1|𝐱1)P(Y2=y2|𝐱2)..P(Yn=yn|𝐱n)
+>
+>
+>
+> thế công thức vào
+>
+>
+>
+> = Πi=1:k φi(𝐱1)^𝐈{y1=i} × Πi=1:k φi(𝐱2)^𝐈{y2=i} × ..× Πi=1:k φi(𝐱n)^𝐈{yn=i}
+>
+>
+>
+> Lắp dữ liệu vô 
+>
+>
+>
+> P(Y1=y1, Y2=y2, ....,Yn=yn|𝐱1, 𝐱2,....𝐱n)|𝐱1,y1,𝐱2,y2,...𝐱n,yn = data
+>
+>
+>
+> ⇒ có hàm likelihood L(𝛉1, 𝛉2,....|𝒟)
+>
+>
+>
+> L(𝛉1, 𝛉2,....|𝒟) = Πi=1:k φi(𝐱1)^𝐈{y1=i} × Πi=1:k φi(𝐱2)^𝐈{y2=i} × ..× Πi=1:k φi(𝐱n)^𝐈{yn=i}
+>
+>
+>
+> = Πj=1:n {Πi=1:k φi(𝐱j)^𝐈{yj=i}}
+>
+>
+>
+> log Likelihood:
+>
+>
+>
+> log {Πj=1:n {Πi=1:k φi(𝐱j)^𝐈{yj=i}}}
+>
+>
+>
+> = Σj=1:n log {Πi=1:k φi(𝐱j)^𝐈{yj=i}} → l(𝚯) trong tài liệu
+>
+>
+>
+> = Σj=1:n Σi=1:k log {φi(𝐱j)^𝐈{yj=i}}
+>
+>
+>
+> = Σj=1:n Σi=1:k 𝐈{yj=i} log φi(𝐱j)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, bạn đã xây dựng lại biểu thức log-likelihood một cách bài bản từ các tiên đề xác suất (biến ngẫu nhiên, phân phối Multinoulli/Categorical, tính độc lập có điều kiện) trước khi lấy log.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"φ1(𝐱) = exp(𝛉1ᵀ𝐱) / Σi=1:k exp(𝛉iᵀ𝐱)"*
+>
+> Cách dùng chỉ số i ở mẫu số (Σi=1:k) hơi trùng với chỉ số của lớp hoặc mẫu dữ liệu sau này; dùng một biến chạy khác như j (như trong tài liệu: Σj=1:k exp(θ_jᵀx)) sẽ chặt chẽ và tránh nhầm lẫn hơn.
+>
+>
+> **✓ Strengths**
+> - Hiểu rất rõ bản chất của hàm likelihood xuất phát từ hàm khối xác suất đồng thời (joint PMF) dưới giả định độc lập có điều kiện.
+> - Biểu diễn chính xác hàm PMF dạng hàm chỉ thị (indicator) và khai triển chi tiết từ tích (likelihood) sang tổng (log-likelihood).
+>
+> **💡 Deeper notes**
+> - Trong mô hình Softmax Regression, việc đặt tham số cho cả k lớp khiến mô hình bị thừa tham số (over-parameterized). Đặt θ_k = 0 hoặc suy ra φ_k = 1 - Σ φ_i là cách chuẩn hóa thường gặp trong GLM để đảm bảo tính định danh (identifiability).
 
 <br>
 
