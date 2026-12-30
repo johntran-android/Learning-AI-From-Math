@@ -1,15 +1,54 @@
 # Lec 2: Determinant, Cross Product
 
-📊 **Progress:** `16` Notes | `21` Screenshots
+📊 **Progress:** `16` Notes | `21` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**20 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Review of dot product and scalar projection** · Ôn tập tích vô hướng và hình chiếu vô hướng |
+| 1 | [Dot product — review and geometric applications](#node-8kkd4d9)<br><sub>Tích vô hướng — ôn tập và ứng dụng hình học</sub> |
+| 2 | [Dot product — scalar projection onto a unit vector](#node-ty6aj2z)<br><sub>Tích vô hướng — hình chiếu vô hướng lên vectơ đơn vị</sub> |
+| | **2D determinant and area** · Định thức 2D và diện tích |
+| 3 | [2D determinant — motivation from triangle area](#node-04irbrz)<br><sub>Định thức 2D — động lực từ diện tích tam giác</sub> |
+| 4 | [2D determinant — method via 90° rotation](#node-iklpmd0)<br><sub>Định thức 2D — phương pháp xoay 90°</sub> |
+| 5 | [2D determinant — computing the rotated vector](#node-x3tt19o)<br><sub>Định thức 2D — tính toán vectơ sau khi xoay</sub> |
+| 6 | [2D determinant — derivation of 2D rotation matrix](#node-tfkyz6q)<br><sub>Định thức 2D — xây dựng ma trận xoay 2D</sub> |
+| 7 | [2D determinant — coordinates of perpendicular vector](#node-hqstsep)<br><sub>Định thức 2D — toạ độ của vectơ vuông góc</sub> |
+| 8 | [2D determinant — definition and parallelogram area](#node-wc2svhz)<br><sub>Định thức 2D — định nghĩa và diện tích hình bình hành</sub> |
+| 9 | [2D determinant — corollary: area of a triangle](#node-h42wet1)<br><sub>Định thức 2D — hệ quả: diện tích hình tam giác</sub> |
+| | **3D determinant and parallelepiped volume** · Định thức 3D và thể tích hình hộp |
+| 10 | [3D determinant — expansion by cofactors](#node-3ecldsj)<br><sub>Định thức 3D — khai triển phần bù đại số</sub> |
+| 11 | [3D determinant — meaning: volume of parallelepiped](#node-yodlng2)<br><sub>Định thức 3D — ý nghĩa: thể tích hình hộp</sub> |
+| | **Cross product in 3D** · Tích có hướng trong không gian |
+| 12 | [Cross product — definition via symbolic determinant](#node-3p6bzh6)<br><sub>Tích có hướng — định nghĩa qua định thức hình thức</sub> |
+| 13 | [Cross product — determinant formula by components](#node-g69m6zs)<br><sub>Tích có hướng — công thức định thức theo toạ độ</sub> |
+| 14 | [Cross product — geometric properties and direction](#node-qv843wh)<br><sub>Tích có hướng — tính chất hình học và phương hướng</sub> |
+| | **Cross product of unit coordinate vectors** · Tích có hướng của các vectơ đơn vị toạ độ |
+| 15 | [Unit vectors cross product — example: computing i × j](#node-wdjdkyd)<br><sub>Tích vectơ đơn vị — ví dụ: tính tích i × j</sub> |
+| 16 | [Unit vectors cross product — algebraic verification of i × j = k](#node-gqp6baa)<br><sub>Tích vectơ đơn vị — kiểm chứng đại số i × j = k</sub> |
+| | **Triple scalar product and volume** · Tích hỗn tạp và thể tích hình hộp |
+| 17 | [Triple product — geometric interpretation of volume](#node-7shmm0y)<br><sub>Tích hỗn tạp — góc nhìn hình học về thể tích</sub> |
+| 18 | [Triple product — base area and projection height](#node-nljzcgy)<br><sub>Tích hỗn tạp — diện tích đáy và chiều cao hình chiếu</sub> |
+| 19 | [Triple product — equating A · (B × C) to volume](#node-dhymles)<br><sub>Tích hỗn tạp — biểu thức A · (B × C) cho thể tích</sub> |
+| 20 | [Triple product — equivalence with 3x3 determinant](#node-bwdmfkz)<br><sub>Tích hỗn tạp — tính tương đương với định thức 3x3</sub> |
+
+---
+
 <a id="node-msb7pyb"></a>
 
 <br>
 
 <a id="node-8kkd4d9"></a>
 
-## Tích vô hướng và ứng dụng
+## Dot product — review and geometric applications
+<sub>Tích vô hướng — ôn tập và ứng dụng hình học</sub>
 
 <p align="center"><kbd><img src="assets/whpxuq26sz.png" width="80%"></kbd></p>
 
@@ -27,7 +66,8 @@
 
 <a id="node-ty6aj2z"></a>
 
-### Độ lớn hình chiếu vector
+### Dot product — scalar projection onto a unit vector
+<sub>Tích vô hướng — hình chiếu vô hướng lên vectơ đơn vị</sub>
 
 <p align="center"><kbd><img src="assets/pq4if0qtlbp.png" width="80%"></kbd></p>
 
@@ -128,7 +168,8 @@
 
 <a id="node-04irbrz"></a>
 
-#### Diện tích tam giác: Vector và định thức
+#### 2D determinant — motivation from triangle area
+<sub>Định thức 2D — động lực từ diện tích tam giác</sub>
 
 <p align="center"><kbd><img src="assets/9ac6zkhps6.png" width="80%"></kbd></p>
 
@@ -162,7 +203,8 @@
 
 <a id="node-iklpmd0"></a>
 
-##### Diện tích tam giác bằng xoay vector
+##### 2D determinant — method via 90° rotation
+<sub>Định thức 2D — phương pháp xoay 90°</sub>
 
 <p align="center"><kbd><img src="assets/vhg3ewmx9nn.png" width="80%"></kbd></p>
 
@@ -189,7 +231,8 @@
 
 <a id="node-x3tt19o"></a>
 
-###### Tính toán phép quay 90 độ
+###### 2D determinant — computing the rotated vector
+<sub>Định thức 2D — tính toán vectơ sau khi xoay</sub>
 
 <p align="center"><kbd><img src="assets/hp08dh3y4nm.png" width="80%"></kbd></p>
 
@@ -201,7 +244,8 @@
 
 <a id="node-tfkyz6q"></a>
 
-###### Xây dựng ma trận xoay 2D
+###### 2D determinant — derivation of 2D rotation matrix
+<sub>Định thức 2D — xây dựng ma trận xoay 2D</sub>
 
 <p align="center"><kbd><img src="assets/4k20c9g0jbr.png" width="80%"></kbd></p>
 
@@ -275,7 +319,8 @@
 
 <a id="node-hqstsep"></a>
 
-###### Vector vuông góc A'
+###### 2D determinant — coordinates of perpendicular vector
+<sub>Định thức 2D — toạ độ của vectơ vuông góc</sub>
 
 <p align="center"><kbd><img src="assets/f3r7qiq4tjs.png" width="80%"></kbd></p>
 
@@ -287,7 +332,8 @@
 
 <a id="node-wc2svhz"></a>
 
-###### Determinant và Diện tích Hình Bình Hành
+###### 2D determinant — definition and parallelogram area
+<sub>Định thức 2D — định nghĩa và diện tích hình bình hành</sub>
 
 <p align="center"><kbd><img src="assets/1pe5w78ivbi.png" width="80%"></kbd></p>
 
@@ -304,13 +350,27 @@
 > DIỆN TÍCH HÌNH BÌNH HÀNH TẠO BỞI HAI 2D VECTOR A,B
 > LÀ (TRỊ TUYỆT ĐỐI) CỦA DETERMINANT CỦA CHÚNG
 
-**🔗 See also:** [linked note](./lec_18_change_of_variables.md#node-0jb0hwz) · [linked note](./lec_18_change_of_variables.md#node-x4fkrnp)
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú rất chuẩn xác và hiểu sâu bản chất, đặc biệt là việc nhận diện định thức có thể âm nên diện tích hình bình hành cần lấy giá trị tuyệt đối.
+>
+> **✓ Strengths**
+> - Nhận biết chính xác mối liên hệ giữa diện tích hình bình hành và giá trị tuyệt đối của định thức.
+> - Liên hệ tốt với kiến thức đại số tuyến tính (18.06) về việc lập ma trận từ hai vector.
+>
+> **💡 Deeper notes**
+> - Trên bảng giảng viên xếp hai vector thành hai hàng, nhưng do det(A) = det(A^T) nên dù xếp A và B thành hàng hay cột thì kết quả độ lớn vẫn như nhau.
+> - Dấu của định thức phản ánh hướng (orientation / chiều quay từ A sang B theo ngược chiều kim đồng hồ).
+
+**🔗 See also:** [General transformation — transformation of basis edge vectors](./lec_18_change_of_variables.md#node-0jb0hwz) · [Linear transformation — parallelogram area via 2x2 determinant](./lec_18_change_of_variables.md#node-x4fkrnp)
 
 <br>
 
 <a id="node-h42wet1"></a>
 
-###### Diện tích tam giác từ định thức
+###### 2D determinant — corollary: area of a triangle
+<sub>Định thức 2D — hệ quả: diện tích hình tam giác</sub>
 
 <p align="center"><kbd><img src="assets/2fzkgveyx8i.png" width="80%"></kbd></p>
 
@@ -322,7 +382,8 @@
 
 <a id="node-3ecldsj"></a>
 
-###### Khai triển cofactor định thức
+###### 3D determinant — expansion by cofactors
+<sub>Định thức 3D — khai triển phần bù đại số</sub>
 
 <p align="center"><kbd><img src="assets/v5wqj6t14f.png" width="80%"></kbd></p>
 
@@ -343,7 +404,8 @@
 
 <a id="node-yodlng2"></a>
 
-###### Thể tích hình hộp từ vectơ
+###### 3D determinant — meaning: volume of parallelepiped
+<sub>Định thức 3D — ý nghĩa: thể tích hình hộp</sub>
 
 <p align="center"><kbd><img src="assets/g3h96eb1b9c.png" width="80%"></kbd></p>
 
@@ -351,13 +413,14 @@
 > và (absolute value của) nó **chính là volume (thể tích)
 > của hình hộp (parallelepiped) tạo bởi 3 vector này**
 
-**🔗 See also:** [Mặt phẳng từ định thức](./lec_3_matrix_inverse_matrix.md#node-l4alsam)
+**🔗 See also:** [Plane equation — method 1: coplanarity via zero volume determinant](./lec_3_matrix_inverse_matrix.md#node-l4alsam)
 
 <br>
 
 <a id="node-3p6bzh6"></a>
 
-###### Khái niệm tích có hướng
+###### Cross product — definition via symbolic determinant
+<sub>Tích có hướng — định nghĩa qua định thức hình thức</sub>
 
 <p align="center"><kbd><img src="assets/w6tbr19uwl9.png" width="80%"></kbd></p>
 
@@ -392,13 +455,17 @@
 
 <a id="node-g69m6zs"></a>
 
+###### Cross product — determinant formula by components
+<sub>Tích có hướng — công thức định thức theo toạ độ</sub>
+
 <p align="center"><kbd><img src="assets/1fizljlabrji.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-qv843wh"></a>
 
-###### Ứng dụng tích có hướng
+###### Cross product — geometric properties and direction
+<sub>Tích có hướng — tính chất hình học và phương hướng</sub>
 
 <p align="center"><kbd><img src="assets/ks96b85u8o.png" width="80%"></kbd></p>
 
@@ -421,7 +488,8 @@
 
 <a id="node-wdjdkyd"></a>
 
-###### Tích vectơ i và j
+###### Unit vectors cross product — example: computing i × j
+<sub>Tích vectơ đơn vị — ví dụ: tính tích i × j</sub>
 
 <p align="center"><kbd><img src="assets/rv2cx5zsu.png" width="80%"></kbd></p>
 
@@ -438,7 +506,8 @@
 
 <a id="node-gqp6baa"></a>
 
-###### Phép nhân vectơ đơn vị
+###### Unit vectors cross product — algebraic verification of i × j = k
+<sub>Tích vectơ đơn vị — kiểm chứng đại số i × j = k</sub>
 
 <p align="center"><kbd><img src="assets/585zwjsoioe.png" width="80%"></kbd></p>
 
@@ -450,7 +519,8 @@
 
 <a id="node-7shmm0y"></a>
 
-###### Hình học tích hỗn tạp
+###### Triple product — geometric interpretation of volume
+<sub>Tích hỗn tạp — góc nhìn hình học về thể tích</sub>
 
 <p align="center"><kbd><img src="assets/9u0psyt5z9l.png" width="80%"></kbd></p>
 
@@ -520,17 +590,26 @@
 
 <a id="node-nljzcgy"></a>
 
+###### Triple product — base area and projection height
+<sub>Tích hỗn tạp — diện tích đáy và chiều cao hình chiếu</sub>
+
 <p align="center"><kbd><img src="assets/hpwzb53lyeh.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-dhymles"></a>
 
+###### Triple product — equating A · (B × C) to volume
+<sub>Tích hỗn tạp — biểu thức A · (B × C) cho thể tích</sub>
+
 <p align="center"><kbd><img src="assets/c9332esftu.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-bwdmfkz"></a>
+
+###### Triple product — equivalence with 3x3 determinant
+<sub>Tích hỗn tạp — tính tương đương với định thức 3x3</sub>
 
 <p align="center"><kbd><img src="assets/chpno52y018.png" width="80%"></kbd></p>
 
