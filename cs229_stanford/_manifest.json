@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1798597538957,
+  "publishedAt": 1798598118451,
   "sections": [
     {
       "title": "📋 Overview",
@@ -38,7 +38,7 @@
   "videos": [
     {
       "id": "9O2CBbR0PUU",
-      "title": "Làm sao suy ra hồi quy softmax từ GLM?",
+      "title": "Tự học CS229 (3, P3): Làm sao suy ra hồi quy softmax từ GLM?",
       "uploadedAt": 1798595214146,
       "at": [
         "Section 3.2.3 Softmax Regression",
