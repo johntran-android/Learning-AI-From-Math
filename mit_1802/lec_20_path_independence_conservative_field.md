@@ -3,11 +3,74 @@
 📊 **Progress:** `38` Notes | `43` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**38 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 38 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Example — Line integral along a closed curve** · Ví dụ — Tích phân đường trên đường cong khép kín |
+| 1 | [Closed path example — review of line integrals and work](#node-opgvuk4)<br><sub>Ví dụ đường cong kín — ôn tập tích phân đường và công</sub> |
+| 2 | [Closed path example — problem setup with vector field F](#node-p4ntfxs)<br><sub>Ví dụ đường cong kín — thiết lập bài toán với trường vector F</sub> |
+| 3 | [Closed path example — geometric description of boundary C](#node-yn21c3i)<br><sub>Ví dụ đường cong kín — mô tả hình học của biên C</sub> |
+| 4 | [Closed path example — expanding dot product into differential form](#node-k0h00k7)<br><sub>Ví dụ đường cong kín — khai triển tích vô hướng sang dạng vi phân</sub> |
+| 5 | [Closed path example — evaluating integral along segment C1](#node-7zr3y7w)<br><sub>Ví dụ đường cong kín — tính tích phân dọc theo đoạn C1</sub> |
+| 6 | [Closed path example — polar parameterization of circular arc C2](#node-85pbdnh)<br><sub>Ví dụ đường cong kín — tham số hóa cực cung tròn C2</sub> |
+| 7 | [Closed path example — evaluating integral along circular arc C2](#node-segptq5)<br><sub>Ví dụ đường cong kín — tính tích phân dọc theo cung tròn C2</sub> |
+| 8 | [Closed path example — setting up parameterization for segment C3](#node-4mj36ad)<br><sub>Ví dụ đường cong kín — thiết lập tham số hóa cho đoạn C3</sub> |
+| 9 | [Closed path example — linear parameterization option for C3](#node-svwcpwc)<br><sub>Ví dụ đường cong kín — lựa chọn tham số tuyến tính cho C3</sub> |
+| 10 | [Closed path example — evaluating integral along segment C3](#node-t8qpem7)<br><sub>Ví dụ đường cong kín — tính tích phân dọc theo đoạn C3</sub> |
+| 11 | [Closed path example — total work along the closed loop](#node-nrklfbq)<br><sub>Ví dụ đường cong kín — tổng công dọc theo đường cong kín</sub> |
+| | **Fundamental Theorem for line integrals — Statement** · Định lý cơ bản cho tích phân đường — Phát biểu |
+| 12 | [FTC for line integrals — definition of gradient fields and potential](#node-sq7p67j)<br><sub>Định lý cơ bản tích phân đường — định nghĩa trường gradient và thế</sub> |
+| 13 | [FTC for line integrals — sign convention compared with physics](#node-7cniuup)<br><sub>Định lý cơ bản tích phân đường — quy ước dấu so với vật lý</sub> |
+| 14 | [FTC for line integrals — motivation for simplifying work calculations](#node-iuy9k7b)<br><sub>Định lý cơ bản tích phân đường — động lực đơn giản hóa việc tính công</sub> |
+| 15 | [FTC for line integrals — analogy with single-variable FTC](#node-9wqjzi6)<br><sub>Định lý cơ bản tích phân đường — tương tự với định lý cơ bản 1 biến</sub> |
+| 16 | [FTC for line integrals — statement of the theorem](#node-cyrkkmj)<br><sub>Định lý cơ bản tích phân đường — phát biểu định lý</sub> |
+| | **Fundamental Theorem for line integrals — Proof** · Định lý cơ bản cho tích phân đường — Chứng minh |
+| 17 | [FTC proof — restriction to gradient vector fields](#node-pal7ksy)<br><sub>Chứng minh định lý cơ bản — điều kiện áp dụng cho trường gradient</sub> |
+| 18 | [FTC proof — differential interpretation via total differential df](#node-r1pj9ta)<br><sub>Chứng minh định lý cơ bản — diễn giải qua vi phân toàn phần df</sub> |
+| 19 | [FTC proof — heuristic derivation using antiderivatives](#node-tx38h3v)<br><sub>Chứng minh định lý cơ bản — diễn giải trực quan dùng nguyên hàm</sub> |
+| 20 | [FTC proof (1/4): parameterizing path C by t](#node-hbgee44)<br><sub>Chứng minh định lý cơ bản (1/4): tham số hóa đường C theo t</sub> |
+| 21 | [FTC proof (2/4): rewriting integrand using the chain rule](#node-7hei77e)<br><sub>Chứng minh định lý cơ bản (2/4): đổi biểu thức dưới dấu tích phân</sub> |
+| 22 | [FTC proof (3/4): applying single-variable FTC to df/dt](#node-vxwk4nw)<br><sub>Chứng minh định lý cơ bản (3/4): áp dụng định lý cơ bản cho df/dt</sub> |
+| 23 | [FTC proof (4/4): evaluating potential at endpoints](#node-nbx9ftf)<br><sub>Chứng minh định lý cơ bản (4/4): tính giá trị thế năng tại mút</sub> |
+| | **Revisiting the example — Gradient fields and level curves** · Xem lại ví dụ — Trường gradient và đường mức |
+| 24 | [Potential function example — finding potential f for F = y, x](#node-1kkqrnj)<br><sub>Ví dụ hàm thế — tìm hàm thế f cho trường F = y, x</sub> |
+| 25 | [Potential function example — evaluating line integrals via level curves](#node-vxdb61u)<br><sub>Ví dụ hàm thế — tính tích phân đường qua các đường mức</sub> |
+| 26 | [Potential function example — closed curve integral from identical endpoints](#node-fnnb2bk)<br><sub>Ví dụ hàm thế — tích phân trên đường khép kín từ hai đầu mút trùng nhau</sub> |
+| 27 | [Potential function example — physical examples of gradient fields](#node-1jqzlsp)<br><sub>Ví dụ hàm thế — các ví dụ vật lý về trường gradient</sub> |
+| 28 | [Potential function example — reminder on applicability conditions](#node-se8346f)<br><sub>Ví dụ hàm thế — lưu ý về điều kiện áp dụng</sub> |
+| | **Path independence and conservative fields** · Tính độc lập đường đi và trường bảo toàn |
+| 29 | [Path independence — definition and endpoint dependence](#node-6s9is6p)<br><sub>Độc lập đường đi — định nghĩa và sự phụ thuộc điểm mút</sub> |
+| 30 | [Path independence — conservative fields and closed loops](#node-w0jecn7)<br><sub>Độc lập đường đi — trường bảo toàn và chu trình kín</sub> |
+| 31 | [Path independence — proof of vanishing closed loop integral](#node-4bjvrph)<br><sub>Độc lập đường đi — chứng minh tích phân vòng tròn triệt tiêu</sub> |
+| 32 | [Path independence — counterexample: non-conservative rotational field](#node-h2k7du7)<br><sub>Độc lập đường đi — phản ví dụ: trường quay không bảo toàn</sub> |
+| 33 | [Path independence — inseparable nature of conservative properties](#node-bhpmpqp)<br><sub>Độc lập đường đi — tính không thể tách rời của các tính chất</sub> |
+| | **Equivalent properties of conservative fields** · Các tính chất tương đương của trường bảo toàn |
+| 34 | [Conservative field criteria — physical force and potential energy](#node-5nlyqfr)<br><sub>Tiêu chuẩn trường bảo toàn — lực trong vật lý và thế năng</sub> |
+| 35 | [Conservative field criteria — physical law of conservation of energy](#node-qxt19w1)<br><sub>Tiêu chuẩn trường bảo toàn — định luật bảo toàn năng lượng trong vật lý</sub> |
+| 36 | [Conservative field criteria — equivalence of loop and path independence](#node-ix217jj)<br><sub>Tiêu chuẩn trường bảo toàn — tính tương đương giữa vòng kín và đường đi</sub> |
+| 37 | [Conservative field criteria — three equivalent characterizations](#node-bazzddt)<br><sub>Tiêu chuẩn trường bảo toàn — ba điều kiện tương đương</sub> |
+| 38 | [Conservative field criteria — exact differentials and component form](#node-c8k8nm4)<br><sub>Tiêu chuẩn trường bảo toàn — vi phân toàn phần và dạng thành phần</sub> |
+
+</details>
+
+---
+
 <a id="node-cy4gq06"></a>
 
 <br>
 
 <a id="node-opgvuk4"></a>
+
+## Closed path example — review of line integrals and work
+<sub>Ví dụ đường cong kín — ôn tập tích phân đường và công</sub>
 
 <p align="center"><kbd><img src="assets/s01s6jntwn.png" width="80%"></kbd></p>
 
@@ -37,6 +100,9 @@
 
 <a id="node-p4ntfxs"></a>
 
+### Closed path example — problem setup with vector field F
+<sub>Ví dụ đường cong kín — thiết lập bài toán với trường vector F</sub>
+
 <p align="center"><kbd><img src="assets/xgxtwzlfejl.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -47,6 +113,9 @@
 <br>
 
 <a id="node-yn21c3i"></a>
+
+#### Closed path example — geometric description of boundary C
+<sub>Ví dụ đường cong kín — mô tả hình học của biên C</sub>
 
 <p align="center"><kbd><img src="assets/r580ngpotb9.png" width="80%"></kbd></p>
 
@@ -60,6 +129,9 @@
 
 <a id="node-k0h00k7"></a>
 
+##### Closed path example — expanding dot product into differential form
+<sub>Ví dụ đường cong kín — khai triển tích vô hướng sang dạng vi phân</sub>
+
 <p align="center"><kbd><img src="assets/5qp9czmgrdb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -71,11 +143,14 @@
 >
 > Vậy nên ta sẽ cần tính tích phân của ydx +xdy trên các c_i khác nhau
 
-**🔗 See also:** [linked note](./lec_19_vector_fields.md#node-951vhyr)
+**🔗 See also:** [Differential form — representation as M dx + N dy](./lec_19_vector_fields.md#node-951vhyr)
 
 <br>
 
 <a id="node-7zr3y7w"></a>
+
+###### Closed path example — evaluating integral along segment C1
+<sub>Ví dụ đường cong kín — tính tích phân dọc theo đoạn C1</sub>
 
 <p align="center"><kbd><img src="assets/jip4dl6617g.png" width="80%"></kbd></p>
 
@@ -102,6 +177,9 @@
 
 <a id="node-85pbdnh"></a>
 
+###### Closed path example — polar parameterization of circular arc C2
+<sub>Ví dụ đường cong kín — tham số hóa cực cung tròn C2</sub>
+
 <p align="center"><kbd><img src="assets/ocveym4f7d.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/iohihz78m5s.png" width="80%"></kbd></p>
@@ -119,6 +197,9 @@
 <br>
 
 <a id="node-segptq5"></a>
+
+###### Closed path example — evaluating integral along circular arc C2
+<sub>Ví dụ đường cong kín — tính tích phân dọc theo cung tròn C2</sub>
 
 <p align="center"><kbd><img src="assets/8wnmco6wtvy.png" width="80%"></kbd></p>
 
@@ -138,6 +219,9 @@
 
 <a id="node-4mj36ad"></a>
 
+###### Closed path example — setting up parameterization for segment C3
+<sub>Ví dụ đường cong kín — thiết lập tham số hóa cho đoạn C3</sub>
+
 <p align="center"><kbd><img src="assets/k56w6r5ec79.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -150,6 +234,9 @@
 <br>
 
 <a id="node-svwcpwc"></a>
+
+###### Closed path example — linear parameterization option for C3
+<sub>Ví dụ đường cong kín — lựa chọn tham số tuyến tính cho C3</sub>
 
 <p align="center"><kbd><img src="assets/8v5tph48uz6.png" width="80%"></kbd></p>
 
@@ -166,6 +253,9 @@
 <br>
 
 <a id="node-t8qpem7"></a>
+
+###### Closed path example — evaluating integral along segment C3
+<sub>Ví dụ đường cong kín — tính tích phân dọc theo đoạn C3</sub>
 
 <p align="center"><kbd><img src="assets/l0oxs87vpk9.png" width="80%"></kbd></p>
 
@@ -198,6 +288,9 @@
 
 <a id="node-nrklfbq"></a>
 
+###### Closed path example — total work along the closed loop
+<sub>Ví dụ đường cong kín — tổng công dọc theo đường cong kín</sub>
+
 <p align="center"><kbd><img src="assets/f5bajmw38v.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -207,6 +300,9 @@
 <br>
 
 <a id="node-sq7p67j"></a>
+
+###### FTC for line integrals — definition of gradient fields and potential
+<sub>Định lý cơ bản tích phân đường — định nghĩa trường gradient và thế</sub>
 
 <p align="center"><kbd><img src="assets/l67cxesc38.png" width="80%"></kbd></p>
 
@@ -246,6 +342,9 @@
 
 <a id="node-7cniuup"></a>
 
+###### FTC for line integrals — sign convention compared with physics
+<sub>Định lý cơ bản tích phân đường — quy ước dấu so với vật lý</sub>
+
 <p align="center"><kbd><img src="assets/y29xxtwwms9.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -258,6 +357,9 @@
 
 <a id="node-iuy9k7b"></a>
 
+###### FTC for line integrals — motivation for simplifying work calculations
+<sub>Định lý cơ bản tích phân đường — động lực đơn giản hóa việc tính công</sub>
+
 <p align="center"><kbd><img src="assets/w2aiqp7neip.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -268,6 +370,9 @@
 <br>
 
 <a id="node-9wqjzi6"></a>
+
+###### FTC for line integrals — analogy with single-variable FTC
+<sub>Định lý cơ bản tích phân đường — tương tự với định lý cơ bản 1 biến</sub>
 
 <p align="center"><kbd><img src="assets/cvc8el4d1j8.png" width="80%"></kbd></p>
 
@@ -306,6 +411,9 @@
 
 <a id="node-cyrkkmj"></a>
 
+###### FTC for line integrals — statement of the theorem
+<sub>Định lý cơ bản tích phân đường — phát biểu định lý</sub>
+
 <p align="center"><kbd><img src="assets/3i7ao65r9cu.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -322,7 +430,8 @@
 
 <a id="node-pal7ksy"></a>
 
-###### Line Integrals and Conservative Fields
+###### FTC proof — restriction to gradient vector fields
+<sub>Chứng minh định lý cơ bản — điều kiện áp dụng cho trường gradient</sub>
 
 <p align="center"><kbd><img src="assets/gpy78xwcm2c.png" width="80%"></kbd></p>
 
@@ -339,6 +448,9 @@
 <br>
 
 <a id="node-r1pj9ta"></a>
+
+###### FTC proof — differential interpretation via total differential df
+<sub>Chứng minh định lý cơ bản — diễn giải qua vi phân toàn phần df</sub>
 
 <p align="center"><kbd><img src="assets/on1rx1v50y.png" width="80%"></kbd></p>
 
@@ -363,6 +475,9 @@
 
 <a id="node-tx38h3v"></a>
 
+###### FTC proof — heuristic derivation using antiderivatives
+<sub>Chứng minh định lý cơ bản — diễn giải trực quan dùng nguyên hàm</sub>
+
 <p align="center"><kbd><img src="assets/i78nraypis.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -382,6 +497,9 @@
 
 <a id="node-hbgee44"></a>
 
+###### FTC proof (1/4): parameterizing path C by t
+<sub>Chứng minh định lý cơ bản (1/4): tham số hóa đường C theo t</sub>
+
 <p align="center"><kbd><img src="assets/z54xz3hgo2o.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -391,6 +509,9 @@
 <br>
 
 <a id="node-7hei77e"></a>
+
+###### FTC proof (2/4): rewriting integrand using the chain rule
+<sub>Chứng minh định lý cơ bản (2/4): đổi biểu thức dưới dấu tích phân</sub>
 
 <p align="center"><kbd><img src="assets/eitwaze47d9.png" width="80%"></kbd></p>
 
@@ -419,11 +540,14 @@
 > Thế thì đây ta nhận ra chính là CHAIN-RULE, để f_x × dx/dt +
 > f_y × dy/dt chính RATE OF CHANGE CỦA F ĐỐI VỚI T: df/dt
 
-**🔗 See also:** [linked note](./lec_11_differentials_chain_rule.md#node-kyannpv)
+**🔗 See also:** [Differentials — motivation: implicit differentiation via differentials](./lec_11_differentials_chain_rule.md#node-kyannpv)
 
 <br>
 
 <a id="node-vxwk4nw"></a>
+
+###### FTC proof (3/4): applying single-variable FTC to df/dt
+<sub>Chứng minh định lý cơ bản (3/4): áp dụng định lý cơ bản cho df/dt</sub>
 
 <p align="center"><kbd><img src="assets/7v9aooblz7t.png" width="80%"></kbd></p>
 
@@ -441,6 +565,9 @@
 <br>
 
 <a id="node-nbx9ftf"></a>
+
+###### FTC proof (4/4): evaluating potential at endpoints
+<sub>Chứng minh định lý cơ bản (4/4): tính giá trị thế năng tại mút</sub>
 
 <p align="center"><kbd><img src="assets/hzsuadlto7k.png" width="80%"></kbd></p>
 
@@ -460,6 +587,9 @@
 <br>
 
 <a id="node-1kkqrnj"></a>
+
+###### Potential function example — finding potential f for F = y, x
+<sub>Ví dụ hàm thế — tìm hàm thế f cho trường F = y, x</sub>
 
 <p align="center"><kbd><img src="assets/27lf053h3y3.png" width="80%"></kbd></p>
 
@@ -481,7 +611,8 @@
 
 <a id="node-vxdb61u"></a>
 
-###### Gradient Field and Level Curves
+###### Potential function example — evaluating line integrals via level curves
+<sub>Ví dụ hàm thế — tính tích phân đường qua các đường mức</sub>
 
 <p align="center"><kbd><img src="assets/oizzl37dm19.png" width="80%"></kbd></p>
 
@@ -516,6 +647,9 @@
 
 <a id="node-fnnb2bk"></a>
 
+###### Potential function example — closed curve integral from identical endpoints
+<sub>Ví dụ hàm thế — tích phân trên đường khép kín từ hai đầu mút trùng nhau</sub>
+
 <p align="center"><kbd><img src="assets/lwpd2fmlcn.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -526,6 +660,9 @@
 <br>
 
 <a id="node-1jqzlsp"></a>
+
+###### Potential function example — physical examples of gradient fields
+<sub>Ví dụ hàm thế — các ví dụ vật lý về trường gradient</sub>
 
 <p align="center"><kbd><img src="assets/x0eqid7ex5e.png" width="80%"></kbd></p>
 
@@ -550,6 +687,9 @@
 
 <a id="node-se8346f"></a>
 
+###### Potential function example — reminder on applicability conditions
+<sub>Ví dụ hàm thế — lưu ý về điều kiện áp dụng</sub>
+
 <p align="center"><kbd><img src="assets/vbnre41d2s.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -564,6 +704,9 @@
 <br>
 
 <a id="node-6s9is6p"></a>
+
+###### Path independence — definition and endpoint dependence
+<sub>Độc lập đường đi — định nghĩa và sự phụ thuộc điểm mút</sub>
 
 <p align="center"><kbd><img src="assets/2koh70ceyye.png" width="80%"></kbd></p>
 
@@ -587,6 +730,9 @@
 <br>
 
 <a id="node-w0jecn7"></a>
+
+###### Path independence — conservative fields and closed loops
+<sub>Độc lập đường đi — trường bảo toàn và chu trình kín</sub>
 
 <p align="center"><kbd><img src="assets/shsrhlbbjka.png" width="80%"></kbd></p>
 
@@ -621,6 +767,9 @@
 
 <a id="node-4bjvrph"></a>
 
+###### Path independence — proof of vanishing closed loop integral
+<sub>Độc lập đường đi — chứng minh tích phân vòng tròn triệt tiêu</sub>
+
 <p align="center"><kbd><img src="assets/au63ilrfaq6.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -630,6 +779,9 @@
 <br>
 
 <a id="node-h2k7du7"></a>
+
+###### Path independence — counterexample: non-conservative rotational field
+<sub>Độc lập đường đi — phản ví dụ: trường quay không bảo toàn</sub>
 
 <p align="center"><kbd><img src="assets/1gt7q6m422z.png" width="80%"></kbd></p>
 
@@ -659,6 +811,9 @@
 
 <a id="node-bhpmpqp"></a>
 
+###### Path independence — inseparable nature of conservative properties
+<sub>Độc lập đường đi — tính không thể tách rời của các tính chất</sub>
+
 <p align="center"><kbd><img src="assets/wrlsv0kohf.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -678,7 +833,8 @@
 
 <a id="node-5nlyqfr"></a>
 
-###### Force as Gradient of Potential
+###### Conservative field criteria — physical force and potential energy
+<sub>Tiêu chuẩn trường bảo toàn — lực trong vật lý và thế năng</sub>
 
 <p align="center"><kbd><img src="assets/ewlotvfbkl.png" width="80%"></kbd></p>
 
@@ -711,6 +867,9 @@
 
 <a id="node-qxt19w1"></a>
 
+###### Conservative field criteria — physical law of conservation of energy
+<sub>Tiêu chuẩn trường bảo toàn — định luật bảo toàn năng lượng trong vật lý</sub>
+
 <p align="center"><kbd><img src="assets/51fy9nfx5m7.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -721,6 +880,9 @@
 <br>
 
 <a id="node-ix217jj"></a>
+
+###### Conservative field criteria — equivalence of loop and path independence
+<sub>Tiêu chuẩn trường bảo toàn — tính tương đương giữa vòng kín và đường đi</sub>
 
 <p align="center"><kbd><img src="assets/6dc5gaebyt7.png" width="80%"></kbd></p>
 
@@ -764,6 +926,9 @@
 
 <a id="node-bazzddt"></a>
 
+###### Conservative field criteria — three equivalent characterizations
+<sub>Tiêu chuẩn trường bảo toàn — ba điều kiện tương đương</sub>
+
 <p align="center"><kbd><img src="assets/3had4karzbp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -779,6 +944,9 @@
 <br>
 
 <a id="node-c8k8nm4"></a>
+
+###### Conservative field criteria — exact differentials and component form
+<sub>Tiêu chuẩn trường bảo toàn — vi phân toàn phần và dạng thành phần</sub>
 
 <p align="center"><kbd><img src="assets/e75tlxvy8ut.png" width="80%"></kbd></p>
 
