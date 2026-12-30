@@ -1,13 +1,73 @@
 # Lec 18: Change Of Variables
 
-📊 **Progress:** `33` Notes | `36` Screenshots
+📊 **Progress:** `34` Notes | `36` Screenshots | `7` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**35 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 35 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Motivation and example 1 — Area of an ellipse** · Động lực và ví dụ 1 — Diện tích hình elip |
+| 1 | [Area of ellipse — problem setup and equation](#node-txxjkmw)<br><sub>Diện tích elip — đặt bài toán và phương trình</sub> |
+| 2 | [Area of ellipse — substituting u = x/a and v = y/b](#node-mj0q8sz)<br><sub>Diện tích elip — đổi biến u = x/a và v = y/b</sub> |
+| 3 | [Area of ellipse — computing area of unit circle](#node-e7nj63h)<br><sub>Diện tích elip — tính diện tích hình tròn đơn vị</sub> |
+| | **Linear change of variables and area scaling** · Đổi biến tuyến tính và tỉ lệ co giãn diện tích |
+| 4 | [Linear transformation — motivation and area scaling factor](#node-05ewj8j)<br><sub>Biến đổi tuyến tính — động lực và hệ số co giãn diện tích</sub> |
+| 5 | [Linear transformation — geometry: rectangle maps to parallelogram](#node-c0n1gwy)<br><sub>Biến đổi tuyến tính — hình học: hình chữ nhật thành hình bình hành</sub> |
+| 6 | [Linear transformation — position independence of area scaling](#node-5h338mi)<br><sub>Biến đổi tuyến tính — tỉ lệ diện tích không phụ thuộc vị trí</sub> |
+| 7 | [Linear transformation — image of unit square](#node-9yl56i1)<br><sub>Biến đổi tuyến tính — ảnh của hình vuông đơn vị</sub> |
+| 8 | [Linear transformation — parallelogram area via 2x2 determinant](#node-x4fkrnp)<br><sub>Biến đổi tuyến tính — diện tích hình bình hành qua định thức</sub> |
+| 9 | [Linear transformation — uniform scaling factor of 5](#node-qujxq4h)<br><sub>Biến đổi tuyến tính — hệ số co giãn đồng nhất bằng 5</sub> |
+| 10 | [Linear transformation — substituting dx dy with (1/5) du dv](#node-20ozabr)<br><sub>Biến đổi tuyến tính — thay dx dy bằng (1/5) du dv</sub> |
+| | **General transformations — Linear approximation and area factor** · Biến đổi tổng quát — Xấp xỉ tuyến tính và tỉ lệ diện tích |
+| 11 | [General transformation — linear approximation using partial derivatives](#node-rqd8oib)<br><sub>Biến đổi tổng quát — xấp xỉ tuyến tính dùng đạo hàm riêng</sub> |
+| 12 | [General transformation — local dependence of scaling factor](#node-jixeuxa)<br><sub>Biến đổi tổng quát — sự phụ thuộc cục bộ của hệ số co giãn</sub> |
+| 13 | [General transformation — determinant as area scaling factor](#node-gqfi34x)<br><sub>Biến đổi tổng quát — định thức là hệ số co giãn diện tích</sub> |
+| 14 | [General transformation — transformation of basis edge vectors](#node-0jb0hwz)<br><sub>Biến đổi tổng quát — biến đổi các vector cạnh cơ sở</sub> |
+| 15 | [General transformation — continuation of area derivation](#node-1ag0xsj)<br><sub>Biến đổi tổng quát — tiếp tục phép dẫn xuất diện tích</sub> |
+| 16 | [General transformation — area ratio equals determinant of matrix](#node-nmh8hj9)<br><sub>Biến đổi tổng quát — tỉ lệ diện tích bằng định thức ma trận</sub> |
+| 17 | [General transformation — summary of relation between dx dy and du dv](#node-bcpr8kd)<br><sub>Biến đổi tổng quát — tổng kết mối liên hệ giữa dx dy và du dv</sub> |
+| | **The Jacobian determinant** · Định thức Jacobian |
+| 18 | [Jacobian — definition and notation of Jacobian matrix](#node-b6qw1su)<br><sub>Jacobian — định nghĩa và ký hiệu ma trận Jacobian</sub> |
+| 19 | [Jacobian — absolute value of Jacobian in area elements](#node-31vosv7)<br><sub>Jacobian — trị tuyệt đối của Jacobian trong phần tử diện tích</sub> |
+| 20 | [Jacobian — clarifying notation: matrix vs determinant](#node-xj8shj6)<br><sub>Jacobian — phân biệt ký hiệu: ma trận và định thức</sub> |
+| | **Jacobian in polar coordinates and inverse property** · Jacobian trong tọa độ cực và tính chất nghịch đảo |
+| 21 | [Polar coordinates & inverse — recalling polar area element r dr dtheta](#node-0sfg1q7)<br><sub>Tọa độ cực và nghịch đảo — nhắc lại phần tử diện tích r dr dtheta</sub> |
+| 22 | [Polar coordinates & inverse — deriving r via Jacobian determinant](#node-0tdkvht)<br><sub>Tọa độ cực và nghịch đảo — dẫn xuất r qua định thức Jacobian</sub> |
+| 23 | [Polar coordinates & inverse — conclusion: dx dy = r dr dtheta](#node-l52ex83)<br><sub>Tọa độ cực và nghịch đảo — kết luận: dx dy = r dr dtheta</sub> |
+| 24 | [Polar coordinates & inverse — inverse property of Jacobians](#node-aejy7q1)<br><sub>Tọa độ cực và nghịch đảo — tính chất nghịch đảo của Jacobian</sub> |
+| 25 | [Polar coordinates & inverse — using reciprocal Jacobian and non-constant factor](#node-ye92fwr)<br><sub>Tọa độ cực và nghịch đảo — dùng nghịch đảo Jacobian và hệ số biến thiên</sub> |
+| | **Example — Change of variables with u = x, v = xy** · Ví dụ — Đổi biến với u = x, v = xy |
+| 26 | [Integral example (u=x, v=xy) — problem statement and motives](#node-9hkul8n)<br><sub>Ví dụ tích phân (u=x, v=xy) — đề bài và mục đích đổi biến</sub> |
+| 27 | [Integral example (u=x, v=xy) — step 1: computing Jacobian](#node-ks1morg)<br><sub>Ví dụ tích phân (u=x, v=xy) — bước 1: tính Jacobian</sub> |
+| 28 | [Integral example (u=x, v=xy) — step 2: rewriting the integrand](#node-s5d815o)<br><sub>Ví dụ tích phân (u=x, v=xy) — bước 2: biểu diễn hàm dưới tích phân</sub> |
+| 29 | [Integral example (u=x, v=xy) — form of the new integral](#node-gktt8fd)<br><sub>Ví dụ tích phân (u=x, v=xy) — dạng của tích phân mới</sub> |
+| 30 | [Integral example (u=x, v=xy) — method 1: fixing v as constant](#node-k94gaqp)<br><sub>Ví dụ tích phân (u=x, v=xy) — cách 1: cố định v là hằng số</sub> |
+| 31 | [Integral example (u=x, v=xy) — level curves of v as hyperbolas](#node-257ujwa)<br><sub>Ví dụ tích phân (u=x, v=xy) — đường mức của v là các hypebol</sub> |
+| 32 | [Integral example (u=x, v=xy) — determining inner lower bound u = v](#node-1d5wq90)<br><sub>Ví dụ tích phân (u=x, v=xy) — xác định cận dưới tích phân trong u = v</sub> |
+| 33 | [Integral example (u=x, v=xy) — determining inner upper bound u = 1](#node-mcl3p4h)<br><sub>Ví dụ tích phân (u=x, v=xy) — xác định cận trên tích phân trong u = 1</sub> |
+| 34 | [Integral example (u=x, v=xy) — determining outer bounds for v](#node-0d06mqr)<br><sub>Ví dụ tích phân (u=x, v=xy) — xác định cận tích phân ngoài cho v</sub> |
+| 35 | [Integral example (u=x, v=xy) — method 2: mapping boundary curves](#node-c26717t)<br><sub>Ví dụ tích phân (u=x, v=xy) — cách 2: ánh xạ các đường biên</sub> |
+
+</details>
+
+---
+
 <a id="node-plxeww9"></a>
 
 <br>
 
 <a id="node-txxjkmw"></a>
+
+## Area of ellipse — problem setup and equation
+<sub>Diện tích elip — đặt bài toán và phương trình</sub>
 
 <p align="center"><kbd><img src="assets/351z3hrdn0a.png" width="80%"></kbd></p>
 
@@ -25,6 +85,9 @@
 <br>
 
 <a id="node-mj0q8sz"></a>
+
+### Area of ellipse — substituting u = x/a and v = y/b
+<sub>Diện tích elip — đổi biến u = x/a và v = y/b</sub>
 
 <p align="center"><kbd><img src="assets/qj2a5lbyic.png" width="80%"></kbd></p>
 
@@ -75,6 +138,9 @@
 
 <a id="node-e7nj63h"></a>
 
+#### Area of ellipse — computing area of unit circle
+<sub>Diện tích elip — tính diện tích hình tròn đơn vị</sub>
+
 <p align="center"><kbd><img src="assets/56aspe3pfyi.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -103,6 +169,9 @@
 
 <a id="node-05ewj8j"></a>
 
+##### Linear transformation — motivation and area scaling factor
+<sub>Biến đổi tuyến tính — động lực và hệ số co giãn diện tích</sub>
+
 <p align="center"><kbd><img src="assets/ftxg4domdfb.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/8yhyprl91p6.png" width="80%"></kbd></p>
@@ -126,6 +195,9 @@
 <br>
 
 <a id="node-c0n1gwy"></a>
+
+###### Linear transformation — geometry: rectangle maps to parallelogram
+<sub>Biến đổi tuyến tính — hình học: hình chữ nhật thành hình bình hành</sub>
 
 <p align="center"><kbd><img src="assets/r3lj6r9447.png" width="80%"></kbd></p>
 
@@ -173,6 +245,9 @@
 
 <a id="node-5h338mi"></a>
 
+###### Linear transformation — position independence of area scaling
+<sub>Biến đổi tuyến tính — tỉ lệ diện tích không phụ thuộc vị trí</sub>
+
 <p align="center"><kbd><img src="assets/q1kafvwdha.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -190,6 +265,9 @@
 <br>
 
 <a id="node-9yl56i1"></a>
+
+###### Linear transformation — image of unit square
+<sub>Biến đổi tuyến tính — ảnh của hình vuông đơn vị</sub>
 
 <p align="center"><kbd><img src="assets/69owyb5b47a.png" width="80%"></kbd></p>
 
@@ -212,6 +290,9 @@
 
 <a id="node-x4fkrnp"></a>
 
+###### Linear transformation — parallelogram area via 2x2 determinant
+<sub>Biến đổi tuyến tính — diện tích hình bình hành qua định thức</sub>
+
 <p align="center"><kbd><img src="assets/06shs0uhlo5t.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -220,11 +301,14 @@
 > determinant của hai vector cạnh** của nó, ta lấy vector (-2, 1) và (3,
 > 1). Tính ra kết quả là 5
 
-**🔗 See also:** [Determinant và Diện tích Hình Bình Hành](./lec_2_determinant_cross_product.md#node-wc2svhz)
+**🔗 See also:** [2D determinant — definition and parallelogram area](./lec_2_determinant_cross_product.md#node-wc2svhz)
 
 <br>
 
 <a id="node-qujxq4h"></a>
+
+###### Linear transformation — uniform scaling factor of 5
+<sub>Biến đổi tuyến tính — hệ số co giãn đồng nhất bằng 5</sub>
 
 <p align="center"><kbd><img src="assets/u7pv0d1owgt.png" width="80%"></kbd></p>
 
@@ -235,6 +319,9 @@
 <br>
 
 <a id="node-20ozabr"></a>
+
+###### Linear transformation — substituting dx dy with (1/5) du dv
+<sub>Biến đổi tuyến tính — thay dx dy bằng (1/5) du dv</sub>
 
 <p align="center"><kbd><img src="assets/37xnbr044io.png" width="80%"></kbd></p>
 
@@ -247,9 +334,31 @@
 > Đương nhiên **function trong tích phân cũng theo u, v** và
 > **bound của integral** cũng vậy.
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+>
+> Ghi chú nắm rất chuẩn quy tắc đổi biến và diện tích vi phân trong tích phân kép, chỉ có một lỗi đánh máy nhỏ ở công thức liên hệ.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Do đó dudv = 5dxdv"*
+>
+> Lỗi gõ nhầm '5dxdv' thay vì '5dxdy'. Tuy nhiên vế sau bạn vẫn hiểu đúng bản chất là thay 'dxdy' bằng '(1/5)dudv'.
+>
+>
+> **✓ Strengths**
+> - Hiểu chính xác cách biến đổi vi phân diện tích dxdy sang (1/5)dudv khi chuyển đổi hệ tọa độ.
+> - Nhớ rõ việc phải chuyển đổi đồng thời cả hàm dưới dấu tích phân và cận tích phân sang biến mới (u, v).
+>
+> **💡 Deeper notes**
+> - Về mặt tổng quát, hệ số 5 ở đây chính là giá trị tuyệt đối của định thức Jacobian |J| = |∂(u,v)/∂(x,y)|, do đó dx dy = (1/|J|) du dv = (1/5) du dv.
+
 <br>
 
 <a id="node-rqd8oib"></a>
+
+###### General transformation — linear approximation using partial derivatives
+<sub>Biến đổi tổng quát — xấp xỉ tuyến tính dùng đạo hàm riêng</sub>
 
 <p align="center"><kbd><img src="assets/hq6hljmvkv9.png" width="80%"></kbd></p>
 
@@ -292,11 +401,14 @@
 >
 > [Δu, Δv] ≈ matrix [u_x, u_y; v_x, v_y] . [Δx, Δy]
 
-**🔗 See also:** [linked note](./lec_11_differentials_chain_rule.md#node-ibo13sv) · [Đại khái là ta \\*có thể thấy TẠI SAO SCALING FACTOR LÀ DET CỦA  MATRIX\\* \\*OF PARTIAL DERIVATIVE\\*  Từ điều ta có hồi nãy, vector <Δx, Δy> liên hệ với <Δu, Δv> thông matrix:   <Δu, Δv> ≈ matrix [u_x, u_y; v_x, v_y] . <Δx, Δy>  Thì cái này có nghĩa là: một vector <Δx, Δy> sẽ tương ứng với vector <Δu, Δv> = [u_x, u_y; v_x, v_y] . <Δx, Δy> khi đổi biến từ x,y sang u,v.  Do đó, vector <Δx, 0> (là cạnh vertical của hình vuông trong x,y coordinate) sẽ ứng với / trở thành vector Δx * <u_x, v_x>  + 0 * <u_y, v_y> (nhân <Δx, 0> với matrix [u_x, u_y; v_x, v_y] theo góc nhìn linear combination các matrix column) và bằng <Δx * u_x, Δx * v_x> hay \\*<u_x*Δx, v_x*Δx>\\*  Tương tự, vector <0, Δy> (là cạnh horizontal của hình vuông trong x,y coordinate) sẽ tương ứng vector 0 * <u_x, v_x>  + Δy * <u_y, v_y> = <Δy * u_y, Δy * v_y> hay \\*<u_y*Δy, v_y*Δy>\\*  Để rồi từ ΔA =\\* Δ*Δy\\*, transformed thành ΔA' =   = \\*determinant của hai vector <u_x*Δx, v_x*Δx> và <u_y*Δy, v_y*Δy>\\*   Đây là kiến thức đã học (theo link) rằng diện tích của hình bình hành tạo bởi hai vector a = <a1, a2> và b = <b1, b2> chính là determinant của hai vectors a1b2 - a2b1  Và ở đây nó bằng: u_x*Δx × v_y*Δy - u_y*Δy × v_x*Δx  = \\*(u_x × v_y - u_y × v_x)*Δx*Δy  Thế thì (u_x × v_y - u_y × v_x) CHÍNH LÀ DETERMINANT CỦA TRANSFORM MATRIX [u_x, u_y; v_x, v_y]\\*](#node-1ag0xsj)
+**🔗 See also:** [Total differential — definition: df = f_x dx + f_y dy + f_z dz](./lec_11_differentials_chain_rule.md#node-ibo13sv) · [General transformation — continuation of area derivation](#node-1ag0xsj)
 
 <br>
 
 <a id="node-jixeuxa"></a>
+
+###### General transformation — local dependence of scaling factor
+<sub>Biến đổi tổng quát — sự phụ thuộc cục bộ của hệ số co giãn</sub>
 
 <p align="center"><kbd><img src="assets/7npcstx8wmw.png" width="80%"></kbd></p>
 
@@ -313,9 +425,31 @@
 > khác nhau (nếu như chúng là các function theo x, y) khi đó **scaling
 > factor giữa ΔA và ΔA' sẽ khác nhau phụ thuộc x, y**
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+>
+> Ghi chú nắm rất chuẩn trực giác hình học: phép xấp xỉ tuyến tính biến hình chữ nhật thành hình bình hành và hệ số co giãn diện tích phụ thuộc cục bộ vào các đạo hàm riêng tại từng điểm (x, y). Có một lỗi gõ nhầm nhỏ (ghi nhầm Δt thay vì Δy).
+>
+> **🟡 Minor issues**
+>
+> **1.** *"theo Δx và Δt"*
+>
+> Lỗi gõ nhầm ký hiệu biến: trong bài toán biến đổi từ mặt phẳng (x, y) sang (u, v), hệ phương trình xấp xỉ là theo Δx và Δy, không phải Δt.
+>
+>
+> **✓ Strengths**
+> - Hiểu chính xác bản chất phép xấp xỉ tuyến tính cục bộ biến một hình chữ nhật nhỏ bên hệ tọa độ (x, y) thành một hình bình hành bên hệ (u, v).
+> - Nắm vững ý niệm rằng ma trận đạo hàm riêng biến thiên theo từng điểm (x, y), do đó hệ số co giãn diện tích (scaling factor) cũng mang tính cục bộ.
+>
+> **💡 Deeper notes**
+> - Hệ số co giãn diện tích cụ thể giữa hình bình hành và hình chữ nhật chính là trị tuyệt đối của định thức Jacobian: |det(J)| = |u_x v_y - u_y v_x|.
+
 <br>
 
 <a id="node-gqfi34x"></a>
+
+###### General transformation — determinant as area scaling factor
+<sub>Biến đổi tổng quát — định thức là hệ số co giãn diện tích</sub>
 
 <p align="center"><kbd><img src="assets/7phyxo4qcy7.png" width="80%"></kbd></p>
 
@@ -328,25 +462,78 @@
 > Quay lại sau, kết nối với 1806 về kiến
 > thức liên quan tới cái này
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **88/100** · ✓ Move on
+>
+> Ghi chú đã nắm đúng bản chất hình học quan trọng nhất của định thức: thể hiện mức độ co giãn diện tích qua phép biến đổi tuyến tính.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"DETERMINANT CỦA TRANSFORMATION MATRIX CHÍNH LÀ SCALING FACTOR CỦA AREA"*
+>
+> Chính xác hơn, hệ số tỉ lệ diện tích là giá trị tuyệt đối của định thức (|det|). Dấu âm của định thức (nếu có) thể hiện phép biến đổi làm đảo ngược hướng (orientation) của không gian.
+>
+>
+> **✓ Strengths**
+> - Nắm bắt chuẩn xác trực giác hình học then chốt mà giảng viên nhấn mạnh trong bài học đổi biến số.
+> - Chủ động liên hệ mở rộng kiến thức với môn Đại số tuyến tính (MIT 18.06).
+>
+> **💡 Deeper notes**
+> - Trong công thức đổi biến tích phân nhiều biến, thừa số Jacobian luôn được đặt trong dấu giá trị tuyệt đối (|det(J)|) do diện tích hoặc thể tích phần tử vi phân luôn không âm.
+
 <br>
 
 <a id="node-0jb0hwz"></a>
 
+###### General transformation — transformation of basis edge vectors
+<sub>Biến đổi tổng quát — biến đổi các vector cạnh cơ sở</sub>
+
 <p align="center"><kbd><img src="assets/z4tkq4xzsyq.png" width="80%"></kbd></p>
 
-**🔗 See also:** [Determinant và Diện tích Hình Bình Hành](./lec_2_determinant_cross_product.md#node-wc2svhz)
+> [!NOTE]
+> Đại khái là ta \\*có thể thấy TẠI SAO SCALING FACTOR LÀ DET CỦA MATRIX\\* \\*OF PARTIAL DERIVATIVE\\Từ điều ta có hồi nãy, vector &lt;Δx, Δy&gt; liên hệ với &lt;Δu, Δv&gt; thông matrix: &lt;Δu, Δv&gt; ≈ matrix \[u_x, u_y; v_x, v_y\] . &lt;Δx, Δy&gt;Thì cái này có nghĩa là: một vector &lt;Δx, Δy&gt; sẽ tương ứng với vector &lt;Δu, Δv&gt;= \[u_x, u_y; v_x, v_y\] . &lt;Δx, Δy&gt; khi đổi biến từ x,y sang u,[v.Do](http://v.Do) đó, vector &lt;Δx, 0&gt; (là cạnh vertical của hình vuông trong x,y coordinate) sẽứng với / trở thành vector Δx &lt;u_x, v_x&gt; + 0 &lt;u_y, v_y&gt; (nhân &lt;Δx, 0&gt; với matrix\[u_x, u_y; v_x, v_y\] theo góc nhìn linear combination các matrix column) và bằng&lt;Δx u_x, Δx v_x&gt; hay \\&lt;u_x*Δx, v_x*Δx&gt;\\Tương tự, vector &lt;0, Δy&gt; (là cạnh horizontal của hình vuông trong x,y coordinate)sẽ tương ứng vector 0 &lt;u_x, v_x&gt; + Δy &lt;u_y, v_y&gt; = &lt;Δy u_y, Δy v_y&gt;hay \\&lt;u_y*Δy, v_y*Δy&gt;\\Để rồi từ ΔA =\\ Δ*Δy\\*, transformed thành ΔA' = = \\determinant của hai vector &lt;u_xΔx, v_x*Δx&gt; và &lt;u_y*Δy, v_y*Δy&gt;\\\* Đây là kiến thức đã học (theo link) rằng diện tích của hình bình hành tạo bởihai vector a = &lt;a1, a2&gt; và b = &lt;b1, b2&gt; chính là determinant của hai vectorsa1b2 - a2b1Và ở đây nó bằng: u_x*Δx × v_y*Δy - u_y*Δy × v_x*Δx= \\*(u_x × v_y - u_y × v_x)ΔxΔyThế thì (u_x × v_y - u_y × v_x) CHÍNH LÀ DETERMINANT CỦA TRANSFORMMATRIX \[u_x, u_y; v_x, v_y\]\\*
+
+**🔗 See also:** [2D determinant — definition and parallelogram area](./lec_2_determinant_cross_product.md#node-wc2svhz)
 
 <br>
 
 <a id="node-1ag0xsj"></a>
 
-###### Đại khái là ta \\*có thể thấy TẠI SAO SCALING FACTOR LÀ DET CỦA  MATRIX\\* \\*OF PARTIAL DERIVATIVE\\*  Từ điều ta có hồi nãy, vector <Δx, Δy> liên hệ với <Δu, Δv> thông matrix:   <Δu, Δv> ≈ matrix [u_x, u_y; v_x, v_y] . <Δx, Δy>  Thì cái này có nghĩa là: một vector <Δx, Δy> sẽ tương ứng với vector <Δu, Δv> = [u_x, u_y; v_x, v_y] . <Δx, Δy> khi đổi biến từ x,y sang u,v.  Do đó, vector <Δx, 0> (là cạnh vertical của hình vuông trong x,y coordinate) sẽ ứng với / trở thành vector Δx * <u_x, v_x>  + 0 * <u_y, v_y> (nhân <Δx, 0> với matrix [u_x, u_y; v_x, v_y] theo góc nhìn linear combination các matrix column) và bằng <Δx * u_x, Δx * v_x> hay \\*<u_x*Δx, v_x*Δx>\\*  Tương tự, vector <0, Δy> (là cạnh horizontal của hình vuông trong x,y coordinate) sẽ tương ứng vector 0 * <u_x, v_x>  + Δy * <u_y, v_y> = <Δy * u_y, Δy * v_y> hay \\*<u_y*Δy, v_y*Δy>\\*  Để rồi từ ΔA =\\* Δ*Δy\\*, transformed thành ΔA' =   = \\*determinant của hai vector <u_x*Δx, v_x*Δx> và <u_y*Δy, v_y*Δy>\\*   Đây là kiến thức đã học (theo link) rằng diện tích của hình bình hành tạo bởi hai vector a = <a1, a2> và b = <b1, b2> chính là determinant của hai vectors a1b2 - a2b1  Và ở đây nó bằng: u_x*Δx × v_y*Δy - u_y*Δy × v_x*Δx  = \\*(u_x × v_y - u_y × v_x)*Δx*Δy  Thế thì (u_x × v_y - u_y × v_x) CHÍNH LÀ DETERMINANT CỦA TRANSFORM MATRIX [u_x, u_y; v_x, v_y]\\*
+###### General transformation — continuation of area derivation
+<sub>Biến đổi tổng quát — tiếp tục phép dẫn xuất diện tích</sub>
 
-**🔗 See also:** [linked note](#node-rqd8oib)
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+>
+> Ghi chú giải thích rất tốt và trực quan bản chất hình học của định thức Jacobian như một hệ số phóng đại diện tích vi phân. Có một vài điểm nhầm lẫn nhỏ về quy ước phương nằm ngang/thẳng đứng và cần lưu ý dấu giá trị tuyệt đối của định thức khi tính diện tích.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"vector <Δx, 0> (là cạnh vertical của hình vuông trong x,y coordinate)... Tương tự, vector <0, Δy> (là cạnh horizontal của hình vuông trong x,y coordinate)"*
+>
+> Có sự nhầm lẫn giữa hai trục: vector <Δx, 0> biến thiên dọc theo trục x nên là cạnh nằm ngang (horizontal), còn vector <0, Δy> biến thiên dọc theo trục y nên là cạnh thẳng đứng (vertical).
+>
+> **2.** *"Thế thì (u_x × v_y - u_y × v_x) CHÍNH LÀ DETERMINANT CỦA TRANSFORM MATRIX"*
+>
+> Về mặt diện tích, hệ số tỷ lệ diện tích phải là giá trị tuyệt đối của định thức |det(J)|, do diện tích luôn không âm, trong khi định thức Jacobian có thể mang dấu âm nếu phép biến đổi làm đổi hướng (orientation-reversing).
+>
+>
+> **✓ Strengths**
+> - Hiểu rõ bản chất phép biến đổi tuyến tính cục bộ tác động lên hai cạnh vi phân thông qua phép nhân ma trận.
+> - Kết nối chính xác công thức tính diện tích hình bình hành thông qua định thức của hai vector cột cấu thành.
+>
+> **💡 Deeper notes**
+> - Trong giải tích đa biến khi đổi biến tích phân, người ta dùng |det(J)| thay vì det(J) thuần túy để đảm bảo diện tích luôn mang dấu dương.
+> - Phép xấp xỉ ΔA' ≈ |det(J)| ΔA chỉ mang tính cục bộ (xấp xỉ vi phân bậc nhất) khi Δx, Δy tiến dần về 0.
+
+**🔗 See also:** [General transformation — linear approximation using partial derivatives](#node-rqd8oib)
 
 <br>
 
 <a id="node-nmh8hj9"></a>
+
+###### General transformation — area ratio equals determinant of matrix
+<sub>Biến đổi tổng quát — tỉ lệ diện tích bằng định thức ma trận</sub>
 
 <p align="center"><kbd><img src="assets/xre9a2tdwnk.png" width="80%"></kbd></p>
 
@@ -354,9 +541,31 @@
 > Từ đó ta thấy **determinant** của t**ransformation matrix** chính
 > là **scaling factor của diện tích**
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+>
+> Ghi chú nắm rất chính xác bản chất hình học cốt lõi của định thức ma trận Jacobian như là tỷ lệ thay đổi diện tích trong phép đổi biến.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"determinant của transformation matrix chính là scaling factor của diện tích"*
+>
+> Về mặt chuẩn xác, hệ số co giãn diện tích thực chất là giá trị tuyệt đối của định thức (|det|), vì diện tích luôn mang giá trị không âm. Dấu của định thức thể hiện việc phép biến đổi có bảo toàn hay đảo ngược hướng (orientation) của không gian.
+>
+>
+> **✓ Strengths**
+> - Hiểu đúng trực giác hình học quan trọng nhất của Jacobian/định thức ma trận chuyển đổi trong tích phân nhiều biến.
+>
+> **💡 Deeper notes**
+> - Trong phép đổi biến vi tích phân nhiều biến, ma trận chuyển đổi cục bộ này chính là ma trận Jacobian của các đạo hàm riêng.
+> - Khi det < 0, diện tích cục bộ vẫn giãn theo tỷ lệ |det|, nhưng thứ tự các trục/vectơ cơ sở bị đảo chiều (orientation-reversing).
+
 <br>
 
 <a id="node-bcpr8kd"></a>
+
+###### General transformation — summary of relation between dx dy and du dv
+<sub>Biến đổi tổng quát — tổng kết mối liên hệ giữa dx dy và du dv</sub>
 
 <p align="center"><kbd><img src="assets/rn2t95y9b3.png" width="80%"></kbd></p>
 
@@ -369,9 +578,30 @@
 > sẽ quy định bởi **DETERMINANT CỦA MATRIX CÁC PARTIAL
 > DERIVATIVES**
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+>
+> Ghi chú nắm rất chính xác kết luận cốt lõi từ bài giảng về vai trò của định thức ma trận đạo hàm riêng (Jacobian). Cần lưu ý bổ sung giá trị tuyệt đối khi tính toán diện tích thực tế.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"DETERMINANT CỦA MATRIX CÁC PARTIAL DERIVATIVES"*
+>
+> Trong hình học và tích phân đổi biến, hệ số co giãn vi phân diện tích thực chất là giá trị tuyệt đối của định thức (|det(J)|) để đảm bảo diện tích luôn dương.
+>
+>
+> **✓ Strengths**
+> - Nắm bắt chính xác bản chất của phép đổi biến nhiều biến là tỉ lệ diện tích được xác định thông qua định thức của ma trận Jacobi.
+>
+> **💡 Deeper notes**
+> - Cần chú ý chiều ánh xạ: nếu ánh xạ từ (x, y) sang (u, v) thì dudv = |det(J)| dxdy, còn khi đổi biến ngược lại từ (u, v) sang (x, y) ta sẽ dùng nghịch đảo hoặc ma trận đạo hàm riêng của x, y theo u, v.
+
 <br>
 
 <a id="node-b6qw1su"></a>
+
+###### Jacobian — definition and notation of Jacobian matrix
+<sub>Jacobian — định nghĩa và ký hiệu ma trận Jacobian</sub>
 
 <p align="center"><kbd><img src="assets/p4xbginjmta.png" width="80%"></kbd></p>
 
@@ -390,9 +620,34 @@
 > partial derivative của cái gì cả**, mà ta nên hiểu **nó liên quan đến
 > tỉ lệ giữa dxdy và dudv như vừa nói.**
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **85/100** · ✓ Move on
+>
+> Ghi chú nắm rất tốt ý nghĩa hình học và trực giác của Jacobian như một hệ số co giãn tỉ lệ diện tích giữa $dxdy$ và $dudv$. Cần lưu ý chính xác hơn về việc ký hiệu $J$ trong tích phân bội thường biểu diễn định thức (Jacobian determinant) chứ không chỉ đơn thuần là ma trận.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"nó không có nghĩa là ta lấy partial derivative của cái gì cả"*
+>
+> Cách diễn đạt này hơi thiếu chính xác; ký hiệu này thực chất vẫn được tính trực tiếp từ các đạo hàm riêng của $u$ và $v$ theo $x$ và $y$, chỉ là nó là định thức của ma trận đạo hàm riêng chứ không phải một phép lấy đạo hàm riêng thông thường đơn lẻ.
+>
+> **2.** *"J = partial (u,v) / partial(x,y), tức là, matrix các partial derivative được gọi là Jacobian matrix"*
+>
+> Trong ngữ cảnh đổi biến tích phân (change of variables), $J = \frac{\partial(u,v)}{\partial(x,y)}$ thường được dùng để chỉ định thức Jacobian (Jacobian determinant), một đại lượng vô hướng đóng vai trò tỉ lệ diện tích, chứ không chỉ là ma trận Jacobian (Jacobian matrix).
+>
+>
+> **✓ Strengths**
+> - Hiểu đúng bản chất trực giác của ký hiệu Jacobian trong đổi biến tích phân là hệ số tỉ lệ vi phân diện tích giữa hai hệ tọa độ.
+>
+> **💡 Deeper notes**
+> - Trong công thức đổi biến tích phân, phần bù diện tích luôn sử dụng giá trị tuyệt đối của định thức Jacobian: $du\,dv = |J|\,dx\,dy$ (hoặc ngược lại $dx\,dy = |\frac{\partial(x,y)}{\partial(u,v)}|\,du\,dv$) để đảm bảo vi phân diện tích luôn dương.
+
 <br>
 
 <a id="node-31vosv7"></a>
+
+###### Jacobian — absolute value of Jacobian in area elements
+<sub>Jacobian — trị tuyệt đối của Jacobian trong phần tử diện tích</sub>
 
 <p align="center"><kbd><img src="assets/u3x4r02mdod.png" width="80%"></kbd></p>
 
@@ -419,6 +674,9 @@
 
 <a id="node-xj8shj6"></a>
 
+###### Jacobian — clarifying notation: matrix vs determinant
+<sub>Jacobian — phân biệt ký hiệu: ma trận và định thức</sub>
+
 <p align="center"><kbd><img src="assets/mwp5aqawow7.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -438,6 +696,9 @@
 
 <a id="node-0sfg1q7"></a>
 
+###### Polar coordinates & inverse — recalling polar area element r dr dtheta
+<sub>Tọa độ cực và nghịch đảo — nhắc lại phần tử diện tích r dr dtheta</sub>
+
 <p align="center"><kbd><img src="assets/8kfmi8qwhei.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -449,6 +710,9 @@
 <br>
 
 <a id="node-0tdkvht"></a>
+
+###### Polar coordinates & inverse — deriving r via Jacobian determinant
+<sub>Tọa độ cực và nghịch đảo — dẫn xuất r qua định thức Jacobian</sub>
 
 <p align="center"><kbd><img src="assets/o63b6i1a09.png" width="80%"></kbd></p>
 
@@ -469,6 +733,9 @@
 
 <a id="node-l52ex83"></a>
 
+###### Polar coordinates & inverse — conclusion: dx dy = r dr dtheta
+<sub>Tọa độ cực và nghịch đảo — kết luận: dx dy = r dr dtheta</sub>
+
 <p align="center"><kbd><img src="assets/ej28jumu24k.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -478,6 +745,9 @@
 <br>
 
 <a id="node-aejy7q1"></a>
+
+###### Polar coordinates & inverse — inverse property of Jacobians
+<sub>Tọa độ cực và nghịch đảo — tính chất nghịch đảo của Jacobian</sub>
 
 <p align="center"><kbd><img src="assets/qurtmoz2gy8.png" width="80%"></kbd></p>
 
@@ -505,6 +775,9 @@
 
 <a id="node-ye92fwr"></a>
 
+###### Polar coordinates & inverse — using reciprocal Jacobian and non-constant factor
+<sub>Tọa độ cực và nghịch đảo — dùng nghịch đảo Jacobian và hệ số biến thiên</sub>
+
 <p align="center"><kbd><img src="assets/d9aetvxvotf.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -520,6 +793,9 @@
 <br>
 
 <a id="node-9hkul8n"></a>
+
+###### Integral example (u=x, v=xy) — problem statement and motives
+<sub>Ví dụ tích phân (u=x, v=xy) — đề bài và mục đích đổi biến</sub>
 
 <p align="center"><kbd><img src="assets/6vgvmdq8hil.png" width="80%"></kbd></p>
 
@@ -548,6 +824,9 @@
 
 <a id="node-ks1morg"></a>
 
+###### Integral example (u=x, v=xy) — step 1: computing Jacobian
+<sub>Ví dụ tích phân (u=x, v=xy) — bước 1: tính Jacobian</sub>
+
 <p align="center"><kbd><img src="assets/itmgvodxzf.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -567,6 +846,9 @@
 
 <a id="node-s5d815o"></a>
 
+###### Integral example (u=x, v=xy) — step 2: rewriting the integrand
+<sub>Ví dụ tích phân (u=x, v=xy) — bước 2: biểu diễn hàm dưới tích phân</sub>
+
 <p align="center"><kbd><img src="assets/q1imwc40bse.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -581,6 +863,9 @@
 
 <a id="node-gktt8fd"></a>
 
+###### Integral example (u=x, v=xy) — form of the new integral
+<sub>Ví dụ tích phân (u=x, v=xy) — dạng của tích phân mới</sub>
+
 <p align="center"><kbd><img src="assets/hronkfhhvi.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -591,6 +876,9 @@
 <br>
 
 <a id="node-k94gaqp"></a>
+
+###### Integral example (u=x, v=xy) — method 1: fixing v as constant
+<sub>Ví dụ tích phân (u=x, v=xy) — cách 1: cố định v là hằng số</sub>
 
 <p align="center"><kbd><img src="assets/a55zle0b5n.png" width="80%"></kbd></p>
 
@@ -615,6 +903,9 @@
 
 <a id="node-257ujwa"></a>
 
+###### Integral example (u=x, v=xy) — level curves of v as hyperbolas
+<sub>Ví dụ tích phân (u=x, v=xy) — đường mức của v là các hypebol</sub>
+
 <p align="center"><kbd><img src="assets/0o6ry065rt3i.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -626,6 +917,9 @@
 <br>
 
 <a id="node-1d5wq90"></a>
+
+###### Integral example (u=x, v=xy) — determining inner lower bound u = v
+<sub>Ví dụ tích phân (u=x, v=xy) — xác định cận dưới tích phân trong u = v</sub>
 
 <p align="center"><kbd><img src="assets/di1axoj1vdk.png" width="80%"></kbd></p>
 
@@ -644,6 +938,9 @@
 
 <a id="node-mcl3p4h"></a>
 
+###### Integral example (u=x, v=xy) — determining inner upper bound u = 1
+<sub>Ví dụ tích phân (u=x, v=xy) — xác định cận trên tích phân trong u = 1</sub>
+
 <p align="center"><kbd><img src="assets/ro0sjrrdnse.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -657,6 +954,9 @@
 <br>
 
 <a id="node-0d06mqr"></a>
+
+###### Integral example (u=x, v=xy) — determining outer bounds for v
+<sub>Ví dụ tích phân (u=x, v=xy) — xác định cận tích phân ngoài cho v</sub>
 
 <p align="center"><kbd><img src="assets/ipvbtb5fkgm.png" width="80%"></kbd></p>
 
@@ -672,6 +972,9 @@
 <br>
 
 <a id="node-c26717t"></a>
+
+###### Integral example (u=x, v=xy) — method 2: mapping boundary curves
+<sub>Ví dụ tích phân (u=x, v=xy) — cách 2: ánh xạ các đường biên</sub>
 
 <p align="center"><kbd><img src="assets/0kmexnaxkzy.png" width="80%"></kbd></p>
 
