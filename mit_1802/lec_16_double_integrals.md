@@ -3,11 +3,70 @@
 📊 **Progress:** `35` Notes | `37` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**35 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 35 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Definition and geometric interpretation of double integrals** · Định nghĩa và ý nghĩa hình học của tích phân kép |
+| 1 | [Double integral definition — review of single-variable definite integrals](#node-gy7xpx2)<br><sub>Định nghĩa tích phân kép — ôn lại tích phân xác định đơn biến</sub> |
+| 2 | [Double integral definition — geometric meaning as volume under a surface](#node-g5aydk6)<br><sub>Định nghĩa tích phân kép — Ý nghĩa hình học là thể tích dưới mặt cong</sub> |
+| 3 | [Double integral definition — approximating volume with rectangular prisms](#node-9j9kyim)<br><sub>Định nghĩa tích phân kép — xấp xỉ thể tích bằng các hình hộp chữ nhật</sub> |
+| 4 | [Double integral definition — formal definition as a limit of Riemann sums](#node-yuowf00)<br><sub>Định nghĩa tích phân kép — định nghĩa chính thức qua giới hạn tổng Riemann</sub> |
+| | **Iterated integrals and the slicing method** · Tích phân lặp và phương pháp cắt lát |
+| 5 | [Iterated integrals — reducing a double integral to two single integrals](#node-pvqq2db)<br><sub>Tích phân lặp — đưa tích phân kép về hai tích phân đơn</sub> |
+| 6 | [Iterated integrals — slicing cross-sections parallel to the yz-plane](#node-rdcw9zz)<br><sub>Tích phân lặp — cắt lát các mặt cắt song song mặt phẳng yz</sub> |
+| 7 | [Iterated integrals — expressing total volume as the integral of S(x)](#node-gnm5odt)<br><sub>Tích phân lặp — biểu diễn thể tích toàn phần qua tích phân của S(x)</sub> |
+| 8 | [Iterated integrals — setting the outer bounds from x_min to x_max](#node-ykfz6c7)<br><sub>Tích phân lặp — xác định cận ngoài từ x_min đến x_max</sub> |
+| 9 | [Iterated integrals — inner integral bounds depending on x](#node-ia73lr3)<br><sub>Tích phân lặp — cận của tích phân trong phụ thuộc vào x</sub> |
+| 10 | [Iterated integrals — visualizing how y-limits vary with x](#node-v0p1nh0)<br><sub>Tích phân lặp — trực quan hóa giới hạn của y thay đổi theo x</sub> |
+| 11 | [Iterated integrals — outer bounds must be constants, inner bounds functions](#node-uifm37h)<br><sub>Tích phân lặp — cận ngoài phải là hằng số, cận trong là hàm số</sub> |
+| | **Example 1 — Volume under a paraboloid over a square** · Ví dụ 1 — Thể tích dưới paraboloid trên hình vuông |
+| 12 | [Example 1 — introduction to the first example](#node-qw7xymb)<br><sub>Ví dụ 1 — giới thiệu ví dụ đầu tiên</sub> |
+| 13 | [Example 1 — problem statement: volume under paraboloid on a square](#node-i6cmau7)<br><sub>Ví dụ 1 — đề bài: thể tích dưới paraboloid trên hình vuông</sub> |
+| 14 | [Example 1 — setting up the iterated integral with constant bounds](#node-batbmxx)<br><sub>Ví dụ 1 — thiết lập tích phân lặp với các cận hằng số</sub> |
+| 15 | [Example 1 — evaluating the inner integral with respect to y](#node-uajmhut)<br><sub>Ví dụ 1 — tính tích phân trong theo biến y</sub> |
+| 16 | [Example 1 — evaluating the outer integral to find total volume](#node-bumffmg)<br><sub>Ví dụ 1 — tính tích phân ngoài để tìm thể tích toàn phần</sub> |
+| 17 | [Example 1 — meaning of dA = dy dx and independence of order](#node-kkrr8gz)<br><sub>Ví dụ 1 — Ý nghĩa dA = dy dx và tính độc lập của thứ tự</sub> |
+| | **Example 2 — Volume under a paraboloid over a circular region** · Ví dụ 2 — Thể tích dưới paraboloid trên miền tròn |
+| 18 | [Example 2 — problem statement: volume over a quarter disk](#node-dkidtv8)<br><sub>Ví dụ 2 — đề bài: thể tích trên góc tư hình tròn</sub> |
+| 19 | [Example 2 — determining the inner bounds for y in terms of x](#node-wurt3xz)<br><sub>Ví dụ 2 — xác định cận trong của y theo biến x</sub> |
+| 20 | [Example 2 — geometric meaning of inner and outer limits](#node-ff8jjpi)<br><sub>Ví dụ 2 — Ý nghĩa hình học của cận trong và cận ngoài</sub> |
+| 21 | [Example 2 — evaluating the inner integral with non-constant bounds](#node-ls630v4)<br><sub>Ví dụ 2 — tính tích phân trong với cận không là hằng số</sub> |
+| 22 | [Example 2 — setting up the outer integral in terms of x](#node-gw2me0d)<br><sub>Ví dụ 2 — thiết lập tích phân ngoài theo biến x</sub> |
+| 23 | [Example 2 — trigonometric substitution: setting x = sin θ](#node-w5bccmi)<br><sub>Ví dụ 2 — đổi biến lượng giác: đặt x = sin θ</sub> |
+| 24 | [Example 2 — transforming the integral and changing bounds](#node-onsjjfl)<br><sub>Ví dụ 2 — chuyển đổi tích phân và đổi cận</sub> |
+| 25 | [Example 2 — applying the half-angle formula for cos² θ](#node-2dr81o4)<br><sub>Ví dụ 2 — áp dụng công thức hạ bậc cho cos² θ</sub> |
+| 26 | [Example 2 — expanding and evaluating the integral to π/8](#node-8li2ppn)<br><sub>Ví dụ 2 — khai triển và tính ra kết quả π/8</sub> |
+| 27 | [Example 2 — motivation for polar coordinates in future lectures](#node-nv6plml)<br><sub>Ví dụ 2 — động lực chuyển sang tọa độ cực trong bài sau</sub> |
+| | **Changing the order of integration** · Đổi thứ tự lấy tích phân |
+| 28 | [Order of integration — concept of reversing the order of integration](#node-yenf4hg)<br><sub>Thứ tự tích phân — khái niệm hoán đổi thứ tự lấy tích phân</sub> |
+| 29 | [Order of integration — an integral that cannot be solved in initial order](#node-t1cbyrk)<br><sub>Thứ tự tích phân — tích phân không thể tính theo thứ tự ban đầu</sub> |
+| 30 | [Order of integration — sketching the integration region from existing bounds](#node-kneb6r3)<br><sub>Thứ tự tích phân — vẽ miền tích phân từ các cận đã cho</sub> |
+| 31 | [Order of integration — finding new bounds by slicing horizontally](#node-26xrv04)<br><sub>Thứ tự tích phân — tìm cận mới bằng cách cắt lát theo phương ngang</sub> |
+| 32 | [Order of integration — formulating the reversed iterated integral](#node-ryazklf)<br><sub>Thứ tự tích phân — thiết lập tích phân lặp sau khi đổi thứ tự</sub> |
+| 33 | [Order of integration — evaluating the new inner integral with respect to x](#node-u9oizxn)<br><sub>Thứ tự tích phân — tính tích phân trong mới theo biến x</sub> |
+| 34 | [Order of integration — finding the antiderivative for the outer integral](#node-62o4afw)<br><sub>Thứ tự tích phân — tìm nguyên hàm cho tích phân ngoài</sub> |
+| 35 | [Order of integration — computing the final result e - 2](#node-aggf04u)<br><sub>Thứ tự tích phân — tính ra kết quả cuối cùng e - 2</sub> |
+
+</details>
+
+---
+
 <a id="node-5vst46u"></a>
 
 <br>
 
 <a id="node-gy7xpx2"></a>
+
+## Double integral definition — review of single-variable definite integrals
+<sub>Định nghĩa tích phân kép — ôn lại tích phân xác định đơn biến</sub>
 
 <p align="center"><kbd><img src="assets/sk1t0l73k7.png" width="80%"></kbd></p>
 
@@ -24,6 +83,9 @@
 <br>
 
 <a id="node-g5aydk6"></a>
+
+### Double integral definition — geometric meaning as volume under a surface
+<sub>Định nghĩa tích phân kép — Ý nghĩa hình học là thể tích dưới mặt cong</sub>
 
 <p align="center"><kbd><img src="assets/ktc021q7qai.png" width="80%"></kbd></p>
 
@@ -49,6 +111,9 @@
 <br>
 
 <a id="node-9j9kyim"></a>
+
+#### Double integral definition — approximating volume with rectangular prisms
+<sub>Định nghĩa tích phân kép — xấp xỉ thể tích bằng các hình hộp chữ nhật</sub>
 
 <p align="center"><kbd><img src="assets/sy7st8c1m2c.png" width="80%"></kbd></p>
 
@@ -77,6 +142,9 @@
 
 <a id="node-yuowf00"></a>
 
+##### Double integral definition — formal definition as a limit of Riemann sums
+<sub>Định nghĩa tích phân kép — định nghĩa chính thức qua giới hạn tổng Riemann</sub>
+
 <p align="center"><kbd><img src="assets/w21blay8yn.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/c062bkgqtte.png" width="80%"></kbd></p>
@@ -99,6 +167,9 @@
 
 <a id="node-pvqq2db"></a>
 
+###### Iterated integrals — reducing a double integral to two single integrals
+<sub>Tích phân lặp — đưa tích phân kép về hai tích phân đơn</sub>
+
 <p align="center"><kbd><img src="assets/1o5oqc28x1dh.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -117,6 +188,9 @@
 <br>
 
 <a id="node-rdcw9zz"></a>
+
+###### Iterated integrals — slicing cross-sections parallel to the yz-plane
+<sub>Tích phân lặp — cắt lát các mặt cắt song song mặt phẳng yz</sub>
 
 <p align="center"><kbd><img src="assets/ukefg6qw6ym.png" width="80%"></kbd></p>
 
@@ -172,6 +246,9 @@
 
 <a id="node-gnm5odt"></a>
 
+###### Iterated integrals — expressing total volume as the integral of S(x)
+<sub>Tích phân lặp — biểu diễn thể tích toàn phần qua tích phân của S(x)</sub>
+
 <p align="center"><kbd><img src="assets/ckvmsbrl6iv.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -189,6 +266,9 @@
 
 <a id="node-ykfz6c7"></a>
 
+###### Iterated integrals — setting the outer bounds from x_min to x_max
+<sub>Tích phân lặp — xác định cận ngoài từ x_min đến x_max</sub>
+
 <p align="center"><kbd><img src="assets/c4s60nruhs.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -198,6 +278,9 @@
 <br>
 
 <a id="node-ia73lr3"></a>
+
+###### Iterated integrals — inner integral bounds depending on x
+<sub>Tích phân lặp — cận của tích phân trong phụ thuộc vào x</sub>
 
 <p align="center"><kbd><img src="assets/481an1dabe.png" width="80%"></kbd></p>
 
@@ -234,6 +317,9 @@
 
 <a id="node-v0p1nh0"></a>
 
+###### Iterated integrals — visualizing how y-limits vary with x
+<sub>Tích phân lặp — trực quan hóa giới hạn của y thay đổi theo x</sub>
+
 <p align="center"><kbd><img src="assets/uqlbrzdwfnl.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -243,6 +329,9 @@
 <br>
 
 <a id="node-uifm37h"></a>
+
+###### Iterated integrals — outer bounds must be constants, inner bounds functions
+<sub>Tích phân lặp — cận ngoài phải là hằng số, cận trong là hàm số</sub>
 
 <p align="center"><kbd><img src="assets/8gx4x1q0b5i.png" width="80%"></kbd></p>
 
@@ -265,6 +354,9 @@
 
 <a id="node-qw7xymb"></a>
 
+###### Example 1 — introduction to the first example
+<sub>Ví dụ 1 — giới thiệu ví dụ đầu tiên</sub>
+
 <p align="center"><kbd><img src="assets/mk0pdwnco98.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -273,6 +365,9 @@
 <br>
 
 <a id="node-i6cmau7"></a>
+
+###### Example 1 — problem statement: volume under paraboloid on a square
+<sub>Ví dụ 1 — đề bài: thể tích dưới paraboloid trên hình vuông</sub>
 
 <p align="center"><kbd><img src="assets/bp0upmi0mdl.png" width="80%"></kbd></p>
 
@@ -302,6 +397,9 @@
 
 <a id="node-batbmxx"></a>
 
+###### Example 1 — setting up the iterated integral with constant bounds
+<sub>Ví dụ 1 — thiết lập tích phân lặp với các cận hằng số</sub>
+
 <p align="center"><kbd><img src="assets/16wp6gqbrsd.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -329,6 +427,9 @@
 <br>
 
 <a id="node-uajmhut"></a>
+
+###### Example 1 — evaluating the inner integral with respect to y
+<sub>Ví dụ 1 — tính tích phân trong theo biến y</sub>
 
 <p align="center"><kbd><img src="assets/en3nesmitnh.png" width="80%"></kbd></p>
 
@@ -375,6 +476,9 @@
 
 <a id="node-bumffmg"></a>
 
+###### Example 1 — evaluating the outer integral to find total volume
+<sub>Ví dụ 1 — tính tích phân ngoài để tìm thể tích toàn phần</sub>
+
 <p align="center"><kbd><img src="assets/de4m67dj7bi.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -384,6 +488,9 @@
 <br>
 
 <a id="node-kkrr8gz"></a>
+
+###### Example 1 — meaning of dA = dy dx and independence of order
+<sub>Ví dụ 1 — Ý nghĩa dA = dy dx và tính độc lập của thứ tự</sub>
 
 <p align="center"><kbd><img src="assets/2zeh1ru0sl.png" width="80%"></kbd></p>
 
@@ -412,6 +519,9 @@
 
 <a id="node-dkidtv8"></a>
 
+###### Example 2 — problem statement: volume over a quarter disk
+<sub>Ví dụ 2 — đề bài: thể tích trên góc tư hình tròn</sub>
+
 <p align="center"><kbd><img src="assets/5eyq47kh3bt.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -423,6 +533,9 @@
 <br>
 
 <a id="node-wurt3xz"></a>
+
+###### Example 2 — determining the inner bounds for y in terms of x
+<sub>Ví dụ 2 — xác định cận trong của y theo biến x</sub>
 
 <p align="center"><kbd><img src="assets/f2a6fmouf5e.png" width="80%"></kbd></p>
 
@@ -439,6 +552,9 @@
 <br>
 
 <a id="node-ff8jjpi"></a>
+
+###### Example 2 — geometric meaning of inner and outer limits
+<sub>Ví dụ 2 — Ý nghĩa hình học của cận trong và cận ngoài</sub>
 
 <p align="center"><kbd><img src="assets/ciya7sauwit.png" width="80%"></kbd></p>
 
@@ -461,6 +577,9 @@
 
 <a id="node-ls630v4"></a>
 
+###### Example 2 — evaluating the inner integral with non-constant bounds
+<sub>Ví dụ 2 — tính tích phân trong với cận không là hằng số</sub>
+
 <p align="center"><kbd><img src="assets/vb57fcy7opp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -480,6 +599,9 @@
 
 <a id="node-gw2me0d"></a>
 
+###### Example 2 — setting up the outer integral in terms of x
+<sub>Ví dụ 2 — thiết lập tích phân ngoài theo biến x</sub>
+
 <p align="center"><kbd><img src="assets/5e6lmjak612.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -489,6 +611,9 @@
 <br>
 
 <a id="node-w5bccmi"></a>
+
+###### Example 2 — trigonometric substitution: setting x = sin θ
+<sub>Ví dụ 2 — đổi biến lượng giác: đặt x = sin θ</sub>
 
 <p align="center"><kbd><img src="assets/jdmt0bgc2q.png" width="80%"></kbd></p>
 
@@ -504,6 +629,9 @@
 <br>
 
 <a id="node-onsjjfl"></a>
+
+###### Example 2 — transforming the integral and changing bounds
+<sub>Ví dụ 2 — chuyển đổi tích phân và đổi cận</sub>
 
 <p align="center"><kbd><img src="assets/wipq8ig20e.png" width="80%"></kbd></p>
 
@@ -534,6 +662,9 @@
 
 <a id="node-2dr81o4"></a>
 
+###### Example 2 — applying the half-angle formula for cos² θ
+<sub>Ví dụ 2 — áp dụng công thức hạ bậc cho cos² θ</sub>
+
 <p align="center"><kbd><img src="assets/wzxjvc1yzni.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -543,6 +674,9 @@
 <br>
 
 <a id="node-8li2ppn"></a>
+
+###### Example 2 — expanding and evaluating the integral to π/8
+<sub>Ví dụ 2 — khai triển và tính ra kết quả π/8</sub>
 
 <p align="center"><kbd><img src="assets/lcp6gu83zn.png" width="80%"></kbd></p>
 
@@ -559,6 +693,9 @@
 
 <a id="node-nv6plml"></a>
 
+###### Example 2 — motivation for polar coordinates in future lectures
+<sub>Ví dụ 2 — động lực chuyển sang tọa độ cực trong bài sau</sub>
+
 <p align="center"><kbd><img src="assets/drwy9l8y3n8.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -568,6 +705,9 @@
 <br>
 
 <a id="node-yenf4hg"></a>
+
+###### Order of integration — concept of reversing the order of integration
+<sub>Thứ tự tích phân — khái niệm hoán đổi thứ tự lấy tích phân</sub>
 
 <p align="center"><kbd><img src="assets/1rxxcop96r8.png" width="80%"></kbd></p>
 
@@ -588,6 +728,9 @@
 
 <a id="node-t1cbyrk"></a>
 
+###### Order of integration — an integral that cannot be solved in initial order
+<sub>Thứ tự tích phân — tích phân không thể tính theo thứ tự ban đầu</sub>
+
 <p align="center"><kbd><img src="assets/coyqe4anshs.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -607,6 +750,9 @@
 
 <a id="node-kneb6r3"></a>
 
+###### Order of integration — sketching the integration region from existing bounds
+<sub>Thứ tự tích phân — vẽ miền tích phân từ các cận đã cho</sub>
+
 <p align="center"><kbd><img src="assets/1cn4j0n4738.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -617,6 +763,9 @@
 <br>
 
 <a id="node-26xrv04"></a>
+
+###### Order of integration — finding new bounds by slicing horizontally
+<sub>Thứ tự tích phân — tìm cận mới bằng cách cắt lát theo phương ngang</sub>
 
 <p align="center"><kbd><img src="assets/ve15w62zlg.png" width="80%"></kbd></p>
 
@@ -637,6 +786,9 @@
 
 <a id="node-ryazklf"></a>
 
+###### Order of integration — formulating the reversed iterated integral
+<sub>Thứ tự tích phân — thiết lập tích phân lặp sau khi đổi thứ tự</sub>
+
 <p align="center"><kbd><img src="assets/t4up0a49wyj.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -646,6 +798,9 @@
 <br>
 
 <a id="node-u9oizxn"></a>
+
+###### Order of integration — evaluating the new inner integral with respect to x
+<sub>Thứ tự tích phân — tính tích phân trong mới theo biến x</sub>
 
 <p align="center"><kbd><img src="assets/86lgvrvkgp4.png" width="80%"></kbd></p>
 
@@ -660,6 +815,9 @@
 <br>
 
 <a id="node-62o4afw"></a>
+
+###### Order of integration — finding the antiderivative for the outer integral
+<sub>Thứ tự tích phân — tìm nguyên hàm cho tích phân ngoài</sub>
 
 <p align="center"><kbd><img src="assets/dkqv8ov8949.png" width="80%"></kbd></p>
 
@@ -709,6 +867,9 @@
 <br>
 
 <a id="node-aggf04u"></a>
+
+###### Order of integration — computing the final result e - 2
+<sub>Thứ tự tích phân — tính ra kết quả cuối cùng e - 2</sub>
 
 <p align="center"><kbd><img src="assets/ksjhxozwomh.png" width="80%"></kbd></p>
 
