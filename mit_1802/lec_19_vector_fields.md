@@ -3,11 +3,73 @@
 📊 **Progress:** `36` Notes | `44` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**36 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 36 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Introduction to vector fields** · Giới thiệu về trường vector |
+| 1 | [Vector fields — definition and physical intuition](#node-vfyez6d)<br><sub>Trường vector — định nghĩa và trực giác vật lý</sub> |
+| 2 | [Vector fields — mathematical study and physical motivation](#node-ihderwo)<br><sub>Trường vector — nghiên cứu toán học và động lực vật lý</sub> |
+| 3 | [Vector fields — example 1: constant field](#node-u75k9ni)<br><sub>Trường vector — ví dụ 1: trường hằng</sub> |
+| 4 | [Vector fields — example 2: field F = x i](#node-qe7h6kh)<br><sub>Trường vector — ví dụ 2: trường F = x i</sub> |
+| 5 | [Vector fields — note on sketching fields](#node-6hhlw6k)<br><sub>Trường vector — lưu ý khi phác thảo trường vector</sub> |
+| 6 | [Vector fields — example 3: radial field F = x i + y j](#node-dy8p776)<br><sub>Trường vector — ví dụ 3: trường hướng tâm F = x i + y j</sub> |
+| 7 | [Vector fields — example 4: spin field F = -y i + x j](#node-6soyou7)<br><sub>Trường vector — ví dụ 4: trường xoay F = -y i + x j</sub> |
+| | **Work and line integrals** · Công và tích phân đường |
+| 8 | [Work and line integrals — definition of work](#node-4vxpcub)<br><sub>Công và tích phân đường — định nghĩa công</sub> |
+| 9 | [Work and line integrals — definition of line integral](#node-4du9qgg)<br><sub>Công và tích phân đường — định nghĩa tích phân đường</sub> |
+| 10 | [Work and line integrals — expressing dr via velocity](#node-x039k29)<br><sub>Công và tích phân đường — biểu diễn dr qua vận tốc</sub> |
+| 11 | [Work and line integrals — parametric formulation in t](#node-qq05qfq)<br><sub>Công và tích phân đường — công thức tham số theo t</sub> |
+| 12 | [Work and line integrals — meaning of Riemann sum limit](#node-wysqxqw)<br><sub>Công và tích phân đường — ý nghĩa giới hạn tổng Riemann</sub> |
+| | **Evaluating line integrals with velocity vector** · Tính tích phân đường bằng vector vận tốc |
+| 13 | [Parabola example (velocity) — problem statement](#node-ng6h29m)<br><sub>Ví dụ parabol (vận tốc) — đề bài</sub> |
+| 14 | [Parabola example (velocity) — trajectory description](#node-eiakhnc)<br><sub>Ví dụ parabol (vận tốc) — mô tả quỹ đạo</sub> |
+| 15 | [Parabola example (velocity) — given data clarification](#node-6n16azz)<br><sub>Ví dụ parabol (vận tốc) — làm rõ dữ kiện cho trước</sub> |
+| 16 | [Parabola example (velocity) — setup of integral over t](#node-37eph9t)<br><sub>Ví dụ parabol (vận tốc) — thiết lập tích phân theo t</sub> |
+| 17 | [Parabola example (velocity) — computing F and velocity dr/dt](#node-znek23i)<br><sub>Ví dụ parabol (vận tốc) — tính F và vector vận tốc dr/dt</sub> |
+| 18 | [Parabola example (velocity) — evaluation of integral](#node-tl6j4lk)<br><sub>Ví dụ parabol (vận tốc) — tính toán tích phân</sub> |
+| 19 | [Parabola example (velocity) — question on integrating over r](#node-qyza8x8)<br><sub>Ví dụ parabol (vận tốc) — câu hỏi về tích phân theo r</sub> |
+| 20 | [Parabola example (velocity) — line integral versus differential equations](#node-bfq8yp7)<br><sub>Ví dụ parabol (vận tốc) — tích phân đường so với phương trình vi phân</sub> |
+| | **Differential form of line integrals** · Dạng vi phân của tích phân đường |
+| 21 | [Differential form — representation as M dx + N dy](#node-951vhyr)<br><sub>Dạng vi phân — biểu diễn dưới dạng M dx + N dy</sub> |
+| 22 | [Differential form — setting up -y dx + x dy](#node-tk2z3ke)<br><sub>Dạng vi phân — thiết lập -y dx + x dy</sub> |
+| 23 | [Differential form — substitution using differentials](#node-4wukbt0)<br><sub>Dạng vi phân — thay thế bằng vi phân</sub> |
+| 24 | [Differential form — evaluation result](#node-t80w281)<br><sub>Dạng vi phân — kết quả tính toán</sub> |
+| 25 | [Differential form — choice of parameter](#node-28puw8s)<br><sub>Dạng vi phân — lựa chọn tham số</sub> |
+| 26 | [Differential form — general reduction to single variable](#node-xsvyv88)<br><sub>Dạng vi phân — quy tắc tổng quát đưa về một biến</sub> |
+| | **Geometric formulation using unit tangent vector** · Dạng hình học sử dụng vector tiếp tuyến đơn vị |
+| 27 | [Geometric form — unit tangent vector T and arc length ds](#node-c6miztr)<br><sub>Dạng hình học — vector tiếp tuyến đơn vị T và độ dài cung ds</sub> |
+| 28 | [Geometric form — expressing dr as T ds](#node-xrok2hk)<br><sub>Dạng hình học — biểu diễn dr thành T ds</sub> |
+| 29 | [Geometric form — connection to velocity vector](#node-iaqm1ru)<br><sub>Dạng hình học — liên hệ với vector vận tốc</sub> |
+| 30 | [Geometric form — tangential component integral ∫ (F · T) ds](#node-7m0y0u0)<br><sub>Dạng hình học — tích phân thành phần tiếp tuyến ∫ (F · T) ds</sub> |
+| | **Example: Radial field along a circle** · Ví dụ: Trường hướng tâm dọc theo đường tròn |
+| 31 | [Radial field on circle — problem setup and physical intuition](#node-g4lwpoy)<br><sub>Trường hướng tâm trên đường tròn — thiết lập bài toán và trực giác vật lý</sub> |
+| 32 | [Radial field on circle — orthogonality of F and T](#node-uusoi64)<br><sub>Trường hướng tâm trên đường tròn — tính trực giao của F và T</sub> |
+| 33 | [Radial field on circle — evaluation via geometric insight](#node-ip1y3r9)<br><sub>Trường hướng tâm trên đường tròn — tính toán nhờ nhận xét hình học</sub> |
+| | **Example: Rotational field along a circle** · Ví dụ: Trường xoay dọc theo đường tròn |
+| 34 | [Rotational field on circle — parallel field and magnitude](#node-iste2ro)<br><sub>Trường xoay trên đường tròn — trường song song và độ lớn</sub> |
+| 35 | [Rotational field on circle — geometric evaluation via circumference](#node-nub0qdr)<br><sub>Trường xoay trên đường tròn — tính toán hình học qua chu vi</sub> |
+| 36 | [Rotational field on circle — alternative evaluation using angle θ](#node-da2rqh7)<br><sub>Trường xoay trên đường tròn — cách tính thay thế dùng góc θ</sub> |
+
+</details>
+
+---
+
 <a id="node-8wep6ed"></a>
 
 <br>
 
 <a id="node-vfyez6d"></a>
+
+## Vector fields — definition and physical intuition
+<sub>Trường vector — định nghĩa và trực giác vật lý</sub>
 
 <p align="center"><kbd><img src="assets/ks3edpy1w6k.png" width="80%"></kbd></p>
 
@@ -28,6 +90,9 @@
 
 <a id="node-ihderwo"></a>
 
+### Vector fields — mathematical study and physical motivation
+<sub>Trường vector — nghiên cứu toán học và động lực vật lý</sub>
+
 <p align="center"><kbd><img src="assets/qynaw4koj5m.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -38,6 +103,9 @@
 <br>
 
 <a id="node-u75k9ni"></a>
+
+#### Vector fields — example 1: constant field
+<sub>Trường vector — ví dụ 1: trường hằng</sub>
 
 <p align="center"><kbd><img src="assets/nuoejn7ip1p.png" width="80%"></kbd></p>
 
@@ -52,6 +120,9 @@
 <br>
 
 <a id="node-qe7h6kh"></a>
+
+##### Vector fields — example 2: field F = x i
+<sub>Trường vector — ví dụ 2: trường F = x i</sub>
 
 <p align="center"><kbd><img src="assets/34r9yvib2fm.png" width="80%"></kbd></p>
 
@@ -72,6 +143,9 @@
 
 <a id="node-6hhlw6k"></a>
 
+###### Vector fields — note on sketching fields
+<sub>Trường vector — lưu ý khi phác thảo trường vector</sub>
+
 <p align="center"><kbd><img src="assets/p13gamtis9.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -83,6 +157,9 @@
 
 <a id="node-dy8p776"></a>
 
+###### Vector fields — example 3: radial field F = x i + y j
+<sub>Trường vector — ví dụ 3: trường hướng tâm F = x i + y j</sub>
+
 <p align="center"><kbd><img src="assets/tkr3ndaqh1k.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -93,6 +170,9 @@
 <br>
 
 <a id="node-6soyou7"></a>
+
+###### Vector fields — example 4: spin field F = -y i + x j
+<sub>Trường vector — ví dụ 4: trường xoay F = -y i + x j</sub>
 
 <p align="center"><kbd><img src="assets/eb2dee2q61v.png" width="80%"></kbd></p>
 
@@ -111,6 +191,9 @@
 <br>
 
 <a id="node-4vxpcub"></a>
+
+###### Work and line integrals — definition of work
+<sub>Công và tích phân đường — định nghĩa công</sub>
 
 <p align="center"><kbd><img src="assets/935oox1cnco.png" width="80%"></kbd></p>
 
@@ -131,6 +214,9 @@
 <br>
 
 <a id="node-4du9qgg"></a>
+
+###### Work and line integrals — definition of line integral
+<sub>Công và tích phân đường — định nghĩa tích phân đường</sub>
 
 <p align="center"><kbd><img src="assets/zgx6fkyez1.png" width="80%"></kbd></p>
 
@@ -158,6 +244,9 @@
 
 <a id="node-x039k29"></a>
 
+###### Work and line integrals — expressing dr via velocity
+<sub>Công và tích phân đường — biểu diễn dr qua vận tốc</sub>
+
 <p align="center"><kbd><img src="assets/3oiy144alie.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -167,6 +256,9 @@
 <br>
 
 <a id="node-qq05qfq"></a>
+
+###### Work and line integrals — parametric formulation in t
+<sub>Công và tích phân đường — công thức tham số theo t</sub>
 
 <p align="center"><kbd><img src="assets/ib1aq28owxc.png" width="80%"></kbd></p>
 
@@ -183,6 +275,9 @@
 <br>
 
 <a id="node-wysqxqw"></a>
+
+###### Work and line integrals — meaning of Riemann sum limit
+<sub>Công và tích phân đường — ý nghĩa giới hạn tổng Riemann</sub>
 
 <p align="center"><kbd><img src="assets/0clm6e5sj9d4.png" width="80%"></kbd></p>
 
@@ -204,6 +299,9 @@
 
 <a id="node-ng6h29m"></a>
 
+###### Parabola example (velocity) — problem statement
+<sub>Ví dụ parabol (vận tốc) — đề bài</sub>
+
 <p align="center"><kbd><img src="assets/eheipi6m1d9.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -216,6 +314,9 @@
 <br>
 
 <a id="node-eiakhnc"></a>
+
+###### Parabola example (velocity) — trajectory description
+<sub>Ví dụ parabol (vận tốc) — mô tả quỹ đạo</sub>
 
 <p align="center"><kbd><img src="assets/pfpmtlyusy.png" width="80%"></kbd></p>
 
@@ -233,6 +334,9 @@
 
 <a id="node-6n16azz"></a>
 
+###### Parabola example (velocity) — given data clarification
+<sub>Ví dụ parabol (vận tốc) — làm rõ dữ kiện cho trước</sub>
+
 <p align="center"><kbd><img src="assets/vt9mnbmwwdk.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -245,6 +349,9 @@
 
 <a id="node-37eph9t"></a>
 
+###### Parabola example (velocity) — setup of integral over t
+<sub>Ví dụ parabol (vận tốc) — thiết lập tích phân theo t</sub>
+
 <p align="center"><kbd><img src="assets/wvospgo6gns.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -254,6 +361,9 @@
 <br>
 
 <a id="node-znek23i"></a>
+
+###### Parabola example (velocity) — computing F and velocity dr/dt
+<sub>Ví dụ parabol (vận tốc) — tính F và vector vận tốc dr/dt</sub>
 
 <p align="center"><kbd><img src="assets/mapogy2df7.png" width="80%"></kbd></p>
 
@@ -291,6 +401,9 @@
 
 <a id="node-tl6j4lk"></a>
 
+###### Parabola example (velocity) — evaluation of integral
+<sub>Ví dụ parabol (vận tốc) — tính toán tích phân</sub>
+
 <p align="center"><kbd><img src="assets/pvnhhgalnkn.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -300,6 +413,9 @@
 <br>
 
 <a id="node-qyza8x8"></a>
+
+###### Parabola example (velocity) — question on integrating over r
+<sub>Ví dụ parabol (vận tốc) — câu hỏi về tích phân theo r</sub>
 
 <p align="center"><kbd><img src="assets/z1pclt7p15l.png" width="80%"></kbd></p>
 
@@ -311,6 +427,9 @@
 <br>
 
 <a id="node-bfq8yp7"></a>
+
+###### Parabola example (velocity) — line integral versus differential equations
+<sub>Ví dụ parabol (vận tốc) — tích phân đường so với phương trình vi phân</sub>
 
 <p align="center"><kbd><img src="assets/co9ozat2n7i.png" width="80%"></kbd></p>
 
@@ -325,6 +444,9 @@
 <br>
 
 <a id="node-951vhyr"></a>
+
+###### Differential form — representation as M dx + N dy
+<sub>Dạng vi phân — biểu diễn dưới dạng M dx + N dy</sub>
 
 <p align="center"><kbd><img src="assets/j6jr7fi73ve.png" width="80%"></kbd></p>
 
@@ -349,11 +471,14 @@
 > quan nhau. Do đó thực ra tích phân này chỉ là của 1 variable và ta sẽ 
 > chuyển tích phân này về 1 variable x., hoặc y hoặc t
 
-**🔗 See also:** [linked note](./lec_20_path_independence_conservative_field.md#node-k0h00k7)
+**🔗 See also:** [Closed path example — expanding dot product into differential form](./lec_20_path_independence_conservative_field.md#node-k0h00k7)
 
 <br>
 
 <a id="node-tk2z3ke"></a>
+
+###### Differential form — setting up -y dx + x dy
+<sub>Dạng vi phân — thiết lập -y dx + x dy</sub>
 
 <p align="center"><kbd><img src="assets/h9wh77pesiq.png" width="80%"></kbd></p>
 
@@ -369,6 +494,9 @@
 
 <a id="node-4wukbt0"></a>
 
+###### Differential form — substitution using differentials
+<sub>Dạng vi phân — thay thế bằng vi phân</sub>
+
 <p align="center"><kbd><img src="assets/0b91wkvb8nn6.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -380,6 +508,9 @@
 
 <a id="node-t80w281"></a>
 
+###### Differential form — evaluation result
+<sub>Dạng vi phân — kết quả tính toán</sub>
+
 <p align="center"><kbd><img src="assets/q6wtr8kgdco.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -389,6 +520,9 @@
 <br>
 
 <a id="node-28puw8s"></a>
+
+###### Differential form — choice of parameter
+<sub>Dạng vi phân — lựa chọn tham số</sub>
 
 <p align="center"><kbd><img src="assets/e7hpvmhpy7b.png" width="80%"></kbd></p>
 
@@ -412,6 +546,9 @@
 
 <a id="node-xsvyv88"></a>
 
+###### Differential form — general reduction to single variable
+<sub>Dạng vi phân — quy tắc tổng quát đưa về một biến</sub>
+
 <p align="center"><kbd><img src="assets/nxcoi5reb9.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -422,6 +559,9 @@
 <br>
 
 <a id="node-c6miztr"></a>
+
+###### Geometric form — unit tangent vector T and arc length ds
+<sub>Dạng hình học — vector tiếp tuyến đơn vị T và độ dài cung ds</sub>
 
 <p align="center"><kbd><img src="assets/ucs6m3er2gk.png" width="80%"></kbd></p>
 
@@ -447,6 +587,9 @@
 
 <a id="node-xrok2hk"></a>
 
+###### Geometric form — expressing dr as T ds
+<sub>Dạng hình học — biểu diễn dr thành T ds</sub>
+
 <p align="center"><kbd><img src="assets/j1arfjtezs.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -461,6 +604,9 @@
 
 <a id="node-iaqm1ru"></a>
 
+###### Geometric form — connection to velocity vector
+<sub>Dạng hình học — liên hệ với vector vận tốc</sub>
+
 <p align="center"><kbd><img src="assets/j28wy8r2n7f.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -474,6 +620,9 @@
 
 <a id="node-7m0y0u0"></a>
 
+###### Geometric form — tangential component integral ∫ (F · T) ds
+<sub>Dạng hình học — tích phân thành phần tiếp tuyến ∫ (F · T) ds</sub>
+
 <p align="center"><kbd><img src="assets/s0unsglqid.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -485,6 +634,9 @@
 <br>
 
 <a id="node-g4lwpoy"></a>
+
+###### Radial field on circle — problem setup and physical intuition
+<sub>Trường hướng tâm trên đường tròn — thiết lập bài toán và trực giác vật lý</sub>
 
 <p align="center"><kbd><img src="assets/ym9nzreo6oj.png" width="80%"></kbd></p>
 
@@ -505,6 +657,9 @@
 
 <a id="node-uusoi64"></a>
 
+###### Radial field on circle — orthogonality of F and T
+<sub>Trường hướng tâm trên đường tròn — tính trực giao của F và T</sub>
+
 <p align="center"><kbd><img src="assets/3crkrbkktso.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -515,6 +670,9 @@
 <br>
 
 <a id="node-ip1y3r9"></a>
+
+###### Radial field on circle — evaluation via geometric insight
+<sub>Trường hướng tâm trên đường tròn — tính toán nhờ nhận xét hình học</sub>
 
 <p align="center"><kbd><img src="assets/0nd8g6sadt5k.png" width="80%"></kbd></p>
 
@@ -535,6 +693,9 @@
 
 <a id="node-iste2ro"></a>
 
+###### Rotational field on circle — parallel field and magnitude
+<sub>Trường xoay trên đường tròn — trường song song và độ lớn</sub>
+
 <p align="center"><kbd><img src="assets/xhae997123j.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -554,6 +715,9 @@
 <br>
 
 <a id="node-nub0qdr"></a>
+
+###### Rotational field on circle — geometric evaluation via circumference
+<sub>Trường xoay trên đường tròn — tính toán hình học qua chu vi</sub>
 
 <p align="center"><kbd><img src="assets/um4vb89ljz.png" width="80%"></kbd></p>
 
@@ -578,6 +742,9 @@
 <br>
 
 <a id="node-da2rqh7"></a>
+
+###### Rotational field on circle — alternative evaluation using angle θ
+<sub>Trường xoay trên đường tròn — cách tính thay thế dùng góc θ</sub>
 
 <p align="center"><kbd><img src="assets/g3jrr5xwbpe.png" width="80%"></kbd></p>
 
