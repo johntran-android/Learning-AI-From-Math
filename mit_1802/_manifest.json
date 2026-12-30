@@ -1,6 +1,6 @@
 {
   "title": "MIT 18.02",
-  "publishedAt": 1795059157909,
+  "publishedAt": 1798669229597,
   "sections": [
     {
       "title": "Lec 1: Dot Products",
@@ -107,7 +107,7 @@
     {
       "title": "Lec 18: Change Of Variables",
       "path": "mit_1802/lec_18_change_of_variables.md",
-      "noteCount": 33,
+      "noteCount": 34,
       "imageCount": 36
     },
     {
@@ -147,6 +147,6 @@
       "imageCount": 0
     }
   ],
-  "totalNotes": 549,
+  "totalNotes": 550,
   "totalImages": 615
 }
