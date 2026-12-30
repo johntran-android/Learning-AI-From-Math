@@ -3,11 +3,51 @@
 📊 **Progress:** `18` Notes | `19` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**18 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Review of partial derivatives and linear approximation** · Ôn tập đạo hàm riêng và xấp xỉ tuyến tính |
+| 1 | [Partial derivatives and gradients — review of definition and notation](#node-pznee55)<br><sub>Đạo hàm riêng và gradient — ôn tập định nghĩa và ký hiệu</sub> |
+| 2 | [Partial derivatives and gradients — total differential and linear approximation](#node-wbk9xic)<br><sub>Đạo hàm riêng và gradient — vi phân toàn phần và xấp xỉ tuyến tính</sub> |
+| 3 | [Partial derivatives and gradients — tangent plane approximation interpretation](#node-k67552w)<br><sub>Đạo hàm riêng và gradient — ý nghĩa của xấp xỉ mặt phẳng tiếp diện</sub> |
+| 4 | [Partial derivatives and gradients — geometric properties of the gradient vector](#node-oqny49o)<br><sub>Đạo hàm riêng và gradient — tính chất hình học của vector gradient</sub> |
+| 5 | [Partial derivatives and gradients — motivation via partial differential equations](#node-b3jtrsy)<br><sub>Đạo hàm riêng và gradient — động lực từ phương trình đạo hàm riêng</sub> |
+| | **Optimization: local and global extrema** · Tối ưu hóa: cực trị địa phương và toàn cục |
+| 6 | [Extrema — critical points and second derivative test](#node-q13d04i)<br><sub>Cực trị — điểm tới hạn và kiểm tra đạo hàm cấp hai</sub> |
+| 7 | [Extrema — local versus global extrema and boundary checking](#node-3xrncib)<br><sub>Cực trị — cực trị địa phương với toàn cục và kiểm tra biên</sub> |
+| 8 | [Extrema — application to least squares](#node-12zgkf3)<br><sub>Cực trị — ứng dụng vào phương pháp bình phương bé nhất</sub> |
+| | **Differentials and the multivariable chain rule** · Vi phân toàn phần và quy tắc dây chuyền nhiều biến |
+| 9 | [Chain rule — statement via total differentials](#node-b2m948t)<br><sub>Quy tắc dây chuyền — phát biểu qua vi phân toàn phần</sub> |
+| 10 | [Chain rule — intuitive meaning of summing rate contributions](#node-8x5mrt6)<br><sub>Quy tắc dây chuyền — ý nghĩa trực quan của việc cộng các tốc độ thay đổi</sub> |
+| | **Constrained optimization via Lagrange multipliers** · Tối ưu hóa có ràng buộc bằng nhân tử Lagrange |
+| 11 | [Lagrange multipliers — geometric intuition and condition ∇f = λ∇g](#node-7wnt4tc)<br><sub>Nhân tử Lagrange — trực giác hình học và điều kiện ∇f = λ∇g</sub> |
+| | **Constrained partial derivatives** · Đạo hàm riêng có ràng buộc |
+| 12 | [Constrained partial derivatives — problem formulation and notation](#node-w35fkqx)<br><sub>Đạo hàm riêng có ràng buộc — thiết lập bài toán và ký hiệu</sub> |
+| 13 | [Constrained partial derivatives — method 1: using differentials](#node-qoexmif)<br><sub>Đạo hàm riêng có ràng buộc — cách 1: sử dụng vi phân</sub> |
+| 14 | [Constrained partial derivatives — method 2: using the chain rule](#node-5aszwmz)<br><sub>Đạo hàm riêng có ràng buộc — cách 2: sử dụng quy tắc dây chuyền</sub> |
+| 15 | [Constrained partial derivatives — equivalence of both methods](#node-4wv3ig8)<br><sub>Đạo hàm riêng có ràng buộc — tính tương đương của hai phương pháp</sub> |
+| | **Directional derivatives** · Đạo hàm theo hướng |
+| 16 | [Directional derivatives — definition and dot product formula](#node-zrft1oj)<br><sub>Đạo hàm theo hướng — định nghĩa và công thức tích vô hướng</sub> |
+| | **Exam problem: reading partial derivatives on contour plots** · Bài tập thi: đọc đạo hàm riêng trên bản đồ mức |
+| 17 | [Contour plot problem — problem statement and condition ∂h/∂x = 0](#node-xi0dhln)<br><sub>Bài tập bản đồ mức — đề bài và điều kiện ∂h/∂x = 0</sub> |
+| 18 | [Contour plot problem — checking tangent points and sign of ∂h/∂y](#node-rcwu22v)<br><sub>Bài tập bản đồ mức — kiểm tra tiếp điểm và dấu của ∂h/∂y</sub> |
+
+---
+
 <a id="node-ssgomfm"></a>
 
 <br>
 
 <a id="node-pznee55"></a>
+
+## Partial derivatives and gradients — review of definition and notation
+<sub>Đạo hàm riêng và gradient — ôn tập định nghĩa và ký hiệu</sub>
 
 <p align="center"><kbd><img src="assets/6iu95ftwbmd.png" width="80%"></kbd></p>
 
@@ -33,7 +73,8 @@
 
 <a id="node-wbk9xic"></a>
 
-### Gradient and Linear Approximation
+### Partial derivatives and gradients — total differential and linear approximation
+<sub>Đạo hàm riêng và gradient — vi phân toàn phần và xấp xỉ tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/knbl2vjcudh.png" width="80%"></kbd></p>
 
@@ -67,6 +108,9 @@
 
 <a id="node-k67552w"></a>
 
+#### Partial derivatives and gradients — tangent plane approximation interpretation
+<sub>Đạo hàm riêng và gradient — ý nghĩa của xấp xỉ mặt phẳng tiếp diện</sub>
+
 <p align="center"><kbd><img src="assets/b0yxdn4fbiq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -85,7 +129,8 @@
 
 <a id="node-oqny49o"></a>
 
-##### Tangent Plane and Normal Vector
+##### Partial derivatives and gradients — geometric properties of the gradient vector
+<sub>Đạo hàm riêng và gradient — tính chất hình học của vector gradient</sub>
 
 <p align="center"><kbd><img src="assets/0afnst1o72um.png" width="80%"></kbd></p>
 
@@ -103,11 +148,14 @@
 >
 > Còn hướng thì ∇f sẽ chỉ về hướng mà f tăng lên nhanh nhất
 
-**🔗 See also:** [linked note](./lec_12_gradient_directional_derivative_tangent_plane.md#node-ttjrg7j)
+**🔗 See also:** [Gradient ⊥ level surface — statement](./lec_12_gradient_directional_derivative_tangent_plane.md#node-ttjrg7j)
 
 <br>
 
 <a id="node-b3jtrsy"></a>
+
+###### Partial derivatives and gradients — motivation via partial differential equations
+<sub>Đạo hàm riêng và gradient — động lực từ phương trình đạo hàm riêng</sub>
 
 <p align="center"><kbd><img src="assets/w439oafr6on.png" width="80%"></kbd></p>
 
@@ -125,6 +173,9 @@
 <br>
 
 <a id="node-q13d04i"></a>
+
+###### Extrema — critical points and second derivative test
+<sub>Cực trị — điểm tới hạn và kiểm tra đạo hàm cấp hai</sub>
 
 <p align="center"><kbd><img src="assets/yts5nc8urhh.png" width="80%"></kbd></p>
 
@@ -145,6 +196,9 @@
 <br>
 
 <a id="node-3xrncib"></a>
+
+###### Extrema — local versus global extrema and boundary checking
+<sub>Cực trị — cực trị địa phương với toàn cục và kiểm tra biên</sub>
 
 <p align="center"><kbd><img src="assets/s0do5mp3ve.png" width="80%"></kbd></p>
 
@@ -169,6 +223,9 @@
 
 <a id="node-12zgkf3"></a>
 
+###### Extrema — application to least squares
+<sub>Cực trị — ứng dụng vào phương pháp bình phương bé nhất</sub>
+
 <p align="center"><kbd><img src="assets/rv5hlx5g61q.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -178,6 +235,9 @@
 <br>
 
 <a id="node-b2m948t"></a>
+
+###### Chain rule — statement via total differentials
+<sub>Quy tắc dây chuyền — phát biểu qua vi phân toàn phần</sub>
 
 <p align="center"><kbd><img src="assets/f7qwxtudedo.png" width="80%"></kbd></p>
 
@@ -207,6 +267,9 @@
 
 <a id="node-8x5mrt6"></a>
 
+###### Chain rule — intuitive meaning of summing rate contributions
+<sub>Quy tắc dây chuyền — ý nghĩa trực quan của việc cộng các tốc độ thay đổi</sub>
+
 <p align="center"><kbd><img src="assets/q6zh32y2wp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -233,7 +296,8 @@
 
 <a id="node-7wnt4tc"></a>
 
-###### Lagrange Multipliers
+###### Lagrange multipliers — geometric intuition and condition ∇f = λ∇g
+<sub>Nhân tử Lagrange — trực giác hình học và điều kiện ∇f = λ∇g</sub>
 
 <p align="center"><kbd><img src="assets/qsco3bkoxtb.png" width="80%"></kbd></p>
 
@@ -267,11 +331,14 @@
 > Gs cũng nhắc lại có thể bài toán trở nên phức tạp nhưng cũng có thể
 > đơn giản (theo link xanh lá)
 
-**🔗 See also:** [Lagrange Multipliers Optimization Example](./lec_13_lagrange_multiplier.md#node-q433w3t) · [Parallel Gradients of Level Curves](./lec_13_lagrange_multiplier.md#node-h0mt9ko)
+**🔗 See also:** [Distance to hyperbola — general difficulty of solving nonlinear systems](./lec_13_lagrange_multiplier.md#node-q433w3t) · [Geometric condition — tangent curves imply parallel normal gradients](./lec_13_lagrange_multiplier.md#node-h0mt9ko)
 
 <br>
 
 <a id="node-w35fkqx"></a>
+
+###### Constrained partial derivatives — problem formulation and notation
+<sub>Đạo hàm riêng có ràng buộc — thiết lập bài toán và ký hiệu</sub>
 
 <p align="center"><kbd><img src="assets/p73oyxchs2l.png" width="80%"></kbd></p>
 
@@ -288,6 +355,9 @@
 <br>
 
 <a id="node-qoexmif"></a>
+
+###### Constrained partial derivatives — method 1: using differentials
+<sub>Đạo hàm riêng có ràng buộc — cách 1: sử dụng vi phân</sub>
 
 <p align="center"><kbd><img src="assets/ei8d91sa6f9.png" width="80%"></kbd></p>
 
@@ -319,6 +389,9 @@
 <br>
 
 <a id="node-5aszwmz"></a>
+
+###### Constrained partial derivatives — method 2: using the chain rule
+<sub>Đạo hàm riêng có ràng buộc — cách 2: sử dụng quy tắc dây chuyền</sub>
 
 <p align="center"><kbd><img src="assets/ruj26q58f1.png" width="80%"></kbd></p>
 
@@ -356,6 +429,9 @@
 
 <a id="node-4wv3ig8"></a>
 
+###### Constrained partial derivatives — equivalence of both methods
+<sub>Đạo hàm riêng có ràng buộc — tính tương đương của hai phương pháp</sub>
+
 <p align="center"><kbd><img src="assets/01pi5hq7z7zb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -370,7 +446,8 @@
 
 <a id="node-zrft1oj"></a>
 
-###### Chain Rule and Directional Derivatives
+###### Directional derivatives — definition and dot product formula
+<sub>Đạo hàm theo hướng — định nghĩa và công thức tích vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/d3n5qj2ayhv.png" width="80%"></kbd></p>
 
@@ -385,6 +462,9 @@
 <br>
 
 <a id="node-xi0dhln"></a>
+
+###### Contour plot problem — problem statement and condition ∂h/∂x = 0
+<sub>Bài tập bản đồ mức — đề bài và điều kiện ∂h/∂x = 0</sub>
 
 <p align="center"><kbd><img src="assets/hgm3kmf0a0i.png" width="80%"></kbd></p>
 
@@ -406,6 +486,9 @@
 <br>
 
 <a id="node-rcwu22v"></a>
+
+###### Contour plot problem — checking tangent points and sign of ∂h/∂y
+<sub>Bài tập bản đồ mức — kiểm tra tiếp điểm và dấu của ∂h/∂y</sub>
 
 <p align="center"><kbd><img src="assets/o44wqumzk.png" width="80%"></kbd></p>
 
