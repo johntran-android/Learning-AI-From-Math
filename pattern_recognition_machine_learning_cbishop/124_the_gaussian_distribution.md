@@ -1,6 +1,6 @@
 # 1.2.4 The Gaussian distribution
 
-📊 **Progress:** `10` Notes | `14` Screenshots | `8` AI Reviews
+📊 **Progress:** `10` Notes | `14` Screenshots | `9` AI Reviews
 
 ---
 
@@ -1635,6 +1635,34 @@
 > σ² Nhưng trong EE364a, ta biết cái vụ nếu ta có hàm f(x, y), thì có thể maximize over x trước sau
 > đó maximize over y: sup_x,y f(x,) = sup_x [sup_y f(x,y)] = sup_y [sup_x f(x,uy)]. Có thể là ông đang 
 > nói đến việc ta có thể giải bài toán maximize over μ  trước rồi giải bài toán maximize over σ² sau.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+>
+> Ghi chú rất chi tiết, tự thực hiện đầy đủ và chính xác các bước biến đổi đạo hàm để tìm MLE cho phân phối chuẩn. Cần lưu ý lại điều kiện ma trận Hessian xác định âm và sửa một lỗi gõ nhỏ ở công thức kết luận.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Phải chứng minh det của Hessian âm."*
+>
+> Sai tiêu chuẩn ma trận xác định âm (negative definite) cấp 2x2. Để ma trận 2x2 xác định âm (cực đại địa phương), hai giá trị riêng phải âm, dẫn tới tr(H) < 0 (hoặc H_11 < 0) và det(H) > 0. Nếu det(H) < 0 thì ma trận không xác định (indefinite), điểm tới hạn sẽ là điểm yên ngựa (saddle point).
+>
+> **2.** *"μ_ML = (1/N) Σi=1:N (xi) / N"*
+>
+> Lỗi gõ thừa: biểu thức bị chia cho N hai lần (vừa có 1/N ở trước vừa có / N ở cuối).
+>
+> **3.** *"log L(𝐱|μ, σ²) = log { (1/σ√2π)ⁿ exp[(1/2σ²) Σi=1:n -(xi-μ)²] }"*
+>
+> Đảo nhầm vị trí tham số và dữ liệu trong ký hiệu hàm likelihood; đúng quy ước nên viết là L(μ, σ²|𝐱) hoặc ln p(𝐱|μ, σ²).
+>
+>
+> **✓ Strengths**
+> - Tự triển khai biến đổi log-likelihood và tính đạo hàm riêng theo cả μ và σ² rất chi tiết, chính xác từng bước áp dụng chain rule.
+> - Hiểu rõ bản chất thống kê: phân biệt rõ giữa estimator (hàm của mẫu ngẫu nhiên W(X)) và estimate (giá trị cụ thể trên mẫu quan sát x).
+> - Nắm bắt chính xác ý nghĩa của tính tách rời (decoupling) trong việc tối ưu đồng thời hai tham số của phân phối chuẩn.
+>
+> **💡 Deeper notes**
+> - Thực chất Bishop nhấn mạnh 'decouples' ở chỗ phương trình đạo hàm theo μ bằng 0 triệt tiêu hoàn toàn σ² (không còn phụ thuộc σ²), cho phép giải độc lập ra μ_ML mà không cần thông tin về σ², rồi mới thế μ_ML vào phương trình của σ².
 
 **🔗 See also:** [Maximum likelihood — connection to point estimation and sum-of-squares error](./125_curve_fitting_re_visited.md#node-r1gqc9l)
 
