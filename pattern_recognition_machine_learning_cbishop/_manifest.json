@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1798536287275,
+  "publishedAt": 1798696547423,
   "sections": [
     {
       "title": "📋 Overview",
@@ -108,7 +108,7 @@
       "title": "2.3.0 Gaussian Distribution",
       "path": "pattern_recognition_machine_learning_cbishop/230_gaussian_distribution.md",
       "noteCount": 16,
-      "imageCount": 35
+      "imageCount": 37
     },
     {
       "title": "2.3.1 Conditional Gaussian",
@@ -327,16 +327,16 @@
       "imageCount": 7
     },
     {
-      "title": "4.1.1 Discriminant Functions",
-      "path": "pattern_recognition_machine_learning_cbishop/411_discriminant_functions.md",
-      "noteCount": 1,
-      "imageCount": 3
-    },
-    {
       "title": "4.1.3 Least squares for classification",
       "path": "pattern_recognition_machine_learning_cbishop/413_least_squares_for_classification.md",
       "noteCount": 7,
       "imageCount": 13
+    },
+    {
+      "title": "4.1.1 Discriminant Functions",
+      "path": "pattern_recognition_machine_learning_cbishop/411_discriminant_functions.md",
+      "noteCount": 1,
+      "imageCount": 3
     },
     {
       "title": "4.1.4 Fisher's linear discriminant",
@@ -652,8 +652,16 @@
     }
   ],
   "totalNotes": 554,
-  "totalImages": 979,
+  "totalImages": 981,
   "videos": [
+    {
+      "id": "_2zhOfLpscY",
+      "title": "Làm sao chứng minh kỳ vọng của phân phối Gaussian bằng μ?",
+      "uploadedAt": 1798693682791,
+      "at": [
+        "2.3.0 Gaussian Distribution"
+      ]
+    },
     {
       "id": "ycaqhgLsrg8",
       "title": "Tự học Bishop PRML (3.5): Tại sao không thể tích phân hoàn toàn theo alpha và beta?",
