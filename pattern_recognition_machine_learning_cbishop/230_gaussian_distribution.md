@@ -1,6 +1,6 @@
 # 2.3.0 Gaussian Distribution
 
-📊 **Progress:** `16` Notes | `35` Screenshots | `16` AI Reviews
+📊 **Progress:** `16` Notes | `37` Screenshots | `16` AI Reviews
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**16 note · 5 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**16 note · 6 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -26,7 +26,7 @@
 | 9 | [Gaussian normalization — jacobian of the orthogonal transformation](#node-1j3i0ue)<br><sub>Chuẩn hóa Gaussian — định thức Jacobian của phép đổi biến trực giao</sub> | [▶ Video 5](https://youtu.be/hyT-_Ix70go)<br><sub>Tự học Bishop PRML (2.3, P5): Vì sao đổi biến theo vectơ riêng làm các biến độc lập?</sub> |
 | 10 | [Gaussian normalization — factorization into independent 1D Gaussians](#node-1vavixz)<br><sub>Chuẩn hóa Gaussian — phân tích thành tích các Gaussian 1 chiều độc lập</sub> |  |
 | | **Section 2.3 — Moments of the Gaussian distribution** · Mục 2.3 — Các moment của phân phối Gaussian | |
-| 11 | [Gaussian moments — first moment: expectation Ex = μ](#node-tx5105q)<br><sub>Moment Gaussian — moment bậc một: kỳ vọng Ex = μ</sub> |  |
+| 11 | [Gaussian moments — first moment: expectation Ex = μ](#node-tx5105q)<br><sub>Moment Gaussian — moment bậc một: kỳ vọng Ex = μ</sub> | [▶ Video 6](https://www.youtube.com/watch?v=_2zhOfLpscY)<br><sub>Làm sao chứng minh kỳ vọng của phân phối Gaussian bằng μ?</sub> |
 | 12 | [Gaussian moments — second moments: outer product matrix Exxᵀ](#node-b5enpfj)<br><sub>Moment Gaussian — moment bậc hai: ma trận tích ngoài Exxᵀ</sub> |  |
 | 13 | [Gaussian moments — evaluating Ezzᵀ via symmetry and eigendecomposition](#node-4n8u0a8)<br><sub>Moment Gaussian — tính Ezzᵀ bằng tính đối xứng và phân rã riêng</sub> |  |
 | 14 | [Gaussian moments — covariance matrix covx = Σ](#node-gig7x9a)<br><sub>Moment Gaussian — ma trận hiệp phương sai covx = Σ</sub> |  |
@@ -170,7 +170,7 @@
 ##### Gaussian geometry — symmetry of the covariance matrix
 <sub>Hình học Gaussian — tính đối xứng của ma trận hiệp phương sai</sub>
 
-> ▶ **Video 1/5** bắt đầu ở note này (note 4/16) · [Video 2 ↓](#node-ulmctg7) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/6** bắt đầu ở note này (note 4/16) · [Video 2 ↓](#node-ulmctg7) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/cdbd2fg9wmk.png" width="80%"></kbd></p>
 
@@ -340,7 +340,7 @@
 ###### Gaussian geometry — eigendecomposition of covariance matrix
 <sub>Hình học Gaussian — phân rã riêng của ma trận hiệp phương sai</sub>
 
-> ▶ **Video 2/5** bắt đầu ở note này (note 5/16) · [↑ Video 1](#node-ubkik90) · [Video 3 ↓](#node-c9cpfzj) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/6** bắt đầu ở note này (note 5/16) · [↑ Video 1](#node-ubkik90) · [Video 3 ↓](#node-c9cpfzj) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/efqvqjj52w5.png" width="80%"></kbd></p>
 
@@ -443,7 +443,7 @@
 ###### Gaussian geometry — coordinate transformation into eigenvector basis
 <sub>Hình học Gaussian — đổi tọa độ sang cơ sở vector riêng</sub>
 
-> ▶ **Video 3/5** bắt đầu ở note này (note 6/16) · [↑ Video 2](#node-ulmctg7) · [Video 4 ↓](#node-1mvawof) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 3/6** bắt đầu ở note này (note 6/16) · [↑ Video 2](#node-ulmctg7) · [Video 4 ↓](#node-1mvawof) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/tpqdysnql6.png" width="80%"></kbd></p>
 
@@ -783,7 +783,7 @@
 ###### Gaussian geometry — positivity of eigenvalues and positive definiteness
 <sub>Hình học Gaussian — tính dương của giá trị riêng và tính xác định dương</sub>
 
-> ▶ **Video 4/5** bắt đầu ở note này (note 8/16) · [↑ Video 3](#node-c9cpfzj) · [Video 5 ↓](#node-1j3i0ue) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 4/6** bắt đầu ở note này (note 8/16) · [↑ Video 3](#node-c9cpfzj) · [Video 5 ↓](#node-1j3i0ue) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/ubfq8ck4isc.png" width="80%"></kbd></p>
 
@@ -958,7 +958,7 @@
 ###### Gaussian normalization — jacobian of the orthogonal transformation
 <sub>Chuẩn hóa Gaussian — định thức Jacobian của phép đổi biến trực giao</sub>
 
-> ▶ **Video 5/5** bắt đầu ở note này (note 9/16) · [↑ Video 4](#node-1mvawof) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 5/6** bắt đầu ở note này (note 9/16) · [↑ Video 4](#node-1mvawof) · [Video 6 ↓](#node-tx5105q) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/mjoueeexi2o.png" width="80%"></kbd></p>
 
@@ -1585,10 +1585,510 @@
 ###### Gaussian moments — first moment: expectation E[x] = μ
 <sub>Moment Gaussian — moment bậc một: kỳ vọng E[x] = μ</sub>
 
+> ▶ **Video 6/6** bắt đầu ở note này (note 11/16) · [↑ Video 5](#node-1j3i0ue) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/nfec6grlboc.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/3msbwbgwboc.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/f4tci13bsda.png" width="80%"></kbd></p>
+
 > [!NOTE]
-> Tiếp, có thể hiểu đoạn này là gs nói rằng ta sẽ xem xét các moment của nó. Từ Stat110 mình đã biết, nói về moment, khái niệm moment của distribution, được define như sau: moment bậc n là E\[𝐗ⁿ\]. Và như vậy **moment bậc 1, chính là mean** của distribution, E𝐗. Còn **moment bậc 2**, E𝐗², sẽ giúp ta tính **variance** với công thức Var𝐗 = E𝐗² - (E𝐗)².
+> X \~ 𝒩(μ, σ²). pdf f(x|μ, σ²) = 1/√(2πσ²) exp\[-(x-μ)²/2σ²\]
+>
+>
+>
+> EX = μ, VarX = σ²
+>
+>
+>
+> μ: mean, σ²: variance
+>
+>
+>
+> 𝐗, 𝒩(𝛍, 𝚺) f(𝐱|𝛍, 𝚺) = (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) exp\[-(1/2)(𝐱-𝛍)ᵀ𝚺⁻¹(𝐱-𝛍)\]
+>
+>
+>
+> E\[𝐗\] = 𝛍 → 𝛍 = mean
+>
+>
+>
+> X \~ f(x), E\[X\] = ∫xf(x)dx
+>
+>
+>
+> 𝐗 \~ f(𝐱), E\[𝐗\] =∫𝐱f(𝐱)d𝐱
+>
+>
+>
+> =∫𝐱 (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) exp\[-(1/2)(𝐱-𝛍)ᵀ𝚺⁻¹(𝐱-𝛍)\] d𝐱
+>
+>
+>
+> = (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝐱 exp\[-(1/2)(𝐱-𝛍)ᵀ𝚺⁻¹(𝐱-𝛍)\] d𝐱
+>
+>
+>
+> Xét ∫𝐱 exp\[-(1/2)(𝐱-𝛍)ᵀ𝚺⁻¹(𝐱-𝛍)\] d𝐱
+>
+>
+>
+> 𝐳 = 𝐱 - 𝛍 ⇔ 𝐳 + 𝛍 = 𝐱
+>
+>
+>
+> Tích phân trở thành ∫(𝐳 + 𝛍) exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\] d𝐳
+>
+>
+>
+> ∫(𝐳 exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\] + 𝛍 exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]) d𝐳
+>
+>
+>
+> = ∫𝐳 exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳 + ∫𝛍 exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\] d𝐳
+>
+>
+>
+> Bổ sung (1/2π)^(D/2) (1/|det 𝚺|)^(1/2)
+>
+>
+>
+> (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) \[∫𝐳 exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳 + ∫𝛍 exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\] d𝐳\]
+>
+>
+>
+> = (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝐳 exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳
+>
+>
+>
+> \+ (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝛍 exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\] d𝐳\]
+>
+>
+>
+> ---
+>
+>
+>
+> Xét 𝛍 ∫(1/2π)^(D/2) (1/|det 𝚺|)^(1/2) exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\] d𝐳\]
+>
+>
+>
+> = 𝛍 × 1 (do yêu cầu hợp lệ của một hàm pdf 𝒩(𝐳|𝟎, 𝚺)
+>
+>
+>
+> Xét (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝐳 exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳
+>
+>
+>
+> ∫𝐳 exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳 = 0
+>
+>
+>
+> Lí do: 𝐳 exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\] là hàm lẻ.
+>
+>
+>
+> f(-x) = - f(x)
+>
+>
+>
+> f(𝐳) = 𝐳 exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]
+>
+>
+>
+> f(-𝐳) = (-𝐳) exp\[-(1/2)(-𝐳)ᵀ𝚺⁻¹(-𝐳)\] = (-𝐳) exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳)\] - f(𝐳)
+>
+>
+>
+> E\[𝐗\] = 𝛍
+>
+>
+>
+> Cov(𝐗, 𝐗) = 𝚺
+>
+>
+>
+> Cov(X, Y) = E\[(X-EX)(Y-EY)\]
+>
+>
+>
+> Cov(𝐗, 𝐘) = E\[(𝐗-E𝐗)(𝐘-E𝐘)ᵀ\]
+>
+>
+>
+> Cov(𝐗, 𝐗) = E\[(𝐗-E𝐗)(𝐗-E𝐗)ᵀ\] = E\[(𝐗-E𝐗)(𝐗ᵀ-(E𝐗)ᵀ)\]
+>
+>
+>
+> = E\[𝐗𝐗ᵀ-E(𝐗)𝐗ᵀ-𝐗(E𝐗)ᵀ+E(𝐗)(E𝐗)ᵀ\]
+>
+>
+>
+> = E\[𝐗𝐗ᵀ\] - E\[E(𝐗)𝐗ᵀ\] - E\[𝐗(E𝐗)ᵀ\] + E\[E(𝐗)(E𝐗)ᵀ\]
+>
+>
+>
+> = E\[𝐗𝐗ᵀ\] - E\[𝐗\]E\[𝐗ᵀ\] - E\[𝐗\](E\[𝐗\])ᵀ + E(𝐗)(E𝐗)ᵀ
+>
+>
+>
+> = E\[𝐗𝐗ᵀ\] - E\[𝐗\](E\[𝐗\])ᵀ - E\[𝐗\](E\[𝐗\])ᵀ + E\[𝐗\](E\[𝐗\])ᵀ
+>
+>
+>
+> = E\[𝐗𝐗ᵀ\] - E\[𝐗\](E\[𝐗\])ᵀ
+>
+>
+>
+> = E\[𝐗𝐗ᵀ\] - 𝛍𝛍ᵀ
+>
+>
+>
+> Xét: E\[𝐗𝐗ᵀ\]
+>
+>
+>
+> Nhờ LOTUS
+>
+>
+>
+> E\[𝐗𝐗ᵀ\] = ∫𝐱𝐱ᵀ (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) exp\[-(1/2)(𝐱-𝛍)ᵀ𝚺⁻¹(𝐱-𝛍)\]d𝐱
+>
+>
+>
+> = (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝐱𝐱ᵀexp\[-(1/2)(𝐱-𝛍)ᵀ𝚺⁻¹(𝐱-𝛍)\]d𝐱
+>
+>
+>
+> Đổi biến 𝐳 = 𝐱 - 𝛍 ⇔ 𝐱 = 𝐳 + 𝛍, d𝐳 = d𝐱
+>
+>
+>
+> (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫(𝐳𝐳ᵀ + 𝛍𝐳ᵀ + 𝐳𝛍ᵀ + 𝛍𝛍ᵀ)exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳
+>
+>
+>
+> (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝐳𝐳ᵀexp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳
+>
+>
+>
+> \+ (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝛍𝐳ᵀexp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳 (= 0 do hàm odd)
+>
+>
+>
+> \+ (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝐳𝛍ᵀexp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳 (= 0 do hàm odd)
+>
+>
+>
+> \+ (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝛍𝛍ᵀexp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳
+>
+>
+>
+> = (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝐳𝐳ᵀexp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳
+>
+>
+>
+> \+ (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝛍𝛍ᵀexp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳
+>
+>
+>
+>  Xét (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝛍𝛍ᵀexp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳
+>
+>
+>
+> = 𝛍𝛍ᵀ∫(1/2π)^(D/2) (1/|det 𝚺|)^(1/2)exp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳
+>
+>
+>
+> = 𝛍𝛍ᵀ
+>
+>
+>
+> ---
+>
+>
+>
+> E\[𝐗𝐗ᵀ\] = tích phân #1 + 𝛍𝛍ᵀ
+>
+>
+>
+> Cov(𝐗, 𝐗) = E\[𝐗𝐗ᵀ\] - 𝛍𝛍ᵀ = tích phân #1 + 𝛍𝛍ᵀ - 𝛍𝛍ᵀ = tích phân #1
+>
+>
+>
+> Xét tích phân #1: (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝐳𝐳ᵀexp\[-(1/2)𝐳ᵀ𝚺⁻¹𝐳\]d𝐳
+>
+>
+>
+>  𝚺: đối xứng.
+>
+>
+>
+> ---
+>
+>
+>
+> Eigendecomposition: 𝐀, n × n, có đủ n eigenvector độc lập: 𝐬1, 𝐬2,...,𝐬n. λ1, λ2,..λn
+>
+>
+>
+> 𝐒 = là matrix có các cột là 𝐬1, 𝐬2,...,𝐬n.
+>
+>
+>
+> 𝚲 = là matrix chéo có các phần tử đường chéo λ1, λ2,..λn
+>
+>
+>
+> 𝐀 = 𝐒 𝚲 𝐒⁻¹.
+>
+>
+>
+> Nếu 𝐀 đối xứng: ta luôn có thể chọn một n eigenvector 𝐬1, 𝐬2,...,𝐬n orthonormal
+>
+>
+>
+> 𝐀 = 𝐐 𝚲 𝐐⁻¹ = 𝐐 𝚲 𝐐ᵀ
+>
+>
+>
+> ---
+>
+>
+>
+> 𝚺: đối xứng do đó luôn phân tách 𝚺 = 𝐐 𝚲 𝐐ᵀ
+>
+>
+>
+> 𝐐 là matrix có các cột các eigenvector của 𝚺
+>
+>
+>
+> 𝚲 là matrix chéo chứa eigenvalues của 𝚺 trên đường chéo
+>
+>
+>
+> Bishop: đặt 𝐔 là matrix các HÀNG là các eigenvector 𝐮1, 𝐮2,... trực chuẩn của 𝚺
+>
+>
+>
+> 𝚲 là matrix chéo chứa eigenvalues của 𝚺 trên đường chéo
+>
+>
+>
+> 𝚺 = 𝐔ᵀ𝚲 (𝐔ᵀ)ᵀ = 𝐔ᵀ𝚲 𝐔 = Σi=1:n λi 𝐮i𝐮iᵀ = Σi λi 𝐮i𝐮iᵀ
+>
+>
+>
+> 𝐮1, 𝐮2,....là eigenvectors của 𝚺, ứng với eigenvalues λ1, λ2,....
+>
+>
+>
+> 𝐮1, 𝐮2,....là eigenvectors của 𝚺⁻¹, ứng với eigenvalues 1/λ1, 1/λ2,....
+>
+>
+>
+> 𝚺⁻¹ = 𝐔ᵀ𝚲⁻¹ 𝐔 = Σi 𝐮i𝐮iᵀ/λi
+>
+>
+>
+> Thay vào tích phân:
+>
+>
+>
+> (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) ∫𝐳𝐳ᵀexp\[-(1/2)𝐳ᵀ(Σi 𝐮i𝐮iᵀ/λi)𝐳\]d𝐳
+>
+>
+>
+> Xét ∫𝐳𝐳ᵀexp\[-(1/2)𝐳ᵀ(Σi 𝐮i𝐮iᵀ/λi)𝐳\]d𝐳
+>
+>
+>
+> = ∫𝐳𝐳ᵀexp\[-(1/2)(Σi 𝐳ᵀ𝐮i𝐮iᵀ𝐳/λi)\]d𝐳
+>
+>
+>
+> = ∫𝐳𝐳ᵀexp\[-(1/2)(Σi (𝐳ᵀ𝐮i)²/λi)\]d𝐳
+>
+>
+>
+> yi = 𝐳ᵀ𝐮i = 𝐮iᵀ𝐳
+>
+>
+>
+> y1 = 𝐮1ᵀ𝐳, y2 = 𝐮2ᵀ𝐳, ...
+>
+>
+>
+> 𝐲 = g(𝐳) = 𝐔𝐳 ⇒ J = 𝐔.
+>
+>
+>
+> 𝐳 = 𝐔ᵀ𝐲 = Σj yj 𝐮j
+>
+>
+>
+> 𝐐 orthogonal ⇒ 𝐐ᵀ orthogonal
+>
+>
+>
+> 𝐐ᵀ𝐐 = 𝐈 = 𝐐𝐐ᵀ
+>
+>
+>
+> (𝐐ᵀ)(𝐐ᵀ)ᵀ = 𝐈 = (𝐐ᵀ)ᵀ(𝐐ᵀ)
+>
+>
+>
+> |det J| = |det 𝐔| = |det 𝐔ᵀ| = 1
+>
+>
+>
+> d𝐲 = |det J| d𝐳 = d𝐳
+>
+>
+>
+> Đổi biến tích phân:
+>
+>
+>
+> ∫(Σi yi 𝐮i)(Σj yj 𝐮j)ᵀexp\[-(1/2)(Σk yk²/λk)\]d𝐲
+>
+>
+>
+> = Σi Σj ∫ yiyj 𝐮i𝐮jᵀexp\[-(1/2)(Σk yk²/λk)\]d𝐲
+>
+>
+>
+> = Σi Σj 𝐮i𝐮jᵀ ∫yiyj exp\[-(1/2)(Σk yk²/λk)\]d𝐲
+>
+>
+>
+>  Gắn hằng số vào lại:
+>
+>
+>
+> (1/2π)^(D/2) (1/|det 𝚺|)^(1/2) Σi Σj 𝐮i𝐮jᵀ ∫yiyj exp\[-(1/2)(Σk yk²/λk)\]d𝐲
+>
+>
+>
+> Σi Σj 𝐮i𝐮jᵀ ∫ 1/2π)^(D/2) (1/|det 𝚺|)^(1/2) yiyj exp\[-(1/2)(Σk yk²/λk)\]d𝐲
+>
+>
+>
+> Đặt C = (1/2π)^(D/2)
+>
+>
+>
+> Xét ∫ C (1/|det 𝚺|)^(1/2) yiyj exp\[-(1/2)(Σk yk²/λk)\]d𝐲
+>
+>
+>
+> = ∫ C (1/|λ1λ2..|)^(1/2) yiyj exp\[-(1/2)(Σk yk²/λk)\]d𝐲
+>
+>
+>
+> = ∫ C (1/√λ1)..(1/√λD) yiyj exp\[-y1²/2λ1 - y2²/2λ2 - ...\]d𝐲
+>
+>
+>
+> = ∫ C (1/√λ1)..(1/√λD) yiyj exp\[-y1²/2λ1\] exp\[- y2²/2λ2\]..dy1dy2...
+>
+>
+>
+>  = ∫ C \[(1/√λ1)exp\[-y1²/2λ1\]dy1\] ...\[yi(1/√λi)exp\[-yi²/2λi\]dyi\]...\[yj(1/√λj)exp\[-yj²/2λj\]dyj\] ..(1/√λD)exp\[- yD²/2λD\] dyD yiyj 
+>
+>
+>
+>   = ∫ \[(1/√2πλ1)exp\[-y1²/2λ1\]dy1\] ...\[(1/√2πλi) yi exp\[-yi²/2λi\]dyi\]...\[(1/√2πλj)yjexp\[-yj²/2λj\]dyj\] ..\[(1/√2πλD)exp\[- yD²/2λD\] dyD yiyj 
+>
+>
+>
+>  Chia hai trường hợp:
+>
+>
+>
+> Xét i khác j:
+>
+>
+>
+> ∫ \[(1/√2πλ1)exp\[-y1²/2λ1\]dy1\] ...\[(1/√2πλi) yi exp\[-yi²/2λi\]dyi\]...\[(1/√2πλj)yjexp\[-yj²/2λj\]dyj\] ..\[(1/√2πλD)exp\[- yD²/2λD\] dyD
+>
+>
+>
+> ∫ \[(1/√2πλ1)exp\[-y1²/2λ1\]dy1\] × ∫ \[(1/√2πλ2)exp\[-y2²/2λ2\]dy2\] ×...
+>
+>
+>
+> × ∫\[(1/√2πλi) yi exp\[-yi²/2λi\]dyi\] × ....× ∫\[(1/√2πλj)yjexp\[-yj²/2λj\]dyj\] × ....∫\[(1/√2πλD)exp\[- yD²/2λD\] dyD
+>
+>
+>
+>  = 0
+>
+>
+>
+>  Xét i = j
+>
+>
+>
+> ∫ \[(1/√2πλ1)exp\[-y1²/2λ1\]dy1\] ...\[(1/√2πλi) yi²exp\[-yi²/2λi\]dyi\]... ..\[(1/√2πλD)exp\[- yD²/2λD\] dyD
+>
+>
+>
+> = ∫ \[(1/√2πλ1)exp\[-y1²/2λ1\]dy1\] × ...× ∫\[(1/√2πλi) yi²exp\[-yi²/2λi\]dyi\]... .× ∫\[(1/√2πλD)exp\[- yD²/2λD\] dyD
+>
+>
+>
+>  = ∫(1/√2πλi) yi²exp\[-yi²/2λi\]dyi
+>
+>
+>
+>  = E\[Yi²\], Yi \~ 𝒩(0, λi)
+>
+>
+>
+> Var(X) = E\[(X - EX)²\] = E\[X²\] - (EX)² ⇒ E\[X²\] = Var(X) + (EX)²
+>
+>
+>
+> =  Var(Yi) + (E(Yi))²
+>
+>
+>
+> = λi 
+>
+>
+>
+> Tóm lại: Σi Σj 𝐮i𝐮jᵀ ∫ 1/2π)^(D/2) (1/|det 𝚺|)^(1/2) yiyj exp\[-(1/2)(Σk yk²/λk)\]d𝐲
+>
+>
+>
+> = Σi 𝐮i𝐮iᵀλi 
+>
+>
+>
+> = 𝚺
+>
+>
+>
+> Kết thúc phần ghi chú trong video
+>
+>
+>
+>
+>
+> ---
+>
+>
+>
+> Phần ghi chú sau là mình soạn trước đó, có thể dùng cách khác so với video 
+>
+>
+>
+> Tiếp, có thể hiểu đoạn này là gs nói rằng ta sẽ xem xét các moment của nó. Từ Stat110 mình đã biết, nói về moment, khái niệm moment của distribution, được define như sau: moment bậc n là E\[𝐗ⁿ\]. Và như vậy **moment bậc 1, chính là mean** của distribution, E\[𝐗\]. Còn **moment bậc 2**, E𝐗², sẽ giúp ta tính **variance** với công thức Var\[𝐗\] = E\[𝐗\]² - (E\[𝐗\])².
 >
 >
 >
@@ -1632,11 +2132,11 @@
 >
 >
 >
-> Chứng minh cũng dễ: 𝐗 = σZ + μ = g(Z) ⇨ Z = (𝐗-μ)/σ = g⁻¹(𝐗). Dùng change of variable theorem, tính pdf của 𝐗:
+> Chứng minh cũng dễ: X = σZ + μ = g(Z) ⇨ Z = (X-μ)/σ = g⁻¹(X). Dùng change of variable theorem, tính pdf của 𝐗:
 >
 >
 >
-> f𝐗(x) = fZ(z) |dz/dx| = fZ(g⁻¹(x)) |d/dx g⁻¹(x)|
+> fX(x) = fZ(z) |dz/dx| = fZ(g⁻¹(x)) |d/dx g⁻¹(x)|
 >
 >
 >
@@ -1660,7 +2160,7 @@
 >
 >
 >
-> Đến đây ta sẽ dùng linearity để tính E𝐗: E𝐗 = E(σZ + μ) = σE(Z) + E(μ) = σ0 + μ = μ. Giúp kết luận với normal(μ, σ²) thì location μ chính là mean của distribution.
+> Đến đây ta sẽ dùng linearity để tính EX: EX = E(σZ + μ) = σE(Z) + E(μ) = σ0 + μ = μ. Giúp kết luận với normal(μ, σ²) thì location μ chính là mean của distribution.
 >
 >
 >
@@ -1668,7 +2168,7 @@
 >
 >
 >
-> Chú ý, thường thì ta cứ nghe người ta nói rằng nói normal(μ, σ²) thì mean là μ, variance là σ². Tuy nhiên, đó là kết luận, ta phải chứng minh. Và việc chứng minh chính là như trên vừa làm: Chứng minh nếu 𝐗 có pdf là 1/√(2πσ²) exp\[-(x-μ)²/2σ²\] thì E𝐗 = μ.
+> Chú ý, thường thì ta cứ nghe người ta nói rằng nói normal(μ, σ²) thì mean là μ, variance là σ². Tuy nhiên, đó là kết luận, ta phải chứng minh. Và việc chứng minh chính là như trên vừa làm: Chứng minh nếu X có pdf là 1/√(2πσ²) exp\[-(x-μ)²/2σ²\] thì EX = μ.
 >
 >
 >
@@ -1716,7 +2216,11 @@
 >
 >
 >
-> 𝐗ét term thứ nhất, và xét cái cụm ∫ 𝐳 exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] d𝐳, ta sẽ thấy mr Bishop dùng lập luận y chang: vì hàm exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] là hàm chẵn, do exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] = exp\[-(1/2) (-𝐳)ᵀ 𝚺⁻¹ (-𝐳)\], nên 𝐳 exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] là hàm lẻ. Và vì vậy khi tích phân trên toàn miền sẽ ra 0.
+> ---
+>
+>
+>
+> Xét term thứ nhất, và xét cái cụm ∫ 𝐳 exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] d𝐳, ta sẽ thấy mr Bishop dùng lập luận y chang: vì hàm exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] là hàm chẵn, do exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] = exp\[-(1/2) (-𝐳)ᵀ 𝚺⁻¹ (-𝐳)\], nên 𝐳 exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] là hàm lẻ. Và vì vậy khi tích phân trên toàn miền sẽ ra 0.
 >
 >
 >
@@ -1724,7 +2228,7 @@
 >
 >
 >
-> Nên ông mới nói "*the term in z in the factor (z + μ) will vanish by symmetry*" là vậy.
+> Nên ông mới nói "the term in z in the factor (z + μ) will vanish by symmetry" là vậy.
 >
 >
 >
@@ -1736,7 +2240,7 @@
 >
 >
 >
-> Để làm tiếp, đưa μ ra ngoài tích phân, thật ra là đưa hẳn ra ngoài luôn
+> Để làm tiếp, đưa 𝛍 ra ngoài
 >
 >
 >
@@ -1756,7 +2260,9 @@
 >
 >
 >
-> Kết quả term 2 bằng 𝛍. giúp ta có E𝐗 = 𝛍, giúp chứng minh μ chính là mean của Normal(𝛍, Σ).
+> Kết quả term 2 bằng 𝛍. giúp ta có E\[𝐗\] = 𝛍, giúp chứng minh μ chính là mean của Normal(𝛍, 𝚺).
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=_2zhOfLpscY)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -1786,7 +2292,7 @@
 >
 >
 >
-> > Dừng lại chút để nói rõ thêm về cái này: Vì sao E\[**𝐗𝐗**ᵀ\] là matrix? → à đơn giản là vì **𝐗𝐗**ᵀ (𝐗 nhân với 𝐗 transpose), thì đây chính là outer product của vector 𝐗 và chính nó, kết quả, như đã biết trong MIT 1806, sẽ là một rank 1 matrix. (sẵn nói luôn cho vui, vì sao rank 1? Là vì ta sẽ coi đây là phép nhân hai matrix có shape D-1 nhân với matrix 1-D, theo góc nhìn thứ hai khi nhân matrix A với B, thì cột j của AB là linear combination các cột của A bởi hệ số là cột j của B. Vậy thì A=𝐗 là matrix có mỗi 1 cột, nên cột j của AB=**𝐗𝐗**ᵀ sẽ là chỉ là phần tử thứ j của vector 𝐗 nhân với cột của A, tức là vector 𝐗, như vậy có thể thấy mọi cột của **𝐗𝐗**ᵀ đều chỉ là vector 𝐗 nhân với một số nào đó, là phần tử của vector 𝐗, vậy nên chắc chắn nó chỉ có duy nhất một cột độc lập ⇨ rank = 1.)
+> Dừng lại chút để nói rõ thêm về cái này: Vì sao E\[𝐗𝐗ᵀ\] là matrix? → à đơn giản là vì 𝐗𝐗ᵀ (𝐗 nhân với 𝐗 transpose), thì đây chính là outer product của vector 𝐗 và chính nó, kết quả, như đã biết trong MIT 1806, sẽ là một rank 1 matrix. (sẵn nói luôn cho vui, vì sao rank 1? Là vì ta sẽ coi đây là phép nhân hai matrix có shape D-1 nhân với matrix 1-D, theo góc nhìn thứ hai khi nhân matrix A với B, thì cột j của AB là linear combination các cột của A bởi hệ số là cột j của B. Vậy thì A=𝐗 là matrix có mỗi 1 cột, nên cột j của AB=𝐗𝐗ᵀ sẽ là chỉ là phần tử thứ j của vector 𝐗 nhân với cột của A, tức là vector 𝐗, như vậy có thể thấy mọi cột của 𝐗𝐗ᵀ đều chỉ là vector 𝐗 nhân với một số nào đó, là phần tử của vector 𝐗, vậy nên chắc chắn nó chỉ có duy nhất một cột độc lập ⇨ rank = 1.)
 >
 >
 >
@@ -1794,7 +2300,15 @@
 >
 >
 >
+> ---
+>
+>
+>
 > (Lại phải nhắc lại phòng khi có người đọc bản note của mình đó là ở sách này gs Bishop ko dùng cách quy ước kí hiệu thông thường của toán học thống kê xác suất như trong sách Casella, Stat110 - Havard đó là viết hoa với tên biến, viết thường với giá trị biến, tuy vậy ông vẫn viết đậm ở vector, viết nét mảnh ở biến scalar. Cách làm này có thể có chút tiện lợi nhưng với mình là người học Stat110 và Casella, việc này khiến nó thấy sao sao á, nên mình sẽ vẫn theo kí hiệu của Stat110 và Casella, trong đó ngoài chuyện viết hoa, thường, mình sẽ thường dùng chữ f để chỉ phân phối xác suất thay vì p. Có thể qua bối cảnh khác ở những chương sau, ta sẽ có lúc phải theo cách ghi của gs Bishop.)
+>
+>
+>
+> ---
 >
 >
 >
@@ -1802,23 +2316,35 @@
 >
 >
 >
-> Thật ra chỉ là theo định nghĩa của kì vọng và LOTUS, E𝐗 là weighted average của các possible value của 𝐗, với weight là xác suất tương ứng: P(𝐗=x) (giả sử xét discrete random variable 𝐗) ⇨ E𝐗 = Σ{mọi possible value x của 𝐗} xP(𝐗=x), và với continous variable thì E𝐗 = ∫xf𝐗(x)dx với f𝐗(x) là pdf của 𝐗.
+> Thật ra chỉ là theo định nghĩa của kì vọng và LOTUS:
 >
 >
 >
-> Thế thì, giả sử ta có Y = g(𝐗), thì đáng lẽ để tính EY ta phải tìm pdf/pmf của Y. Nhưng LOTUS cho phép tính EY mà chỉ việc xài luôn pdf/pmf của 𝐗: EY = Eg(𝐗) = ∫g(x)f𝐗(x)dx.
+> ---
 >
 >
 >
-> Tiếp, giả sử ta có hai biến 𝐗,Y. và muốn tính kì vọng của Z với Z = g(𝐗,Y). Thì ta cũng có cái gọi là 2D LOTUS, cho phép tính EZ mà chỉ cần dùng joint pdf của 𝐗, Y kí hiệu f𝐗,Y(x,y) chứ khỏi phải dùng pdf/pmf của Z: EZ = ∫∫g(x,y)f𝐗,Y(x,y)dxdy.
+> Ôn nhanh: E\[X\] là weighted average của các possible value của X, với weight là xác suất tương ứng: P(X=x) (giả sử xét discrete random variable X) ⇨ E\[X\] = Σ{mọi possible value x của X} xP(X=x), và với continous variable thì E\[X\] = ∫xfX(x)dx với fX(x) là pdf của X.
 >
 >
 >
-> Vậy thì quay lại đây cũng y chang vậy, như đã nói, E\[𝐗𝐗ᵀ\] là matrix mà mỗi phần tử ij là E\[𝐗i𝐗j\]. Vậy thì E\[𝐗i𝐗j\] có thể thấy nó chính là E\[g(𝐗i,𝐗j)\] với g(xi,xj) = xixj. Nên theo 2D LOTUS, ta có E\[𝐗i𝐗j\] = ∫∫xixj f𝐗i𝐗j(xi,xj)dxidxj.
+> Thế thì, giả sử ta có Y = g(X), thì đáng lẽ để tính EY ta phải tìm pdf/pmf của Y. Nhưng LOTUS cho phép tính EY mà chỉ việc xài luôn pdf/pmf của X: EY = Eg(X) = ∫g(x)fX(x)dx.
 >
 >
 >
-> Tuy nhiên, ta có thể coi 𝐗i𝐗j là một hàm của 𝐗1,𝐗2,...𝐗D luôn: ví dụ g(x1,x2,...xD) = x1x2, vẫn được, để rồi khi đó thay vì 2D LOTUS, ta có D-D LOTUS luôn: E\[𝐗i𝐗j\] = E\[g(𝐗1,𝐗2,...𝐗D)\]
+> Tiếp, giả sử ta có hai biến X,Y. và muốn tính kì vọng của Z với Z = g(X,Y). Thì ta cũng có cái gọi là 2D LOTUS, cho phép tính EZ mà chỉ cần dùng joint pdf của X, Y kí hiệu fX,Y(x,y) chứ khỏi phải dùng pdf/pmf của Z: EZ = ∫∫g(x,y)fX,Y(x,y)dxdy.
+>
+>
+>
+> ---
+>
+>
+>
+> Vậy thì quay lại đây cũng y chang vậy, như đã nói, E\[𝐗𝐗ᵀ\] là matrix mà mỗi phần tử ij là E\[XiXj\]. Vậy thì E\[XiXj\] có thể thấy nó chính là E\[g(Xi,Xj)\] với g(xi,xj) = xixj. Nên theo 2D LOTUS, ta có E\[XiXj\] = ∫∫xixj fXiXj(xi,xj)dxidxj.
+>
+>
+>
+> Tuy nhiên, ta có thể coi XiXj là một hàm của X1,X2,...XD luôn: ví dụ g(x1,x2,...xD) = x1x2, vẫn được, để rồi khi đó thay vì 2D LOTUS, ta có D-D LOTUS luôn: E\[XiXj\] = E\[g(X1,X2,...XD)\]
 >
 >
 >
@@ -1826,15 +2352,15 @@
 >
 >
 >
-> (f(x1,..xD) là joint pdf của 𝐗1,..𝐗D), nói cách khác chính là f𝐗(𝐱), mà đang xét ở đây là pdf của N(𝛍, **Σ**) đó
+> (f(x1,..xD) là joint pdf của X1,..,XD), nói cách khác chính là f𝐗(𝐱), mà đang xét ở đây là pdf của 𝒩(𝛍, 𝚺) đó
 >
 >
 >
-> viết gọn lại thành:
+> viết gọn lại thành: ∫ xixj f(𝐱)d𝐱.
 >
 >
 >
-> ∫ xixj f(𝐱)d𝐱.
+> ---
 >
 >
 >
@@ -1842,15 +2368,23 @@
 >
 >
 >
-> > Và, như vậy ta sẽ thể hiện E\[**𝐗𝐗**ᵀ\] = ∫ **xx**ᵀ f(𝐱)d𝐱. Vì sao, hiểu thế này: **xx**ᵀ là matrix DxD có phần tử ij là xixj. Còn f(𝐱) thì là scalar, là giá trị pdf tại 𝐱, nên **xx**ᵀ f(𝐱) là matrix nhân scalar = matrix, có phần tử ij là \[xixj f(𝐱)\]. Còn việc lấy tích phân, thì ∫ **xx**ᵀ f(𝐱)d𝐱 sẽ chỉ là tổng của vô số matrix, để kết qủa là matrix có phần tử ij là tổng của vô số phần tử ij của các matrix đó, chính là ∫ xixj f(𝐱)d𝐱.
+> ---
 >
 >
 >
-> Như vậy khi đã hiểu E\[**𝐗𝐗**ᵀ\] = ∫ **xx**ᵀ f(𝐱)d𝐱, chỉ việc thay f(𝐱) pdf của Normal(𝛍, Σ) vào:
+> Và, như vậy ta sẽ thể hiện E\[𝐗𝐗ᵀ\] = ∫ 𝐱𝐱ᵀ f(𝐱)d𝐱.
+> Vì sao? hiểu thế này: 𝐱𝐱ᵀ là matrix D × D có phần tử ij là xixj. Còn f(𝐱) thì là scalar, là giá trị pdf tại 𝐱, nên 𝐱𝐱ᵀ f(𝐱) là matrix nhân scalar = matrix, có phần tử ij là \[xixj f(𝐱)\]. Còn việc lấy tích phân, thì ∫ 𝐱𝐱ᵀ f(𝐱)d𝐱 sẽ chỉ là tổng của vô số matrix, để kết qủa là matrix có phần tử ij là tổng của vô số phần tử ij của các matrix đó, chính là ∫ xixj f(𝐱)d𝐱.
+>
+>
+> ---
 >
 >
 >
-> E\[**𝐗𝐗**ᵀ\] = ∫ **xx**ᵀ \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] exp {-(1/2)(𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍)} d𝐱
+> Như vậy khi đã hiểu E\[**𝐗𝐗**ᵀ\] = ∫ 𝐱𝐱ᵀ f(𝐱)d𝐱, chỉ việc thay f(𝐱) pdf của Normal(𝛍, 𝚺) vào:
+>
+>
+>
+> E\[**𝐗𝐗**ᵀ\] = ∫ 𝐱𝐱ᵀ \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] exp {-(1/2)(𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍)} d𝐱
 >
 >
 >
@@ -1858,7 +2392,7 @@
 >
 >
 >
-> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **xx**ᵀ exp {-(1/2)(𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍)} d𝐱, đây chính là hàng trên của cái công thức trong đoạn này.
+> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ 𝐱𝐱ᵀ exp {-(1/2)(𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍)} d𝐱, đây chính là hàng trên của cái công thức trong đoạn này.
 >
 >
 >
@@ -1908,79 +2442,99 @@
 <p align="center"><kbd><img src="assets/emiod0tpr1g.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Thế thì, ta đang có E\[**𝐗𝐗**ᵀ\] = \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ (𝐳+𝛍)(𝐳+𝛍)ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳
+> Thế thì, ta đang có E\[**𝐗𝐗**ᵀ\] = \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] ∫ (𝐳+𝛍)(𝐳+𝛍)ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳
 >
 >
 >
->  Tiếp theo ta sẽ mở cái tích (𝐳+𝛍)(𝐳+𝛍)ᵀ ra: = (𝐳+𝛍)(𝐳ᵀ+𝛍ᵀ) = **zz**ᵀ+**μz**ᵀ+ **zμ**ᵀ+**μμ**ᵀ, vậy thì chú ý ở đây ko phải mr Bishop nói hai cục **μz**ᵀ và **zμ**ᵀ cancel nhau đâu nhé, mà phải hiểu là, ta tách cái tích phân này thành tổng của 4 cái tích phân:
+>  Tiếp theo ta sẽ mở cái tích (𝐳+𝛍)(𝐳+𝛍)ᵀ ra: = (𝐳+𝛍)(𝐳ᵀ+𝛍ᵀ) = 𝐳𝐳ᵀ+𝛍𝐳ᵀ+ 𝐳𝛍ᵀ+𝛍𝛍ᵀ
 >
 >
 >
-> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 +
+> Chú ý ở đây ko phải mr Bishop nói hai cục 𝛍𝐳ᵀ và 𝐳𝛍ᵀ cancel nhau đâu nhé, mà phải hiểu là, ta tách cái tích phân này thành tổng của 4 cái tích phân:
 >
 >
 >
-> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **μz**ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 +
+> \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] ∫ 𝐳𝐳ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 + (→ cái sẽ này = 𝚺)
 >
 >
 >
-> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zμ**ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 +
+> \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] ∫ 𝛍𝐳ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 + (→ cái này = 0)
 >
 >
 >
-> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **μμ**ᵀ, exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 +
+> \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] ∫ 𝐳𝛍ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 + (→ cái này = 0)
 >
 >
 >
-> Và xét cái thứ 2, và 3, ta sẽ thấy hàm trong tích phân là hàm lẻ, nên tích phân trên toàn miền sẽ bằng 0, đây mới là ý của gs khi nói "the cross-term involving **μz**ᵀ và **zμ**ᵀ will again vanish by symmetry"
+> \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] ∫ 𝛍𝛍ᵀ, exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 (→ cái sẽ này = 𝛍𝛍ᵀ)
 >
 >
 >
-> Còn cái thứ 4, vì **μμ**ᵀ ko dính tới 𝐳, nên đưa ra ngoài, đồng thời đưa hai cụm constant vào trong lại, để có:
+> ---
 >
 >
 >
-> **μμ**ᵀ ∫ \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳
+> Và xét cái thứ 2, và 3, ta sẽ thấy hàm trong tích phân là hàm lẻ, nên tích phân trên toàn miền sẽ bằng 0, đây mới là ý của gs khi nói "the cross-term involving 𝛍𝐳ᵀ và 𝐳𝛍ᵀ will again vanish by symmetry"
 >
 >
 >
-> và cái tích phân này, chính là hành động marginalizing một hàm pdf của Z \~ Normal(0, **Σ**) trên toàn miền, nên theo tính valid của pdf, thì nó phải bằng 1 (đây chính là khúc ổng nói "**which itself is unity, because Gaussian distribution is normalized**". Vậy term 4 chỉ còn **μμ**ᵀ, để nó ở đó.
+> ---
 >
 >
 >
-> Giờ quay lại term 1 trong 4 cái ở trên: \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳
+> Còn cái thứ 4, vì 𝛍𝛍ᵀ ko dính tới 𝐳, nên đưa ra ngoài, đồng thời đưa hai cụm constant vào trong lại, để có:
 >
 >
 >
-> Gs mới nói tiếp, ta sẽ dùng kết quả của việc phân tách eigendecomposition (cái chữ decomposition vốn có nghĩa là phân tách, phân rã) đối với matrix covariance Σ. Là sao?
+> 𝛍𝛍ᵀ ∫ \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳
 >
 >
 >
-> Là vầy, làm lại cho nhớ ko thừa, ta đã biết Σ là symmetric, và 𝚺⁻¹ cũng vậy. Theo MIT 1806 đã học, một khi ta có matrix đối xứng thì eigenvalue của nó chắc chắn có giá trị thực và luôn có thể chọn một bộ eigenvector orthognormal với đủ số lượng để span toàn bộ R^D (D là kích thước matrix). Và ở đây ta đã gọi 𝐮1,...𝐮D là bộ eigenvector như vậy của Σ (và cũng là của 𝚺⁻¹), đặt nó thành các hàng của U, cũng là các cột của Uᵀ, thì ta sẽ có phép eigendecomposition của Σ sẽ là: 𝚺⁻¹ = (Uᵀ)ᵀ Λ⁻¹ Uᵀ = U Λ⁻¹ Uᵀ với Λ là diag(1/λ1,..1/λD), diagonal matrix có các eigenvalues của 𝚺⁻¹ (cũng là nghịch đảo các eigenvalue của Σ) trên đường chéo.
+> và cái tích phân này, chính là hành động tích phân một hàm pdf của Z \~ Normal(0, 𝚺) trên toàn miền, nên theo tính valid của pdf, thì nó phải bằng 1 (đây chính là khúc ổng nói "which itself is unity, because Gaussian distribution is normalized". Vậy term 4 chỉ còn 𝛍𝛍ᵀ, để nó ở đó.
 >
 >
 >
-> (Chỗ này có chút dễ confuse do cách mr Bishop gọi U là matrix có các hàng là các eigenvector 𝐮1,..𝐮D thay vì đặt chúng làm cột của U, cách làm này khiến Uᵀ mới là matrix có các cột là eigenvector. Và theo lí thuyết MIT 1806, thì khi Q là matrix có các cột là eigenvector của A, Λ là matrix các eigenvalues, thì ta có A = Qᵀ Λ Q. Vậy áp dụng vào Σ thì Σ = (Uᵀ)ᵀ Λ⁻¹ Uᵀ, và tiếp tục = U Λ⁻¹ Uᵀ)
+> ---
 >
 >
 >
-> Tiếp, xét bản chất của Uᵀ Λ⁻¹ U, có thể hiểu theo góc nhìn nhân hai matrix Uᵀ, và Λ⁻¹U, với Uᵀ có các cột như đã nói, là eigenvectors 𝐮1,...𝐮D. Và Λ⁻¹U là matrix có các hàng là 𝐮1/λ1, 𝐮2/λ2,.... (chú ý, phải hiểu 𝐮1/λ1 là lấy scalar 1//λ1 nhân vector = vector). Theo 4 góc nhìn nhân hai matrix thầy Strang đã dạy thì góc nhìn thứ 4 sẽ thấy nó là tổng các rank 1 matrix tạo bởi các outer product của một cột của Uᵀ và một hàng của Λ⁻¹ U. Từ đó ta có:
+> Giờ quay lại term 1: \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] ∫ 𝐳𝐳ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳
 >
 >
 >
-> 𝚺⁻¹ = Uᵀ Λ⁻¹ U = Σi=1:D 𝐮i (λ𝐮i)ᵀ = Σi=1:D 𝐮i𝐮iᵀ/λi, viết gọn là Σi 𝐮i𝐮iᵀ/λi
+> Gs mới nói tiếp, ta sẽ dùng kết quả của việc phân tách trị riêng vector riêng đối với matrix covariance 𝚺 để có:
 >
 >
 >
-> Vậy thế vào \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳, ta có:
+> 𝚺⁻¹ = 𝐔ᵀ 𝚲⁻¹ 𝐔 = ∑i=1:D 𝐮i (𝐮i/λi)ᵀ = ∑i=1:D 𝐮i𝐮iᵀ/λi, viết gọn là ∑i 𝐮i𝐮iᵀ/λi
 >
 >
 >
-> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ (Σi 𝐮i𝐮iᵀ/λi) 𝐳} d𝐳
+> Vì sao? xem phía dưới (câu a)
 >
 >
 >
-> 𝐗ét cái cục này 𝐳ᵀ (Σi 𝐮i𝐮iᵀ/λi) 𝐳, đưa 𝐳 vào trong tổng, = Σi \[𝐳ᵀ(𝐮i𝐮iᵀ/λi)𝐳\] = Σi \[(𝐳ᵀ𝐮i)(𝐮iᵀ𝐳)/λi\]
+> ---
+>
+>
+>
+> Thế vào term 1 ta có:
+>
+>
+>
+> \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] ∫ 𝐳𝐳ᵀ exp {-(1/2)𝐳ᵀ (∑i 𝐮i𝐮iᵀ/λi) 𝐳} d𝐳
+>
+>
+>
+> Xét: 𝐳ᵀ (∑i 𝐮i𝐮iᵀ/λi) 𝐳 = ∑i \[𝐳ᵀ(𝐮i𝐮iᵀ/λi)𝐳\] (đưa 𝐳 vào trong tổng)
+>
+>
+>
+> = ∑i \[(𝐳ᵀ𝐮i)(𝐮iᵀ𝐳)/λi\]
+>
+>
+>
+> ---
 >
 >
 >
@@ -1988,49 +2542,61 @@
 >
 >
 >
-> .. = Σi \[(yi yiᵀ)/λi\] = Σi \[(yi yi)/λi\] = Σi (yi²/λi), hay chuyển index variable thành k (tất nhiên vẫn hiểu k=1:D) để chuẩn bị cho lát nữa, ta có
+> .. = ∑i \[(yi yiᵀ)/λi\] = ∑i \[(yi yi)/λi\] = ∑i (yi²/λi)
 >
 >
 >
-> 𝐳ᵀ (Σi 𝐮i𝐮iᵀ/λi) 𝐳 = Σk (yk²/λk)
+> Chuyển index variable thành k (tất nhiên vẫn hiểu k=1:D) để chuẩn bị cho lát nữa, ta có
 >
 >
 >
-> Rồi, nãy giờ, ta chỉ mới dùng cái ý mà gs Bishop nói "make use of eigenvector expansion of covariance matrix" để mà giải thích vì sao 𝐳ᵀ (Σi 𝐮i𝐮iᵀ/λi) 𝐳 = Σk (yk²/λk), giúp ta hiểu ở đâu ra có cái cục Σk (yk²/2λk) trong công thức 2.61 trong sách.
+> 𝐳ᵀ (∑i 𝐮i𝐮iᵀ/λi) 𝐳 = ∑k (yk²/λk)
 >
 >
 >
-> Thế thì sau ý đó ông nói "together with the completeness of the eigenvectors set". Là sao? Thật ra ko có gì khó, nó chính là nói cái ý mà ta nói ở trên, rằng, theo thầy Strang đã dạy trong MIT 1806, matrix A size nxn đối xứng thì luôn có thể có một bộ eigenvector orthogonal và hơn nữa chúng còn đủ số lượng n vector độc lập. Có nghĩa là, không chỉ chúng có một bộ eigenvector orthogonal, mà chúng còn có đủ n vector. Phải nhấn mạnh ý này là vì, không phải cứ là matrix vuông size nxn thì sẽ luôn có đủ n eigenvector độc lập, vì nếu như nó bị defective, là khi có eigenvalue trùng nhau, thì khi đó trong n eigenvector, thì sẽ có những cái phụ thuộc nhau (trùng phương nhau), dẫn đến ta ko có một bộ n vector độc lập, và dẫn đến chúng không thể span được toàn bộ Rⁿ, cũng là cách nói của việc, chúng không làm thành basis của Rⁿ, và cũng đồng nghĩa luôn với việc nếu chỉ lấy các vector độc lập, và orthogonal đó ra, đặt các vector đó vào các cột của Q, thì Q không phải là orthogonal matrix, là cho dù bộ vector đó vẫn được gọi là orthogonal, nhưng vì không đủ n vector, nên Q không vuông, nên dù vẫn có các cột orthogonal, hoặc chuẩn hóa thành unit norm, để thành orthonormal thì nó vẫn không được gọi là orthogonal matrix, mà chỉ đơn giản gọi là matrix có các cột orthonormal mà thôi.
+> ---
 >
 >
 >
-> Vậy thì quay lại đây, việc Σ đối xứng giúp không những eigenvector orthogonal mà còn có đủ D cái. Thành ra chúng sẽ tạo một basis để span toàn bộ R^D Đây chính là ý "completeness of the eigenvectors set" của ngày Bishop. Và như vậy, bất kì vector 𝐳 nào cũng đều có thể được thể hiện bởi linear combination của các basis vector 𝐮i này.
+> Do "together with the completeness of the eigenvectors set" ta có 𝐳 = Σj yj𝐮j
 >
 >
 >
-> Thế thì, quay lại nói về vector 𝐳, vừa rồi mình đã có đặt yi = 𝐳ᵀ𝐮i. Thì chỗ này ta sẽ dùng một kiến thức nữa của MIT 1806: Là khi ta có một unit vector **q**, thì 𝐚ᵀ**q**, chính là độ dài của a trên q, và vì q có độ dài đơn vị, nên đây cũng chính là tọa độ của a trên trục q. Và nếu ta có một orthogonal basis **q**1, **q**2,...**q**n, thì 𝐚ᵀ**q**1, 𝐚ᵀ**q**2,....𝐚ᵀ**q**n chính là tọa độ của a trong hệ tọa độ basis **q**1, **q**2,.., đồng nghĩa: 𝐚 = (𝐚ᵀ**q**1) **q**1 + (𝐚ᵀ**q**2) **q**2 + ...+ (𝐚ᵀ**q**n) **q**n
+> Vì sao? Xem ở cuối, ý b
 >
 >
 >
-> (Nếu muốn nói rõ hơn thì có thể sẵn tiện ôn lại cái gốc của nó: Phép chiếu Gram-Smidth mình sẽ ghi ở cuối)
->
-> Như vậy, y1,...yD chính là tọa độ của 𝐳 trong basis 𝐮1,...𝐮D.  Và do đó: 𝐳 = y1 𝐮1 + y2 𝐮2 + .. = Σj=1:D yj𝐮j, viết gọn Σj yj𝐮j → đây chính là 2.60.
+> ---
 >
 >
 >
-> Vậy thì tới đây đã đủ nguyên liệu, ráp vào, và bây giờ tích phân cũng trở thành theo 𝐲 thay vì **z.** Ta có
+>
+>
+> Ráp vào, và bây giờ tích phân cũng trở thành theo 𝐲 thay vì 𝐳. Với 𝐲 = 𝐔𝐳 ⇒ dy1dy2... = det (∂𝐲/∂𝐳) dz1dz2.. = |det 𝐔| dz1dz2.. = dz1dz2..(do 𝐔 orthogonal, det 𝐔 = +/- 1) 
+>
+> Ta có
 >
 >
 >
-> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ (Σi 𝐮i𝐮iᵀ/λi) 𝐳} d𝐳
+> \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] ∫ 𝐳𝐳ᵀ exp {-(1/2)𝐳ᵀ (∑i 𝐮i𝐮iᵀ/λi) 𝐳} d𝐳
 >
 >
 >
-> = \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ (Σj yj𝐮j) (Σj yj𝐮j)ᵀ exp {-(1/2) \[Σk (yk²/λk)\] } d𝐲
+> = \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] ∫ ∑j yj𝐮j) (∑j yj𝐮j)ᵀ exp {-(1/2) \[∑k (yk²/λk)\] } d𝐲
 >
 >
 >
-> 𝐗ét ∫ (Σj yj𝐮j) (Σj yj𝐮j)ᵀ exp {-(1/2) \[Σk (yk²/λk)\] } d𝐲:
+> ---
+>
+>
+>
+> Xét ∫ (∑j yj𝐮j) (∑j yj𝐮j)ᵀ exp {-(1/2) \[∑k (yk²/λk)\] } d𝐲:
+>
+>
+>
+> ---
+>
+>
 >
 >
 >
@@ -2038,33 +2604,35 @@
 >
 >
 >
-> ∫ (y1𝐮1 + y2𝐮2)(y1𝐮1 + y2𝐮2)ᵀ \[scalar h(𝐲)\] d𝐳, với (h(𝐲) = exp{...})
+> ∫ (y1𝐮1 + y2𝐮2)(y1𝐮1 + y2𝐮2)ᵀ \[scalar h(𝐲)\] d𝐲, với (h(𝐲) = exp{...})
 >
 >
 >
-> Ta sẽ thấy, bằng cách tách cái tích (y1𝐮1 + y2𝐮2)(y1𝐮1 + y2𝐮2)ᵀ, ta sẽ tách cái tích phân này thành tổng của 4 tích phân mà mỗi cái gắn với một trong 4 term:
->
-> (y1²)𝐮1(𝐮1T), y1y2𝐮1(𝐮2T), y2y1𝐮2(𝐮1T), (y2²)𝐮2(𝐮2T).
+> Tách cái tích (y1𝐮1 + y2𝐮2)(y1𝐮1 + y2𝐮2)ᵀ, dẫn đến tách cái tích phân này thành tổng của 4 tích phân:
 >
 >
 >
-> Có nghĩa là ta sẽ có Σi=1:2 Σj=1:2 ∫ yi yj 𝐮i 𝐮jᵀ h(𝐲) d𝐲
+> ∑i=1:2 ∑j=1:2 ∫ yi yj 𝐮i 𝐮jᵀ h(𝐲) d𝐲
 >
 >
 >
-> Vậy nên \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\]∫ (Σj yj𝐮j) (Σj yj𝐮j)ᵀ exp {-(1/2) \[Σk (yk²/λk)\] } d𝐲
+> ---
 >
 >
 >
-> = \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] Σi=1:D Σj=1:D ∫ yi yj 𝐮i 𝐮jᵀ exp {-\[Σk (yk²/λk)\] } d𝐲
+> ⇒ \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\]∫ (∑j yj𝐮j) (∑j yj𝐮j)ᵀ exp {-(1/2) \[∑k (yk²/λk)\] } d𝐲
 >
 >
 >
-> Đưa yiyj ra cuối, và đưa uiuj ra ngoài tích phân
+> = \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] ∑i=1:D ∑j=1:D ∫ yi yj 𝐮i 𝐮jᵀ exp {-(1/2)\[∑k (yk²/λk)\] } d𝐲
 >
 >
 >
-> = \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] Σi=1:D Σj=1:D 𝐮i 𝐮jᵀ ∫ exp {-\[Σk (yk²/λk)\] } yi yj d𝐲
+> = \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] ∑i=1:D ∑j=1:D 𝐮i 𝐮jᵀ ∫ exp {-(1/2)\[∑k (yk²/λk)\] } yi yj d𝐲
+>
+>
+>
+> (Đưa yiyj ra cuối, và đưa 𝐮i 𝐮jᵀ ra ngoài tích phân)
 >
 >
 >
@@ -2076,95 +2644,15 @@
 >
 >
 >
-> Để làm tiếp, ông nói ta sẽ xài kết quả 1.50, 2.55 và 2.48. Là như sau:
+> Xài kết quả 1.50, 2.55 và 2.48. Là như sau:
 >
 >
 >
-> Ta đưa cái cụm hằng số vào lại trong tổn và vào luôn trong tích phân:
+> Ta đưa cái cụm hằng số vào lại trong tổng và vào luôn trong tích phân:
 >
 >
 >
-> = Σi=1:D Σj=1:D 𝐮i 𝐮jᵀ ∫ \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] exp {-\[Σk (yk²/λk)\] } yi yj d𝐲
->
->
->
->  𝐗ét cụm này: ∫ \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] exp {-\[Σk (yk²/λk)\] } yi yj d𝐲
->
->
->
-> Dùng 2.55 |Σ|^(1/2) = Πj=1:D λj^(1/2)
->
->
->
-> = ∫ \[1/(2π)^(D/2)\] \[1/(Πj=1:D λj^(1/2))\] exp {-\[Σk (yk²/λk)\] } yi yj d𝐲
->
->
->
-> = ∫ Πj=1:D \[1/(√(2πλj)\] exp {-\[Σk (yk²/λk)\] } yi yj d𝐲
->
->
->
-> nếu i khác j:
->
->
->
-> = ∫ Πj=1:D \[1/(√(2πλj)\] exp {-\[Σk (yk²/λk)\] } yi yj dy1dy2...dyD
->
->
->
-> = ∫ Πj=1:D \[1/(√(2πλj)\] exp {-y1²/λ1}...exp {-yD²/λD} yi yj dy1dy2...dyD
->
->
->
-> = ∫ Πj=1:D \[1/(√(2πλj)\] exp {-y1²/λ1} y1 ...exp {-yD²/λD} yi yj dy1dy2...dyD
->
->
->
-> khi đó ta sẽ tách thành tích các tích phân: 
->
->
->
-> \[ ∫ 1/(√(2πλ1) exp {-y1²/λ1} y dy1 \] \[∫1/(√(2πλ2) exp {-yD²/λD} dy2\] ...\[∫ 1/(√(2πλi)exp {-yi²/λi} yi dyi\]... \[ ∫ 1/(√(2πλj) exp {-yj²/λj} yj dyj \]...
->
->
->
-> Và trong cái tích này, hai cái tích phân ∫ 1/(√(2πλi) exp {-yi²/λi} yi dyi, và ∫ 1/(√(2πλj) exp {-yj²/λj} yj dyj đều là tích phân của hàm lẽ trên toàn miền, nên đều = 0, hoặc có thể nhìn ra nó đều là mean E(Yi) của Yi \~ normal(0, λi) và E(Yj) của normal(0, λj). Còn những cụm khác đều có dạng của tích phân hàm normal(0, λi) trên toàn miền, nên đều bằng 1. Nhưng dù sao, thì vì có thừa số - 0, nên cả cái tích này bằng: 1\*1\*...\*0\*0\*1\*1 = 0.
->
->
->
-> Còn nếu i = j, thì nó sẽ trở thành 1\*1\*...\*\[∫ 1/(√(2πλi) exp {-yi²/λi} (yi²)dyi\]\*1\*...\*1
->
->
->
-> = ∫ 1/(√(2πλi) exp {-yi²/λi} yi² dyi
->
->
->
-> và đây chính là có dạng của việc tính ∫yi² f(yi)dx với f(yi) là pdf của normal(0, λi). Nên kết quả chính là second moement, E\[Yi²\] với Yi\~ Normal(0, λj). Mà ta biết Var𝐗 (=λi) = EYi² - (EYi)² ⇨ EYi² = VarYi + (EYi)² = λi + 0 = λi. Nên kết quả tích phân này là bằng λi.
->
->
->
->  Như vậy, quay lại đây, ta thấy khi xét cụm Σi=1:D Σj=1:D 𝐮i 𝐮jᵀ ∫ \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] exp {-\[Σk (yk²/λk)\] } yi yj d𝐲, thì bản chất của nó là một cái tổng lớn, mà khi i khác j thì cái tích phân = 0, nên hạng tử cũng bằng 0. Còn i = j thì tích phân bằng λi.
->
->
->
-> Do đó, cái tổng này chỉ còn lại:
->
->
->
-> Σi=1:D 𝐮i 𝐮iᵀ λi
->
->
->
-> Và, má ơi, đây chính là gì, chính là Σ, mà ta đã phân tích ở 2.48 hoặc cũng phân tích lại ở đầu cái note này.
->
->
->
-> Như vậy cái term 1, \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 = Σ.
->
->
->
-> Và như vậy ta đã hiểu hết toàn bộ bước chứng minh E\[**𝐗𝐗**ᵀ\] với 𝐗 \~ Normal(𝛍, Σ) chính là = Σ + **μμ**ᵀ
+> = ∑i=1:D ∑j=1:D 𝐮i 𝐮jᵀ ∫ \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] exp {-(1/2)\[∑k (yk²/λk)\] } yi yj d𝐲
 >
 >
 >
@@ -2172,67 +2660,201 @@
 >
 >
 >
-> (Ôn lại phần chiếu Gramd Smith với orthogonal basis giúp giải thích vì sao 𝐚 = Σi=1:n (𝐚iᵀ**q**i) **q**i:
+>  Xét cụm này: ∫ \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] exp {-(1/2)\[∑k (yk²/λk)\] } yi yj d𝐲
 >
 >
 >
-> Ta có vector 𝐚 và muốn thể hiện nó trong orthogonal basis **q**'s: 𝐚 = a1 **q**1 + a2 **q**2 + .. an **q**n.
+> Dùng 2.55: |𝚺|^(1/2) = Πj=1:D λj^(1/2) (det của matrix = tích eigenvalues)
 >
 >
 >
-> Đầu tiên, chiếu 𝐚 lên **q**1. gọi 𝐩1 là hình chiếu của a lên **q**1, cũng chính là nói 𝐩1 ∈ span {**q**1}: p1 = α**q**1. Và phần dư 𝐫1 = 𝐚 - 𝐩1 = 𝐚 - α**q**1 sẽ vuông góc với span {**q**1}, và do đó, nó nằm trong orthogonal complement của span {**q**1}
+> = ∫ \[1/(2π)^(D/2)\] \[1/(Πj=1:D λj^(1/2))\] exp {-(1/2)\[∑k (yk²/λk)\] } yi yj d𝐲
 >
 >
 >
-> ⇨ 𝐫1T**q**1 = 0 ⇔ (𝐚 - α**q**1)ᵀ**q**1 = 0 ⇔ 𝐚ᵀ**q**1 = α**q**1T**q**1 ⇔ 𝐚ᵀ**q**1/**q**1T**q**1 = α ⇔ 𝐚ᵀ**q**1/1 (do q1 là unit vector → q1Tq1 = ||q1||² = 1) = 𝐚ᵀ**q**1. Vậy α = 𝐚ᵀ**q**1. Nên a = 𝐩1 + 𝐫1 = α**q**1 + 𝐫1 = (𝐚ᵀ**q**1) **q**1 + 𝐫1.
+> = ∫ Πj=1:D \[1/(√(2πλj)\] exp {-(1/2)\[∑k (yk²/λk)\] } yi yj d𝐲
 >
 >
 >
-> Tiếp theo, xét 𝐫1, nó nằm trong orthogonal complent của span {**q**1}, cũng chính là span {**q**2,..**q**n}, ta sẽ chiếu tách nó thành 𝐩2 là hình chiếu của 𝐫1 lên span {**q**2} và phần dư 𝐫2 = 𝐫1 - 𝐩2.
+> = ∫ Πj=1:D \[1/(√(2πλj)\] exp {-(1/2)\[∑k (yk²/λk)\] } yi yj dy1dy2...dyD (viết d𝐲 = dy1dy2...dyD)
 >
 >
 >
-> Tương tự, 𝐩2 ∈ span {**q**2} nên 𝐩2 = β **q**2 phần dư 𝐫2 sẽ orthogonal với **q**2: (𝐫1 - 𝐩2)ᵀ**q**2 = 0 ⇔ 𝐫1T**q**2 = 𝐩2T**q**2 ⇔ 𝐫1T**q**2 = β **q**2T**q**2 ⇔ 𝐫1T**q**2 = β (do q2 unit vector. ||**q**2|| = 1) Vậy β = 𝐫1T**q**2 = (𝐚 - 𝐩1)ᵀ**q**2 = (𝐚 - α**q**1)ᵀ**q**2 = 𝐚ᵀ**q**2 - α**q**1T**q**2, và cái này thì bằng 𝐚ᵀ**q**2 do q1,q2 vuông góc (bởi đã nói q1,..qn là bộ orthogonal basis). Vậy β = 𝐚ᵀ**q**2.
+> = ∫ Πj=1:D \[1/(√(2πλj)\] exp {-y1²/2λ1}...exp {-yD²/2λD} yi yj dy1dy2...dyD (exp tổng = tích exp)
 >
 >
 >
-> Nên đến đây ta đã có 𝐚 = α**q**1 + 𝐫1 = α**q**1 + β**q**2 + 𝐫2 = (𝐚ᵀ**q**1) **q**1 + (aᵀ**q**2) **q**2 + 𝐫2 với cái đầu là hình chiếu của 𝐚 lên **q**1, cái sau là hình chiếu của phần dư 𝐫1 lên **q**2, nhưng vì bộ orthogonal basis, nên nó cũng đồng thời chính là hình chiếu của 𝐚 lên **q**2.
+> ---
 >
 >
 >
-> Và tiếp tục như vậy ta sẽ thấy kết quả là: a sẽ tách thành Σi=1:n (𝐚iᵀ**q**i) **q**i
+> nếu i khác j: ta sẽ tách thành tích các tích phân: 
+>
+>
+>
+> \[ ∫ 1/(√(2πλ1) exp {-y1²/2λ1} dy1 \] \[∫1/(√(2πλ2) exp {-y2²/2λ2} dy2\] ...\[∫ 1/(√(2πλi)exp {-yi²/2λi} yi dyi\] ... \[∫ 1/(√(2πλj) exp {-yj²/2λj} yj dyj \]...
+>
+>
+>
+> Và trong cái tích này, hai cái tích phân ∫ 1/(√(2πλi) exp {-yi²/2λi} yi dyi, và ∫ 1/(√(2πλj) exp {-yj²/2λj} yj dyj đều là tích phân của hàm lẻ trên toàn miền, nên đều = 0, hoặc có thể nhìn ra nó đều là mean E(Yi) của Yi \~ normal(0, λi) và E(Yj) của normal(0, λj). Còn những cụm khác đều có dạng của tích phân hàm normal(0, λi) trên toàn miền, nên đều bằng 1. Nhưng dù sao, thì vì có thừa số 0, nên cả cái tích này bằng: 1×1×...×0×0×1×1 = 0.
+>
+>
+>
+> ---
+>
+>
+>
+> Còn nếu i = j, thì nó sẽ trở thành 1×1×...×\[∫ 1/(√(2πλi) exp {-yi²/2λi} (yi²)dyi\]×1×...×1
+>
+>
+>
+> = ∫ 1/(√(2πλi) exp {-yi²/2λi} yi² dyi
+>
+>
+>
+> = E\[Yi²\] với Yi\~ Normal(0, λi)
+>
+>
+>
+> (Do đây chính là có dạng của việc tính ∫yi² f(yi)dx với f(yi) là pdf của normal(0, λi))
+>
+>
+>
+> = λi (do λi = Var(Yi) = E\[Yi²\] - (EYi)² = E\[Yi²\] - 0 = E\[Yi²\])
+>
+>
+>
+> ---
+>
+>
+>
+> Như vậy, quay lại đây, ta thấy khi xét cụm ∑i=1:D ∑j=1:D 𝐮i 𝐮jᵀ ∫ \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] exp {-(1/2)\[∑k (yk²/λk)\] } yi yj d𝐲, thì
+>
+>
+>
+> bản chất của nó là một cái tổng lớn, mà khi i khác j thì cái tích phân = 0, nên hạng tử cũng bằng 0. Còn i = j thì tích phân bằng λi.
+>
+>
+>
+> Do đó, cái tổng này chỉ còn lại:
+>
+>
+>
+> ∑i=1:D 𝐮i 𝐮iᵀ λi
+>
+>
+>
+> Và đây chính là 𝚺, mà ta đã phân tích ở 2.48 hoặc cũng phân tích lại ở đầu cái note này.
+>
+>
+>
+> Như vậy cái term 1, \[1/(2π)^(D/2)\] \[1/|𝚺|^(1/2)\] ∫ 𝐳𝐳ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 = 𝚺.
+>
+>
+>
+> Và như vậy ta đã hiểu hết toàn bộ bước chứng minh E\[**𝐗𝐗**ᵀ\] với 𝐗 \~ 𝒩(𝛍, 𝚺) chính là = 𝚺 + 𝛍𝛍ᵀ
+>
+>
+>
+> ---
+>
+>
+>
+> a) Vì sao 𝚺⁻¹ = 𝐔ᵀ 𝚲⁻¹ 𝐔 = ∑i=1:D 𝐮i (𝐮i/λi)ᵀ = ∑i=1:D 𝐮i𝐮iᵀ/λi,
+>
+>
+>
+> Ta đã biết 𝚺 là symmetric, và 𝚺⁻¹ cũng vậy. Theo MIT 1806 đã học, một khi ta có matrix đối xứng thì eigenvalue của nó chắc chắn có giá trị thực và luôn có thể chọn một bộ eigenvector orthognormal với đủ số lượng để span toàn bộ R^D (D là kích thước matrix). Và ở đây ta đã gọi 𝐮1,...𝐮D là bộ eigenvector như vậy của 𝚺 (và cũng là của 𝚺⁻¹), đặt nó thành các hàng của 𝐔, cũng là các cột của 𝐔ᵀ, thì ta sẽ có phép eigendecomposition của 𝚺 sẽ là: 𝚺⁻¹ = (𝐔ᵀ) 𝚲 (𝐔ᵀ)ᵀ = 𝐔ᵀ 𝚲 𝐔 với 𝚲 là diag(1/λ1,..1/λD), diagonal matrix có các eigenvalues của 𝚺⁻¹ (cũng là nghịch đảo các eigenvalue của 𝚺) trên đường chéo.
+>
+>
+>
+> (Chỗ này có chút dễ confuse do cách mr Bishop gọi 𝐔 là matrix có các hàng là các eigenvector 𝐮1,..𝐮D thay vì đặt chúng làm cột của 𝐔, cách làm này khiến 𝐔ᵀ mới là matrix có các cột là eigenvector. Và theo lí thuyết MIT 1806, thì khi 𝐐 là matrix có các cột là eigenvector của 𝐀, 𝚲 là matrix các eigenvalues, thì ta có 𝐀 = 𝐐𝚲𝐐ᵀ. Vậy áp dụng vào 𝚺⁻¹ thì 𝚺⁻¹= (𝐔ᵀ) 𝚲⁻¹ (𝐔ᵀ)ᵀ, và tiếp tục = 𝐔ᵀ 𝚲⁻¹ 𝐔)
+>
+>
+>
+> Tiếp, xét bản chất của 𝐔ᵀ 𝚲⁻¹ 𝐔, có thể hiểu theo góc nhìn nhân hai matrix 𝐔ᵀ, và 𝚲⁻¹𝐔, với 𝐔ᵀ có các cột như đã nói, là eigenvectors 𝐮1,...𝐮D. Và 𝚲⁻¹𝐔 là matrix có các hàng là 𝐮1/λ1, 𝐮2/λ2,.... (chú ý, phải hiểu 𝐮1/λ1 là lấy scalar 1//λ1 nhân vector = vector). Theo 4 góc nhìn nhân hai matrix thầy Strang đã dạy thì góc nhìn thứ 4 sẽ thấy nó là tổng các rank 1 matrix tạo bởi các outer product của một cột của 𝐔ᵀ và một hàng của 𝚲⁻¹ 𝐔. Từ đó có kết quả.
+>
+>
+>
+> ---
+>
+>
+>
+> b) Vì sao 𝐳 = Σj yj𝐮j:
+>
+>
+>
+> Giải thích: Trong linear algebra, matrix A size n × n đối xứng thì luôn có thể có một bộ eigenvector orthogonal và hơn nữa chúng còn đủ số lượng n vector độc lập. Có nghĩa là, không chỉ chúng có một bộ eigenvector orthogonal, mà chúng còn có đủ n vector.
+>
+>
+>
+> Phải nhấn mạnh ý này là vì, không phải cứ là matrix vuông size nxn thì sẽ luôn có đủ n eigenvector độc lập, vì nếu như nó bị defective dẫn đến ta ko có một bộ n vector độc lập, và dẫn đến chúng không thể span được toàn bộ Rⁿ, cũng là cách nói của việc, chúng không làm thành basis của Rⁿ, và cũng đồng nghĩa luôn với việc nếu chỉ lấy các vector độc lập, và orthogonal đó ra, đặt các vector đó vào các cột của Q, thì Q không phải là orthogonal matrix, là cho dù bộ vector đó vẫn được gọi là orthogonal, nhưng vì không đủ n vector, nên Q không vuông, nên dù vẫn có các cột orthogonal, hoặc chuẩn hóa thành unit norm, để thành orthonormal thì nó vẫn không được gọi là orthogonal matrix, mà chỉ đơn giản gọi là matrix có các cột orthonormal mà thôi.
+>
+>
+>
+> Vậy thì việc 𝚺 đối xứng giúp không những eigenvector orthogonal mà còn có đủ D cái. Thành ra chúng sẽ tạo một basis để span toàn bộ R^D Và như vậy, bất kì vector 𝐳 nào cũng đều có thể được thể hiện bởi linear combination của các basis vector 𝐮i này.
+>
+>
+>
+> Quay lại nói về vector 𝐳, vừa rồi mình đã có đặt yi = 𝐳ᵀ𝐮i. Thì chỗ này ta sẽ dùng một kiến thức nữa của MIT 1806: Là khi ta có một unit vector 𝐪 , thì 𝐚ᵀ𝐪, chính là độ dài của a trên 𝐪, và vì 𝐪 có độ dài đơn vị, nên đây cũng chính là tọa độ của a trên trục 𝐪. Và nếu ta có một orthogonal basis 𝐪1, 𝐪2,...𝐪n, thì 𝐚ᵀ𝐪1, 𝐚ᵀ𝐪2,....𝐚ᵀ𝐪n chính là tọa độ của a trong hệ tọa độ basis 𝐪1, 𝐪2,.., đồng nghĩa: 𝐚 = (𝐚ᵀ𝐪1) 𝐪1 + (𝐚ᵀ𝐪2) 𝐪2 + ...+ (𝐚ᵀ𝐪n) 𝐪n
+>
+>
+>
+> Như vậy, y1,...yD chính là tọa độ của 𝐳 trong basis 𝐮1,...𝐮D.  Và do đó: 𝐳 = y1 𝐮1 + y2 𝐮2 + .. = Σj=1:D yj𝐮j, viết gọn Σj yj𝐮j → đây chính là 2.60.
+>
+>
+>
+> ---
+>
+>
+>
+> (Ôn lại phần chiếu Gram-Schmidt với orthogonal basis giúp giải thích vì sao 𝐚 = ∑i=1:n (𝐚ᵀ𝐪i) 𝐪i:
+>
+>
+>
+> Ta có vector 𝐚 và muốn thể hiện nó trong orthogonal basis 𝐪's: 𝐚 = a1 𝐪1 + a2 𝐪2 + .. an 𝐪n.
+>
+>
+>
+> Đầu tiên, chiếu 𝐚 lên 𝐪1. gọi 𝐩1 là hình chiếu của a lên 𝐪1, cũng chính là nói 𝐩1 ∈ span {𝐪1}: p1 = α𝐪1. Và phần dư 𝐫1 = 𝐚 - 𝐩1 = 𝐚 - α𝐪1 sẽ vuông góc với span {𝐪1}, và do đó, nó nằm trong orthogonal complement của span {𝐪1}
+>
+>
+>
+> ⇨ 𝐫1ᵀ𝐪1 = 0 ⇔ (𝐚 - α𝐪1)ᵀ𝐪1 = 0 ⇔ 𝐚ᵀ𝐪1 = α𝐪1ᵀ𝐪1 ⇔ 𝐚ᵀ𝐪1/𝐪1ᵀ𝐪1 = α ⇔ 𝐚ᵀ𝐪1/1 (do 𝐪1 là unit vector → 𝐪1ᵀ𝐪1 = ||𝐪1||² = 1) = 𝐚ᵀ𝐪1. Vậy α = 𝐚ᵀ𝐪1. Nên a = 𝐩1 + 𝐫1 = α𝐪1 + 𝐫1 = (𝐚ᵀ𝐪1) 𝐪1 + 𝐫1.
+>
+>
+>
+> Tiếp theo, xét 𝐫1, nó nằm trong orthogonal complent của span {𝐪1}, cũng chính là span {𝐪2,..𝐪n}, ta sẽ chiếu tách nó thành 𝐩2 là hình chiếu của 𝐫1 lên span {𝐪2} và phần dư 𝐫2 = 𝐫1 - 𝐩2.
+>
+>
+>
+> Tương tự, 𝐩2 ∈ span {𝐪2} nên 𝐩2 = β 𝐪2 phần dư 𝐫2 sẽ orthogonal với 𝐪2: (𝐫1 - 𝐩2)ᵀ𝐪2 = 0 ⇔ 𝐫1ᵀ𝐪2 = 𝐩2ᵀ𝐪2 ⇔ 𝐫1ᵀ𝐪2 = β 𝐪2ᵀ𝐪2 ⇔ 𝐫1ᵀ𝐪2 = β (do 𝐪2 unit vector. ||𝐪2|| = 1) Vậy β = 𝐫1ᵀ𝐪2 = (𝐚 - 𝐩1)ᵀ𝐪2 = (𝐚 - α𝐪1)ᵀ𝐪2 = 𝐚ᵀ𝐪2 - α𝐪1ᵀ𝐪2, và cái này thì bằng 𝐚ᵀ𝐪2 do 𝐪1,𝐪2 vuông góc (bởi đã nói 𝐪1,..𝐪n là bộ orthogonal basis). Vậy β = 𝐚ᵀ𝐪2.
+>
+>
+>
+> Nên đến đây ta đã có 𝐚 = α𝐪1 + 𝐫1 = α𝐪1 + β𝐪2 + 𝐫2 = (𝐚ᵀ𝐪1) 𝐪1 + (aᵀ𝐪2) 𝐪2 + 𝐫2 với cái đầu là hình chiếu của 𝐚 lên 𝐪1, cái sau là hình chiếu của phần dư 𝐫1 lên 𝐪2, nhưng vì bộ orthogonal basis, nên nó cũng đồng thời chính là hình chiếu của 𝐚 lên 𝐪2.
+>
+>
+>
+> Và tiếp tục như vậy ta sẽ thấy kết quả là: 𝐚 sẽ tách thành ∑i=1:n (𝐚ᵀ𝐪i) 𝐪i
 >
 >
 >
 > Và đây là điều chỉ có được nếu ta dùng một orthogonal basis.)
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
-> Ghi chú rất xuất sắc, hiểu sâu sắc bản chất toán học từ đại số tuyến tính đến giải tích xác suất và tự triển khai chi tiết từng bước mà sách làm tắt. Chỉ có vài lỗi nhỏ về ký hiệu hệ số và một điểm chưa chuẩn xác về định nghĩa defective matrix.
->
-> **🟡 Minor issues**
->
-> **1.** *"exp {-[Σk (yk²/λk)] }"*
->
-> Bị thiếu hệ số 1/2 ở số mũ. Biểu thức đúng phải là exp{-(1/2) Σ_k (y_k^2 / λ_k)} hay exp{-y_i^2 / (2λ_i)}. Dù ở các bước sau bạn vẫn nhận diện chính xác đây là phân phối chuẩn N(0, λ_i) và tính đúng phương sai λ_i, việc thiếu số 2 ở mẫu là một lỗi ký hiệu cần chỉnh sửa.
->
-> **2.** *"vì nếu như nó bị defective, là khi có eigenvalue trùng nhau, thì khi đó trong n eigenvector, thì sẽ có những cái phụ thuộc nhau (trùng phương nhau)"*
->
-> Có eigenvalue trùng nhau (bội đại số > 1) chưa chắc đã khiến ma trận bị defective. Ví dụ ma trận đơn vị I có toàn bộ eigenvalue = 1 nhưng không hề defective vì vẫn có đủ n eigenvector độc lập tuyến tính. Ma trận chỉ defective khi bội hình học nhỏ hơn bội đại số. Đối với ma trận đối xứng thực, Định lý Phổ (Spectral Theorem) đảm bảo nó luôn có đủ n eigenvector trực chuẩn (không bao giờ defective).
->
-> **3.** *"quay lại đây, ta có... d𝐳 = ... d𝐲"*
->
-> Khi thực hiện phép đổi biến tích phân nhiều biến từ z sang y, vi phân dz chuyển thành |det(J)| dy. Cần nêu rõ vì ma trận chuyển cơ sở là ma trận trực giao (orthogonal matrix) nên |det(U)| = 1, dẫn đến dz = dy.
->
+> Ghi chú xuất sắc, hiểu sâu sắc bản chất toán học từ giải tích đa biến đến đại số tuyến tính và tự tay triển khai chi tiết từng bước mà sách lược bỏ.
 >
 > **✓ Strengths**
-> - Diễn giải cực kỳ chi tiết, tường minh từng bước chứng minh từ (2.60) đến (2.62) mà tác giả Bishop làm tắt.
-> - Hiểu rất rõ vì sao các số hạng chéo triệt tiêu (tính đối xứng của hàm lẻ trên toàn miền) và vì sao số hạng cuối bằng 1 (chuẩn hóa của PDF Gaussian).
-> - Áp dụng thành thạo và liên hệ trực quan các góc nhìn nhân ma trận (tổng các ma trận rank-1 từ outer product) từ khóa học Linear Algebra.
+> - Phân tích cực kỳ mạch lạc việc tách 4 thành phần tích phân và lý giải chuẩn xác vì sao hai số hạng cross-terms triệt tiêu do tính đối xứng của hàm lẻ.
+> - Chứng minh tường minh và chặt chẽ từng bước tích phân đa biến bằng cách chuyển sang tọa độ các trục vector riêng độc lập (uncorrelated 1D Gaussians) với định thức Jacobian bằng 1.
+> - Liên hệ xuất sắc với đại số tuyến tính về cơ sở trực chuẩn, tính đầy đủ của bộ vector riêng và phép chiếu để làm sáng tỏ bản chất của công thức khai triển z.
 >
 > **💡 Deeper notes**
-> - Phần ôn tập cuối note mô tả phép chiếu vector lên một cơ sở trực chuẩn có sẵn (orthonormal basis expansion / Fourier expansion), khác với thuật toán Gram-Schmidt vốn dùng để biến đổi một tập vector độc lập tuyến tính bất kỳ thành một hệ trực chuẩn.
+> - Ma trận hiệp phương sai Σ ngầm định là đối xứng xác định dương (positive definite), do đó mọi trị riêng λi đều thực và dương nghiêm ngặt (λi > 0), đảm bảo căn bậc hai λi^(1/2) và nghịch đảo 1/λi luôn xác định.
+> - Về quy ước ký hiệu ma trận đường chéo: thông thường người ta định nghĩa Λ = diag(λ1, ..., λD) là ma trận chứa các trị riêng của Σ, khi đó ma trận nghịch đảo là Λ^(-1) = diag(1/λ1, ..., 1/λD).
 
 <br>
 
@@ -2244,11 +2866,11 @@
 <p align="center"><kbd><img src="assets/h92028te82g.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Tiếp, tới đây ta đã có E\[**𝐗𝐗**ᵀ\] = **μμ**ᵀ + Σ
+> Tiếp, tới đây ta đã có E\[**𝐗𝐗**ᵀ\] = 𝛍𝛍ᵀ + 𝚺
 >
 >
 >
-> Thế thì dừng lại chút, để nhớ rằng thứ ta đang cố gắng tính, E\[**𝐗𝐗**ᵀ\], là matrix các second moment của 𝐗, là random vector \~ Normal (𝛍, Σ).
+> Thế thì dừng lại chút, để nhớ rằng thứ ta đang cố gắng tính, E\[**𝐗𝐗**ᵀ\], là matrix các second moment của 𝐗, là random vector \~ Normal (𝛍, 𝚺).
 >
 >
 >
@@ -2260,11 +2882,23 @@
 >
 >
 >
-> Dừng lại chút xíu để suy ngẫm rằng: Có thể thấy đây là một cách dẫn dắt khiến mình thấy hơi lạ. Trong Stat110 hay Casella, mình chưa từng được nghe về second moment của một random variable vector, nhưng đã được học về khái niệm covariance giữa hai random variable: Cov(𝐗,Y) được define bởi E\[(𝐗-E𝐗)(Y-EY)\]. Tuy nhiên, mình nhớ là gs Joe trong Stat110 hay trong sách Casella cũng không nói đến covariance matrix, để rồi mình chỉ hiểu một cách đại khái là, với random variable vector 𝐗, là vector tạo bởi các random variable 𝐗1,...𝐗n, thì covariance matrix là matrix mà các phần tử sẽ là covariance của các cặp random variable 𝐗i, 𝐗j mà thôi. Hiểu vậy thì vẫn đúng. Nhưng ý muốn nói ở đây là, với đoạn này của sách Bishop, mình nhận ra ông đang cho ta biết về định nghĩa của **covariance của một random vector**, đó là: Covariance của vector 𝐗 được define là second moment của vector 𝐗 - E𝐗, và với second moment của vector 𝐔, được define bởi E\[**UU**ᵀ\] thì covariance của vector 𝐗 sẽ là E\[(𝐗-E𝐗)(𝐗-E𝐗)ᵀ\]. Như vậy từ nay khi nói về covariance matrix, mình sẽ hiểu thêm một tầng, đó là nó chính là **second moment của** (𝐗 - E𝐗).
+> Dừng lại chút xíu để suy ngẫm rằng: Có thể thấy đây là một cách dẫn dắt khiến mình thấy hơi lạ. Trong Stat110 hay Casella, mình chưa từng được nghe về second moment của một random variable vector, nhưng đã được học về khái niệm covariance giữa hai random variable: Cov(𝐗,Y) được define bởi E\[(𝐗-E𝐗)(Y-EY)\]. 
 >
 >
 >
-> Tiếp, gs nói tiếp, vì đang xét 𝐗 \~ Normal(𝛍, Σ), mà ở trên ta đã chứng minh E𝐗 = **μ.** Nên covariance của 𝐗:
+> Tuy nhiên, mình nhớ là gs Joe trong Stat110 hay trong sách Casella cũng không nói đến covariance matrix, để rồi mình chỉ hiểu một cách đại khái là, với random variable vector 𝐗, là vector tạo bởi các random variable 𝐗1,...𝐗n, thì covariance matrix là matrix mà các phần tử sẽ là covariance của các cặp random variable 𝐗i, 𝐗j mà thôi. Hiểu vậy thì vẫn đúng. Nhưng ý muốn nói ở đây là, với đoạn này của sách Bishop, mình nhận ra ông đang cho ta biết về định nghĩa của **covariance của một random vector**, đó là: Covariance của vector 𝐗 được define là second moment của vector 𝐗 - E𝐗
+>
+>
+>
+> và với second moment của vector 𝐔, được define bởi E\[𝐔𝐔ᵀ\] thì covariance của vector 𝐗 sẽ là E\[(𝐗-E𝐗)(𝐗-E𝐗)ᵀ\].
+>
+>
+>
+>  Như vậy từ nay khi nói về covariance matrix, mình sẽ hiểu thêm một tầng, đó là nó chính là **second moment của** (𝐗 - E𝐗).
+>
+>
+>
+> Tiếp, gs nói tiếp, vì đang xét 𝐗 \~ Normal(𝛍, 𝚺), mà ở trên ta đã chứng minh E𝐗 = 𝛍.** Nên covariance của 𝐗:
 >
 >
 >
@@ -2272,70 +2906,56 @@
 >
 >
 >
-> Triển khai ra: E\[(𝐗 - 𝛍)(𝐗 - 𝛍)ᵀ\] = E\[(𝐗 - 𝛍)(𝐗ᵀ - 𝛍ᵀ)\] = E\[**𝐗𝐗**ᵀ - **μ𝐗**ᵀ - **𝐗μ**ᵀ + **μμ**ᵀ\]
+> Triển khai ra: E\[(𝐗 - 𝛍)(𝐗 - 𝛍)ᵀ\] = E\[(𝐗 - 𝛍)(𝐗ᵀ - 𝛍ᵀ)\] = E\[**𝐗𝐗**ᵀ - 𝛍**𝐗**ᵀ - **𝐗**𝛍ᵀ + 𝛍𝛍ᵀ\]
 >
 >
 >
-> = E\[**𝐗𝐗**ᵀ\] - E\[**μ𝐗**ᵀ\] - E\[**𝐗μ**ᵀ\] + E\[**μμ**ᵀ\]
+> = E\[**𝐗𝐗**ᵀ\] - E\[𝛍**𝐗**ᵀ\] - E\[**𝐗**𝛍ᵀ\] + E\[𝛍𝛍ᵀ\]
 >
 >
 >
-> = E\[**𝐗𝐗**ᵀ\] - E\[**μ𝐗**ᵀ\] - E\[**𝐗μ**ᵀ\] + E\[**μμ**ᵀ\]
+> = E\[**𝐗𝐗**ᵀ\] - 𝛍E\[𝐗ᵀ\] - E\[𝐗\]𝛍ᵀ + E\[𝛍𝛍ᵀ\] (dùng tính linearity E\[𝛍**𝐗**ᵀ\] = 𝛍E\[𝐗ᵀ\], E\[**𝐗**𝛍ᵀ\] = E\[𝐗\]𝛍ᵀ)
 >
 >
 >
-> = E\[**𝐗𝐗**ᵀ\] - 𝛍E\[𝐗ᵀ\] - E\[𝐗\]𝛍ᵀ + E\[**μμ**ᵀ\]  (dùng tính linearity E\[**μ𝐗**ᵀ\] = 𝛍E\[𝐗ᵀ\], E\[**𝐗μ**ᵀ\] = E\[𝐗\]𝛍ᵀ)
+> = E\[**𝐗𝐗**ᵀ\] - 𝛍(E\[𝐗\]ᵀ) - 𝛍𝛍ᵀ + 𝛍𝛍ᵀ (𝛍𝛍ᵀ là constant ⇨ E\[𝛍𝛍ᵀ\] = 𝛍𝛍ᵀ)
 >
 >
 >
-> = E\[**𝐗𝐗**ᵀ\] - 𝛍(E\[𝐗\]ᵀ) - **μμ**ᵀ + **μμ**ᵀ  (**μμ**ᵀ là constant ⇨ E\[**μμ**ᵀ\] = **μμ**ᵀ)
+> = E\[**𝐗𝐗**ᵀ\] - 𝛍(𝛍ᵀ) - 𝛍𝛍ᵀ + 𝛍𝛍ᵀ
 >
 >
 >
-> = E\[**𝐗𝐗**ᵀ\] - 𝛍(𝛍ᵀ) - **μμ**ᵀ + **μμ**ᵀ
+> = E\[**𝐗𝐗**ᵀ\] - 𝛍𝛍ᵀ
 >
 >
 >
-> = E\[**𝐗𝐗**ᵀ\] - **μμ**ᵀ
+> Vậy Cov(𝐗) = E\[**𝐗𝐗**ᵀ\] - 𝛍𝛍ᵀ, mà kết quả 2.62 cho ta E\[**𝐗𝐗**ᵀ\] = 𝛍𝛍ᵀ + 𝚺
 >
 >
 >
-> Vậy Cov(𝐗) = E\[**𝐗𝐗**ᵀ\] - **μμ**ᵀ, mà kết quả 2.62 cho ta E\[**𝐗𝐗**ᵀ\] = **μμ**ᵀ + Σ
+> ⇨ Cov(𝐗) = 𝛍𝛍ᵀ + 𝚺 - 𝛍𝛍ᵀ = 𝚺
 >
 >
 >
-> ⇨ Cov(𝐗) = **μμ**ᵀ + Σ - **μμ**ᵀ = Σ
+> Như vậy là ta đã chứng minh rằng: covariance của random vector 𝐗, có định nghĩa là second moment của (𝐗 - E𝐗), và với việc 𝐗 \~ Normal(𝛍, 𝚺), thì nó chính là 𝚺.
 >
 >
 >
-> Như vậy là ta đã chứng minh rằng: **COVARIANCE** CỦA RANDOM VECTOR 𝐗, có định nghĩa là second moment của (𝐗 - E𝐗), và với việc 𝐗 \~ Normal(𝛍, Σ), THÌ NÓ CHÍNH LÀ Σ. 
->
->
->
-> Và từ đây ta mới hiểu sâu hơn là vì sao khi nói về pdf của Normal(μ, Σ) thì Σ lại được gọi là **COVARIANCE MATRI𝐗.**
+> Và từ đây ta mới hiểu sâu hơn là vì sao khi nói về pdf của Normal(𝛍, 𝚺) thì 𝚺 lại được gọi là covariance matrix.**
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
 >
-> Ghi chú rất xuất sắc, hiểu sâu sắc bản chất 'central second moment' của ma trận hiệp phương sai và tự diễn giải đầy đủ các bước khai triển mà sách lược bớt.
->
-> **🟡 Minor issues**
->
-> **1.** *"= E[XXᵀ] - E[μXᵀ] - E[Xμᵀ] + E[μμᵀ]
-
-= E[XXᵀ] - E[μXᵀ] - E[Xμᵀ] + E[μμᵀ]"*
->
-> Có một dòng bị lặp lại hai lần do lỗi gõ phím/sao chép, không ảnh hưởng đến tính đúng đắn của phép toán.
->
+> Ghi chú rất xuất sắc, hiểu sâu bản chất khái niệm và tự thực hiện trọn vẹn bước khai triển đại số ma trận để chứng minh cov[x] = Σ thay vì chỉ chấp nhận kết quả từ sách.
 >
 > **✓ Strengths**
-> - Tự lực khai triển chi tiết biểu thức E[(x - μ)(x - μ)ᵀ] bằng tính chất tuyến tính của kỳ vọng thay vì chỉ chép lại kết luận từ sách.
-> - Kết nối chính xác khái niệm phương sai ở biến ngẫu nhiên vô hướng (moment bậc 2 của biến sau khi trừ kỳ vọng) với covariance matrix của random vector.
-> - Hiểu rõ vai trò của kết quả (2.62) khi kết hợp với định nghĩa để rút ra cov[x] = Σ cho phân phối Gaussian.
+> - Liên hệ chuẩn xác giữa khái niệm phương sai một biến (second central moment) và ma trận hiệp phương sai của random vector.
+> - Tự chủ động khai triển chi tiết biểu thức E[(x - μ)(x - μ)ᵀ] bằng tính chất tuyến tính của kỳ vọng ma trận để đi đến kết quả cov[x] = Σ.
+> - Kết nối tốt góc nhìn ma trận của Bishop với góc nhìn từng cặp biến ngẫu nhiên (element-wise covariance) trong xác suất thống kê cổ điển.
 >
 > **💡 Deeper notes**
-> - Về mặt thuật ngữ chính xác, E[uuᵀ] được gọi là 'raw second moment' (moment bậc hai chưa quy tâm / tương quan), còn E[(u - Eu)(u - Eu)ᵀ] là 'central second moment' (moment trung tâm bậc hai, tức covariance matrix).
-> - Để Σ là ma trận hiệp phương sai hợp lệ của phân phối chuẩn nhiều chiều đa biến không suy biến (non-degenerate Gaussian), Σ luôn phải là ma trận đối xứng và xác định dương (strictly positive definite).
+> - Trong thuật ngữ xác suất thống kê chuẩn, E[UUᵀ] thường được gọi cụ thể là 'ma trận mô-men bậc hai chưa quy tâm' (raw second moment matrix), còn E[(x - E[x])(x - E[x])ᵀ] là 'ma trận mô-men trung tâm bậc hai' (second central moment matrix).
 
 <br>
 
