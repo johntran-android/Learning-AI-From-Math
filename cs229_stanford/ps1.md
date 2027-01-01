@@ -1,6 +1,6 @@
 # Ps1
 
-📊 **Progress:** `2` Notes | `7` Screenshots | `2` AI Reviews
+📊 **Progress:** `2` Notes | `8` Screenshots | `2` AI Reviews
 
 ---
 
@@ -8,12 +8,13 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**3 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | 1 | [Linear Classifiers Logistic Regression and GDA](#node-0pvbfce) | [▶ Video 1](https://youtu.be/G3GpchlN0EI)<br><sub>Tự học CS229 (PS1, P1): Làm sao chứng minh hàm loss của Logistic Regression là hàm lồi?</sub> |
 | 2 | [Logistic Regression via Newton's Method](#node-q2j3572) | [▶ Video 2](https://www.youtube.com/watch?v=TxZgQQbUmhA)<br><sub>Tự học CS229 (PS1, P2): Newton's method cho logistic regression: từ công thức đến code NumPy</sub> |
+| 3 | [Gaussian Discriminant Analysis MLE](#node-k81z7g3) |  |
 
 ---
 
@@ -25,7 +26,7 @@
 
 ## Linear Classifiers Logistic Regression and GDA
 
-> ▶ **Video 1/2** bắt đầu ở note này (note 1/2) · [Video 2 ↓](#node-q2j3572) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/2** bắt đầu ở note này (note 1/3) · [Video 2 ↓](#node-q2j3572) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/f41ab2xntgg.png" width="80%"></kbd></p>
 
@@ -616,7 +617,7 @@
 
 ### Logistic Regression via Newton's Method
 
-> ▶ **Video 2/2** bắt đầu ở note này (note 2/2) · [↑ Video 1](#node-0pvbfce) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/2** bắt đầu ở note này (note 2/3) · [↑ Video 1](#node-0pvbfce) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/s4c07jdxrcq.png" width="80%"></kbd></p>
 
@@ -858,6 +859,16 @@
 > - Hessian có thể được viết gọn dưới dạng ma trận mà không cần vòng lặp for: H = (1/n) * X.T @ S @ X, trong đó S là ma trận đường chéo với các phần tử s_i * (1 - s_i), giúp tăng tốc độ tính toán khi n lớn.
 
 **🔗 See also:** [Section 2.3 Newton's Method](./2_classification_and_logistic_regression.md#node-5dco4w1)
+
+<br>
+
+<a id="node-k81z7g3"></a>
+
+#### Gaussian Discriminant Analysis MLE
+
+<p align="center"><kbd><img src="assets/8w25xdq5j19.png" width="80%"></kbd></p>
+
+**🔗 See also:** [Gaussian Discriminant Analysis MLE](./4_generative_learning_algorithm.md#node-ut6304c)
 
 <br>
 
