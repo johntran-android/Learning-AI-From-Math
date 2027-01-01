@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1798651543308,
+  "publishedAt": 1798773605984,
   "sections": [
     {
       "title": "📋 Overview",
@@ -30,17 +30,17 @@
       "title": "Ps1",
       "path": "cs229_stanford/ps1.md",
       "noteCount": 2,
-      "imageCount": 7
+      "imageCount": 8
     },
     {
       "title": "4. Generative learning algorithm",
       "path": "cs229_stanford/4_generative_learning_algorithm.md",
-      "noteCount": 0,
-      "imageCount": 0
+      "noteCount": 5,
+      "imageCount": 16
     }
   ],
-  "totalNotes": 20,
-  "totalImages": 80,
+  "totalNotes": 25,
+  "totalImages": 97,
   "videos": [
     {
       "id": "q8S0m34G3FU",
