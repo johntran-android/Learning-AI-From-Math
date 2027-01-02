@@ -1,6 +1,6 @@
 # Ps1
 
-📊 **Progress:** `2` Notes | `8` Screenshots | `2` AI Reviews
+📊 **Progress:** `4` Notes | `9` Screenshots | `3` AI Reviews
 
 ---
 
@@ -8,13 +8,14 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**4 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | 1 | [Linear Classifiers Logistic Regression and GDA](#node-0pvbfce) | [▶ Video 1](https://youtu.be/G3GpchlN0EI)<br><sub>Tự học CS229 (PS1, P1): Làm sao chứng minh hàm loss của Logistic Regression là hàm lồi?</sub> |
 | 2 | [Logistic Regression via Newton's Method](#node-q2j3572) | [▶ Video 2](https://www.youtube.com/watch?v=TxZgQQbUmhA)<br><sub>Tự học CS229 (PS1, P2): Newton's method cho logistic regression: từ công thức đến code NumPy</sub> |
 | 3 | [Gaussian Discriminant Analysis MLE](#node-k81z7g3) |  |
+| 4 | [GDA Maximum Likelihood Estimation](#node-tklumm5) |  |
 
 ---
 
@@ -26,7 +27,7 @@
 
 ## Linear Classifiers Logistic Regression and GDA
 
-> ▶ **Video 1/2** bắt đầu ở note này (note 1/3) · [Video 2 ↓](#node-q2j3572) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/2** bắt đầu ở note này (note 1/4) · [Video 2 ↓](#node-q2j3572) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/f41ab2xntgg.png" width="80%"></kbd></p>
 
@@ -617,7 +618,7 @@
 
 ### Logistic Regression via Newton's Method
 
-> ▶ **Video 2/2** bắt đầu ở note này (note 2/3) · [↑ Video 1](#node-0pvbfce) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/2** bắt đầu ở note này (note 2/4) · [↑ Video 1](#node-0pvbfce) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/s4c07jdxrcq.png" width="80%"></kbd></p>
 
@@ -660,15 +661,15 @@
 >
 >
 >
-> \- Loss J giảm đều qua từng vòng rồi đứng yên. 
+> \- Loss J giảm đều qua từng vòng rồi đứng yên.
 >
 >
 >
-> \- Chuẩn gradient tại 𝛉\* về gần 0 (3.9 × 10⁻¹¹ ở ds1), tức 𝛉\* là điểm cực tiểu. 
+> \- Chuẩn gradient tại 𝛉\* về gần 0 (3.9 × 10⁻¹¹ ở ds1), tức 𝛉\* là điểm cực tiểu.
 >
 >
 >
-> \- Decision boundary trên hình tách hai nhóm hợp lý. 
+> \- Decision boundary trên hình tách hai nhóm hợp lý.
 >
 >
 >
@@ -716,11 +717,11 @@
 >
 > `H = H + s_i * (1 - s_i) * np.outer(x_i, x_i)` → σ(1−σ) 𝐱ᵢ𝐱ᵢᵀ, một ma trận d×d
 >
-> `H = H / n` 
+> `H = H / n`
 >
 >
 >
-> Đại khái là ta lặp qua từng mẫu, đúng theo dấu Σ, để thấy mỗi mẫu đóng góp một ma trận 𝐱ᵢ𝐱ᵢᵀ (tích ngoài, `np.outer`). Vì σ(1−σ) &gt; 0 nên H xác định dương, khả nghịch, và bước Newton luôn đi về phía cực tiểu.
+> Đại khái là ta lặp qua từng mẫu, đúng theo dấu Σ, để thấy mỗi mẫu đóng góp một ma trận 𝐱ᵢ𝐱ᵢᵀ (tích ngoài, `np.outer`). Vì σ(1−σ) &gt; 0 và nên H xác định dương, khả nghịch, và bước Newton luôn đi về phía cực tiểu.
 >
 >
 >
@@ -768,23 +769,23 @@
 >
 >
 >
-> Chia file nháp thành ô bằng `# %%` để Shift+Enter chạy từng ô như Jupyter. - In chữ kèm giá trị (f-string), hàm tính rank, tạo ma trận 0 (`np.zeros((d, d))`, hai lớp ngoặc). 
+> Chia file nháp thành ô bằng `# %%` để Shift+Enter chạy từng ô như Jupyter. - In chữ kèm giá trị (f-string), hàm tính rank, tạo ma trận 0 (`np.zeros((d, d))`, hai lớp ngoặc).
 >
 >
 >
-> Đọc vài lỗi: quên `self`, `save_path=None`, terminal đứng sai thư mục. 
+> Đọc vài lỗi: quên `self`, `save_path=None`, terminal đứng sai thư mục.
 >
 >
 >
-> Lỗi kích thước (3,) với (800,): AI chỉ ra lỗi nằm ở dòng loss, mình tự nghĩ ra vector số 1 phải dài bao nhiêu. 
+> Lỗi kích thước (3,) với (800,): AI chỉ ra lỗi nằm ở dòng loss, mình tự nghĩ ra vector số 1 phải dài bao nhiêu.
 >
 >
 >
-> Vì sao J ra NaN, cách kẹp bằng `np.clip`. 
+> Vì sao J ra NaN, cách kẹp bằng `np.clip`.
 >
 >
 >
-> Cách kiểm chứng bằng scikit-learn. 
+> Cách kiểm chứng bằng scikit-learn.
 >
 >
 >
@@ -808,7 +809,7 @@
 >
 >
 >
-> Lỗi 4: J ra NaN mấy vòng cuối: máy làm tròn σ thành đúng 1.0 → log(0) = −∞ → 0 × (−∞) = NaN. Toán đúng, chỉ là máy làm tròn. 
+> Lỗi 4: J ra NaN mấy vòng cuối: máy làm tròn σ thành đúng 1.0 → log(0) = −∞ → 0 × (−∞) = NaN. Toán đúng, chỉ là máy làm tròn.
 >
 >
 >
@@ -866,7 +867,177 @@
 
 #### Gaussian Discriminant Analysis MLE
 
+<p align="center"><kbd><img src="assets/3k5ji92t4cf.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> p(Y=1|𝐱; 𝛉) = p(𝐱|y=1)p(y=1)/p(𝐱)
+>
+>
+>
+> = 𝒩(𝐱|𝛍1, 𝚺) Bern(y|φ)|y=1/p(𝐱)
+>
+>
+>
+> = (1/√2π)^D (1/√|𝚺|) exp\[-(1/2)(𝐱-𝛍1)ᵀ𝚺⁻¹(𝐱-𝛍1)\] φ / p(𝐱)
+>
+>
+>
+> Tương tự:
+>
+>
+>
+> p(Y=0|𝐱; 𝛉) = (1/√2π)^D (1/√|𝚺|) exp\[-(1/2)(𝐱-𝛍0)ᵀ𝚺⁻¹(𝐱-𝛍0)\] (1-φ) / p(𝐱)
+>
+>
+>
+> Chia (1) cho (2) vế theo vế:
+>
+>
+>
+> p(Y=1|𝐱; 𝛉)/p(Y=0|𝐱; 𝛉)
+>
+>
+>
+> = {exp\[-(1/2)(𝐱-𝛍1)ᵀ𝚺⁻¹(𝐱-𝛍1)\] φ} / {exp\[-(1/2)(𝐱-𝛍0)ᵀ𝚺⁻¹(𝐱-𝛍0)\] (1-φ)}
+>
+>
+>
+> ⇔ p(Y=1|𝐱; 𝛉)/\[1-p(Y=1|𝐱; 𝛉)\] = exp{-(1/2)\[(𝐱-𝛍1)ᵀ𝚺⁻¹(𝐱-𝛍1) - (𝐱-𝛍0)ᵀ𝚺⁻¹(𝐱-𝛍0)\]} \[φ/(1-φ)\]
+>
+>
+>
+> ⇔ p(Y=1|𝐱; 𝛉)/\[1-p(Y=1|𝐱; 𝛉)\]
+>
+>
+>
+> = exp{-(1/2)\[(𝐱-𝛍1)ᵀ𝚺⁻¹(𝐱-𝛍1) - (𝐱-𝛍0)ᵀ𝚺⁻¹(𝐱-𝛍0)\]} \[φ/(1-φ)\]
+>
+>
+>
+> = exp{-(1/2)\[𝐱ᵀ𝚺⁻¹𝐱-𝛍1ᵀ𝚺⁻¹𝐱-𝐱ᵀ𝚺⁻¹𝛍1+𝛍1ᵀ𝚺⁻¹𝛍1-(𝐱ᵀ𝚺⁻¹𝐱-𝛍0ᵀ𝚺⁻¹𝐱-𝐱ᵀ𝚺⁻¹𝛍0+𝛍0ᵀ𝚺⁻¹𝛍0)} \[φ/(1-φ)\]
+>
+>
+>
+> = exp{-(1/2)\[𝐱ᵀ𝚺⁻¹𝐱-𝛍1ᵀ𝚺⁻¹𝐱-𝐱ᵀ𝚺⁻¹𝛍1+𝛍1ᵀ𝚺⁻¹𝛍1-𝐱ᵀ𝚺⁻¹𝐱+𝛍0ᵀ𝚺⁻¹𝐱+𝐱ᵀ𝚺⁻¹𝛍0-𝛍0ᵀ𝚺⁻¹𝛍0)} \[φ/(1-φ)\]
+>
+>
+>
+> = exp{-(1/2)\[𝐱ᵀ𝚺⁻¹𝐱-𝐱ᵀ𝚺⁻¹𝐱-2𝛍1ᵀ𝚺⁻¹𝐱+2𝛍0ᵀ𝚺⁻¹𝐱+𝛍1ᵀ𝚺⁻¹𝛍1-𝛍0ᵀ𝚺⁻¹𝛍0\]} \[φ/(1-φ)\]
+>
+>
+>
+> 𝐱ᵀ𝚺⁻¹𝐱 và -𝐱ᵀ𝚺⁻¹𝐱 triệt tiêu nhau ⇒ đây là mấu chốt giúp trong exp{.} chỉ còn hàm tuyến tính theo 𝐱
+>
+>
+>
+> = exp{-(1/2)\[-2(𝛍1-𝛍0)ᵀ𝚺⁻¹𝐱+𝛍1ᵀ𝚺⁻¹𝛍1-𝛍0ᵀ𝚺⁻¹𝛍0\]} \[φ/(1-φ)\]
+>
+>
+>
+> = exp{(𝛍1-𝛍0)ᵀ𝚺⁻¹𝐱-(1/2)\[𝛍1ᵀ𝚺⁻¹𝛍1-𝛍0ᵀ𝚺⁻¹𝛍0\]} \[φ/(1-φ)\]
+>
+>
+>
+> = exp{(𝛍1-𝛍0)ᵀ𝚺⁻¹𝐱-(1/2)\[𝛍1ᵀ𝚺⁻¹𝛍1-𝛍0ᵀ𝚺⁻¹𝛍0\]} exp log\[φ/(1-φ)\]
+>
+>
+>
+> = exp{(𝛍1-𝛍0)ᵀ𝚺⁻¹𝐱-(1/2)\[𝛍1ᵀ𝚺⁻¹𝛍1-𝛍0ᵀ𝚺⁻¹𝛍0\] +log\[φ/(1-φ)\]}
+>
+>
+>
+> Đặt (𝛍1-𝛍0)ᵀ𝚺⁻¹ = 𝛉ᵀ, -(1/2)\[𝛍1ᵀ𝚺⁻¹𝛍1-𝛍0ᵀ𝚺⁻¹𝛍0\] +log\[φ/(1-φ)\] = θ0
+>
+>
+>
+> ⇒ p(Y=1|𝐱; 𝛉)/\[1-p(Y=1|𝐱; 𝛉)\] = exp(𝛉ᵀ𝐱 + θ0)
+>
+>
+>
+> ⇔ p(Y=1|𝐱; 𝛉) = exp(𝛉ᵀ𝐱 + θ0)\[1-p(Y=1|𝐱; 𝛉)\]
+>
+>
+>
+> ⇔ p(Y=1|𝐱; 𝛉) = exp(𝛉ᵀ𝐱 + θ0)-p(Y=1|𝐱; 𝛉)exp(𝛉ᵀ𝐱 + θ0)
+>
+>
+>
+> ⇔ p(Y=1|𝐱; 𝛉) + p(Y=1|𝐱; 𝛉)exp(𝛉ᵀ𝐱 + θ0) = exp(𝛉ᵀ𝐱 + θ0)
+>
+>
+>
+> ⇔ p(Y=1|𝐱; 𝛉)\[1 + exp(𝛉ᵀ𝐱 + θ0)\] = exp(𝛉ᵀ𝐱 + θ0)
+>
+>
+>
+> ⇔ p(Y=1|𝐱; 𝛉) = exp(𝛉ᵀ𝐱 + θ0)/\[1 + exp(𝛉ᵀ𝐱 + θ0)\]
+>
+>
+>
+> ⇔ p(Y=1|𝐱; 𝛉) = 1/\[1 + 1/exp(𝛉ᵀ𝐱 + θ0)\]
+>
+>
+>
+> ⇔ p(Y=1|𝐱; 𝛉) = 1/\[1 + exp\[-(𝛉ᵀ𝐱 + θ0)\]\] = sigmoid(𝛉ᵀ𝐱 + θ0)
+>
+>
+>
+> Chứng minh xong.
+>
+>
+>
+> ---
+>
+>
+>
+> Và cũng do đó, Decision boundary của GDA:
+>
+>
+>
+> p(𝐱|y=1)p(y=1) = p(𝐱|y=0)p(y=0)
+>
+>
+>
+> ⇔ p(y=1|𝐱) = p(y=0|𝐱)
+>
+>
+>
+> ⇔ p(y=1|𝐱) = 0.5
+>
+>
+>
+> ⇔ sigmoid(𝛉ᵀ𝐱 + θ0) = 0.5
+>
+>
+>
+> ⇔ 𝛉ᵀ𝐱 + θ0 = 0 → phương trình của Decision Boundary
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú xuất sắc! Bạn đã thực hiện đầy đủ, chính xác từng bước biến đổi đại số từ định lý Bayes, triệt tiêu số hạng bậc hai đến việc rút ra dạng hàm sigmoid và phương trình đường quyết định tuyến tính.
+>
+> **✓ Strengths**
+> - Khai triển và biến đổi đại số ma trận rất chi tiết, nhận diện chính xác việc xᵀΣ⁻¹x triệt tiêu do hai lớp dùng chung ma trận hiệp phương sai Σ.
+> - Xác định tường minh biểu thức của θ và θ₀ dưới dạng hàm của các tham số φ, Σ, μ₀, μ₁.
+> - Mở rộng đúng đắn ý nghĩa của hàm sigmoid về mặt hình học để chỉ ra phương trình siêu phẳng phân chia (decision boundary) θᵀx + θ₀ = 0.
+>
+> **💡 Deeper notes**
+> - Trong phép biến đổi đối xứng xᵀΣ⁻¹μ = μᵀΣ⁻¹x, điều này ngầm định Σ (và do đó Σ⁻¹) là ma trận đối xứng thực.
+> - Lưu ý nhỏ về ký hiệu: ở bước đầu ghi (1/√2π)^D thay vì (2π)^(-d/2) (tương ứng D là số chiều không gian d trong đề bài), nhưng hoàn toàn đúng về mặt toán học vì hằng số chuẩn hóa này triệt tiêu khi lập tỉ số.
+
+**🔗 See also:** [Gaussian Discriminant Analysis MLE](./4_generative_learning_algorithm.md#node-ut6304c)
+
+<br>
+
+<a id="node-tklumm5"></a>
+
+##### GDA Maximum Likelihood Estimation
+
 <p align="center"><kbd><img src="assets/8w25xdq5j19.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Đã làm trong note của lecture note
 
 **🔗 See also:** [Gaussian Discriminant Analysis MLE](./4_generative_learning_algorithm.md#node-ut6304c)
 
