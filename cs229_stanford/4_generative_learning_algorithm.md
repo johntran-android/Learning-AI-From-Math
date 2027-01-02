@@ -72,7 +72,7 @@
 >
 >
 >
-> Và ý cuối muốn nói, theo Bayes rule ta có p(y|𝐱) = p(𝐱|y)p(y)/p(𝐱) thì 
+> Và ý cuối muốn nói, theo Bayes rule ta có p(y|𝐱) = p(𝐱|y)p(y)/p(𝐱) thì
 >
 >
 >
@@ -88,7 +88,7 @@
 >
 >
 >
-> Liên hệ Bishop: Trong sách Bishop, ông nói về generative model trước. Để sau đó, bằng cách giả định class conditional density p(𝐱|𝒞k) là exponential  family có chung scale (ví dụ 𝐱|𝒞k \~ 𝒩(μk, 𝚺), thì khi đó, posterior class distribution sẽ có dạng p(𝒞1|𝐱) = σ(𝐰ᵀ𝐱 + w0).
+> Liên hệ Bishop: Trong sách Bishop, ông nói về generative model trước. Để sau đó, bằng cách giả định class conditional density p(𝐱|𝒞k) là exponential family có chung scale (ví dụ 𝐱|𝒞k \~ 𝒩(μk, 𝚺), thì khi đó, posterior class distribution sẽ có dạng p(𝒞1|𝐱) = σ(𝐰ᵀ𝐱 + w0).
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
@@ -1039,7 +1039,7 @@
 > - Khi đạo hàm theo ma trận đối xứng Sigma, nếu dùng vi phân ma trận d(l) = tr(G^T dSigma) thì điều kiện cực trị G = 0 dẫn đến cùng kết quả mà không cần xử lý riêng phần tử ngoài đường chéo (do cả hai vế đều đối xứng).
 > - Một mẹo phổ biến để đơn giản hóa việc tìm MLE của Sigma là tham số hóa theo ma trận độ chính xác (precision matrix) Lambda = Sigma^-1, khi đó hàm mục tiêu trở thành hàm lồi/lõm dạng tuyến tính theo Lambda và log|Lambda|, giúp tính đạo hàm nhanh hơn nhiều.
 
-**🔗 See also:** [Derivative of det — formulas and adjugate definitions *(MIT 18S096 Matrix Calculus for ML)*](../mit_18s096_matrix_calculus_for_ml/lec_5_p1_derivative_of_matrix_determinant_and_invers.md#node-s7yw4k5) · [Gaussian Discriminant Analysis MLE](./ps1.md#node-k81z7g3)
+**🔗 See also:** [Derivative of det — formulas and adjugate definitions *(MIT 18S096 Matrix Calculus for ML)*](../mit_18s096_matrix_calculus_for_ml/lec_5_p1_derivative_of_matrix_determinant_and_invers.md#node-s7yw4k5) · [Gaussian Discriminant Analysis MLE](./ps1.md#node-k81z7g3) · [GDA Maximum Likelihood Estimation](./ps1.md#node-tklumm5)
 
 <br>
 
